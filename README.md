@@ -1,0 +1,42 @@
+# Playlist to Album
+
+Enter songs you like and find the **physical albums** (CDs, vinyl, compilations and specific editions) that contain them, ranked by how well each album covers your list, with evidence you can check.
+
+> Streaming helps people discover music. This helps them find the records worth owning.
+
+- No accounts, cookies, analytics or trackers. Your list is processed in your browser.
+- Real data only: every result links to its MusicBrainz release and release group.
+- Live, remix, karaoke, demo and re-recorded versions are never treated as the studio original. Uncertain matches are marked and explained.
+- Ranking can never be influenced by shops or affiliate links: the ranking code has no input for them.
+
+![Result card](docs/screenshot-results.png)
+
+## Quick start
+
+```bash
+npm install
+npm run dev     # http://localhost:8787
+npm run check   # typecheck + 70 offline tests
+```
+
+## Layout
+
+```
+src/core/      matching engine (pure TS, runs in the browser and Node)
+  normalize.ts   folding, title/version-tag parsing, artist names
+  match.ts       recording resolution + confidence rules
+  aggregate.ts   releases → editions → albums
+  rank.ts        metrics and ranking modes (no retailer input, by design)
+  parse.ts       paste / CSV / manual input; InputProvider for future imports
+  mb.ts          MusicBrainz query building + response pruning
+src/worker/    Cloudflare Worker: /api routes, cache, MbGate Durable Object
+src/client/    browser UI (no framework)
+public/        static assets
+scripts/       spike.ts (Phase 0), cli.ts, build
+test/          unit tests + recorded real MusicBrainz responses
+docs/          ARCHITECTURE.md, OPERATIONS.md, PHASE0_REPORT.md
+```
+
+Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design, the licensing risk assessment and the matching algorithm, and [docs/OPERATIONS.md](docs/OPERATIONS.md) for deploying and maintenance.
+
+Metadata: [MusicBrainz](https://musicbrainz.org) (core data CC0).
