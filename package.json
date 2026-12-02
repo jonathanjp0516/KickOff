@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Find the physical albums that contain the songs you already like.",
   "scripts": {
-    "build": "node scripts/build-client.mjs",
+    "build": "tsx scripts/build.ts",
     "dev": "npm run build && wrangler dev",
     "deploy": "npm run build && wrangler deploy",
     "test": "vitest run",
@@ -14,7 +14,7 @@
     "cli": "tsx scripts/cli.ts",
     "spike:refresh": "tsx scripts/spike.ts --refresh",
     "check": "npm run typecheck && npm test",
-    "images": "node scripts/og/build-images.cjs"
+    "images": "tsx scripts/og/build-images.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261119.1",

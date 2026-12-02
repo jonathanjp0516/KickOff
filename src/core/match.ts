@@ -12,11 +12,14 @@
  */
 import { MAX_ARTIST_IDS, VARIOUS_ARTISTS_ID, creditString, type RecordingQuery, type MbRecording, type MbRecordingSearch, type MbRelease } from "./mb";
 import { classifyText, combineClasses, fold, foldArtist, inputArtistNames, queryArtist, needsTermQuery, splitTitle, titleSearchVariants } from "./normalize";
+import { en } from "../i18n/en";
+import { formatReason } from "../i18n/format";
 import type { MetadataSource } from "./source";
 import type {
   AcceptedRecording,
   Confidence,
   InputTrack,
+  Reason,
   RejectedRecordingSummary,
   ReleaseAppearance,
   ReleaseInfo,
@@ -41,13 +44,13 @@ export interface ResolvedTrack {
  */
 async function performanceNames(source: MetadataSource, id: string, name: string) {
   const ids = [id];
-  const notes = new Map<string, string>();
+  const notes = new Map<string, { credited: string; name: string }>();
   try {
     const a = await source.getArtist(id);
     for (const r of a.relations ?? []) {
       if (r.type !== "is person" || ids.includes(r.artist.id) || ids.length >= MAX_ARTIST_IDS) continue;
       ids.push(r.artist.id);
-      notes.set(r.artist.id, `Credited as "${r.artist.name}", which MusicBrainz records as the same person as ${name}.`);
+      notes.set(r.artist.id, { credited: r.artist.name, name });
     }
   } catch {
     // Relations are an enhancement; fall back to the artist alone.
@@ -121,7 +124,7 @@ const CLASS_LABEL: Record<VersionClass, string> = {
 };
 export const versionLabel = (c: VersionClass) => CLASS_LABEL[c];
 
-const secs = (ms: number) => `${Math.round(ms / 1000)}s`;
+const secs = (ms: number) => Math.round(ms / 1000);
 
 /**
  * Pure function: interpret one recording-search response for one input track.
@@ -133,7 +136,7 @@ export function resolveFromSearch(
   opts: {
     artistIds?: string[];
     /** Performance names: credited id -> how to explain it to the user. */
-    aliasNotes?: Map<string, string>;
+    aliasNotes?: Map<string, { credited: string; name: string }>;
   } = {},
 ): ResolvedTrack {
   const inParts = splitTitle(input.title);
@@ -198,37 +201,36 @@ export function resolveFromSearch(
 
   for (const c of cands) {
     let confidence: Confidence = "medium";
-    let reason: string;
+    let why: Reason;
     const len = c.rec.length ?? null;
+    const label = c.rec.disambiguation || c.rec.title;
     if (intent !== "studio") {
       if (c === primary && fold(c.rec.title) === fold(input.title)) {
         confidence = "high";
-        reason = `Exact title match for the requested ${versionLabel(c.cls)} version (${c.releases.length} official release${c.releases.length === 1 ? "" : "s"}).`;
-      } else reason = `Matching ${versionLabel(c.cls)} version; the specific performance is not verified.`;
+        why = { code: "version-exact", params: { cls: c.cls, n: c.releases.length } };
+      } else why = { code: "version-unverified", params: { cls: c.cls } };
     } else if (c.loose) {
-      reason = `Title matches only after ignoring bracketed text ("${c.rec.title}").`;
+      why = { code: "loose-title", params: { title: c.rec.title } };
     } else if (c === primary) {
       confidence = "high";
-      reason = `Most widely released recording of this song by this artist (${c.releases.length} official release${c.releases.length === 1 ? "" : "s"}).`;
-      if (c.cls === "variant") reason += ` MusicBrainz labels it "${c.rec.disambiguation || c.rec.title}".`;
+      why = { code: "primary", params: c.cls === "variant" ? { n: c.releases.length, label } : { n: c.releases.length } };
     } else if (c.cls === "studio" && albumCount(c) > 0) {
       confidence = "high";
-      const alb = c.releases.find(isOwnStudioAlbum)!;
-      reason = `Studio recording on the artist's own album "${alb["release-group"].title}".`;
+      why = { code: "own-album", params: { album: c.releases.find(isOwnStudioAlbum)!["release-group"].title } };
     } else if (c.cls === "variant") {
-      reason = `Different edit or mix: "${c.rec.disambiguation || c.rec.title}".`;
+      why = { code: "variant", params: { label } };
     } else if (len !== null && primaryLen !== null && Math.abs(len - primaryLen) <= SAME_MASTER_TOLERANCE_MS) {
       confidence = "high";
-      reason = `Separate MusicBrainz entry with matching length (${secs(len)} vs ${secs(primaryLen)}); very likely the same recording.`;
+      why = { code: "same-length", params: { len: secs(len), ref: secs(primaryLen) } };
+    } else if (len === null || primaryLen === null) {
+      why = { code: "length-unknown", params: {} };
     } else {
-      reason =
-        len === null || primaryLen === null
-          ? "Same title and artist, but track length is unknown, so it may be a different recording."
-          : `Same title and artist, but length differs (${secs(len)} vs ${secs(primaryLen)}); probably a different edit or recording.`;
+      why = { code: "length-differs", params: { len: secs(len), ref: secs(primaryLen) } };
     }
 
-    const aliasNote = (c.rec["artist-credit"] ?? []).map((a) => opts.aliasNotes?.get(a.artist.id)).find(Boolean);
-    if (aliasNote) reason += ` ${aliasNote}`;
+    const alias = (c.rec["artist-credit"] ?? []).map((a) => opts.aliasNotes?.get(a.artist.id)).find(Boolean);
+    if (alias) why.alias = alias;
+    const reason = formatReason(why, en);
 
     accepted.push({
       recordingId: c.rec.id,
@@ -237,6 +239,7 @@ export function resolveFromSearch(
       lengthMs: len,
       versionClass: c.cls,
       confidence,
+      why,
       reason,
     });
 

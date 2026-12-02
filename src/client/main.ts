@@ -1,10 +1,21 @@
 import { runMatch, type MatchRun } from "../core/engine";
-import { versionLabel } from "../core/match";
-import { parseCsv, parsePastedList, type ParseResult } from "../core/parse";
+import { parseCsv, parsePastedList, type ParseIssue, type ParseResult } from "../core/parse";
 import { DEFAULT_PLAN_OPTIONS, planPurchase, type PlanObjective, type PurchasePlan } from "../core/plan";
 import { DEFAULT_RANK_OPTIONS, rankAlbums, type RankedAlbum, type RankOptions } from "../core/rank";
-import type { InputTrack, TrackResolution, VersionClass } from "../core/types";
+import type { InputTrack, ReleaseInfo, TrackResolution } from "../core/types";
+import type { Key } from "../i18n/en";
+import { fmt, formatIssue, formatLabel, formatReason, regionLabel, releaseTypeLabel, versionLabel, type Params } from "../i18n/format";
+import { EXAMPLES, localeOf, type Locale } from "../i18n/site";
 import { ApiSource } from "./api-source";
+
+// ---------------------------------------------------------------------------
+// Language: the page's <html lang> decides; every visible string goes through t().
+// ---------------------------------------------------------------------------
+const loc = localeOf(document.documentElement.lang);
+const d = loc.dict;
+const t = (key: Key, params?: Params) => fmt(d, key, params);
+const list = (xs: string[]) => xs.join(t("ui.listSep"));
+const region = (code: string | null) => regionLabel(code, loc.code, d);
 
 // ---------------------------------------------------------------------------
 // Tiny DOM helper: text is always set via textContent (no HTML injection).
@@ -28,7 +39,55 @@ const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as 
 const link = (href: string, text: string) => h("a", { href, rel: "noopener", target: "_blank" }, text);
 const mb = (kind: string, id: string) => `https://musicbrainz.org/${kind}/${id}`;
 const pct = (x: number | null) => (x === null ? "—" : `${Math.round(x * 100)}%`);
-const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
+const formats = (fs: string[]) => fs.map((f) => formatLabel(f, d)).join(" + ");
+const quoted = (s: string) => (loc.code === "en" ? `“${s}”` : `「${s}」`);
+const editionLine = (e: ReleaseInfo) =>
+  [e.date ?? t("ui.dateUnknown"), region(e.country), e.disambiguation && quoted(e.disambiguation)].filter(Boolean).join(" · ");
+
+// ---------------------------------------------------------------------------
+// Suggest the reader's own language (once per session, never automatic).
+// ---------------------------------------------------------------------------
+function preferredLocale(): Locale | undefined {
+  for (const raw of navigator.languages ?? [navigator.language]) {
+    const l = raw.toLowerCase();
+    if (l.startsWith("ja")) return localeOf("ja");
+    if (l === "zh-tw" || l === "zh-hk" || l === "zh-mo" || l.startsWith("zh-hant")) return localeOf("zh-TW");
+    if (l.startsWith("en")) return localeOf("en");
+  }
+  return undefined;
+}
+const session = {
+  get: (k: string) => {
+    try {
+      return sessionStorage.getItem(k);
+    } catch {
+      return null;
+    }
+  },
+  set: (k: string) => {
+    try {
+      sessionStorage.setItem(k, "1");
+    } catch {
+      /* storage unavailable: the banner simply shows again */
+    }
+  },
+};
+document.querySelectorAll(".lang-nav a").forEach((a) => a.addEventListener("click", () => session.set("lang-chosen")));
+{
+  const want = preferredLocale();
+  const box = $("lang-suggest");
+  if (want && want !== loc && !session.get("lang-chosen")) {
+    const go = h("a", { href: want.path, lang: want.code, hreflang: want.code }, want.dict["lang.suggest"]);
+    go.addEventListener("click", () => session.set("lang-chosen"));
+    const close = h("button", { type: "button", class: "link", "aria-label": "×" }, "×");
+    close.addEventListener("click", () => {
+      session.set("lang-chosen");
+      box.hidden = true;
+    });
+    box.replaceChildren(go, " ", close);
+    box.hidden = false;
+  }
+}
 
 // ---------------------------------------------------------------------------
 // Input
@@ -48,9 +107,9 @@ function addManualRow(artist = "", title = "") {
   const row = h(
     "div",
     { class: "manual-row" },
-    h("input", { type: "text", placeholder: "Artist", "aria-label": "Artist", value: artist }),
-    h("input", { type: "text", placeholder: "Song title", "aria-label": "Song title", value: title }),
-    h("button", { type: "button", "aria-label": "Remove song" }, "×"),
+    h("input", { type: "text", placeholder: t("ui.manualArtist"), "aria-label": t("ui.manualArtist"), value: artist }),
+    h("input", { type: "text", placeholder: t("ui.manualTitle"), "aria-label": t("ui.manualTitle"), value: title }),
+    h("button", { type: "button", "aria-label": t("ui.removeSong") }, "×"),
   );
   row.querySelector("button")!.addEventListener("click", () => row.remove());
   $("manual-rows").append(row);
@@ -59,43 +118,44 @@ for (let i = 0; i < 3; i++) addManualRow();
 $("add-row").addEventListener("click", () => addManualRow());
 
 $("example").addEventListener("click", () => {
-  $<HTMLTextAreaElement>("paste").value = [
-    "Radiohead - Karma Police",
-    "Radiohead - Paranoid Android",
-    "Radiohead - No Surprises",
-    "Radiohead - Let Down",
-    "Radiohead - Creep",
-    "Daft Punk - Get Lucky",
-    "Daft Punk - Instant Crush",
-    "Daft Punk - Horizon",
-  ].join("\n");
+  $<HTMLTextAreaElement>("paste").value = EXAMPLES[loc.code].join("\n");
 });
 
 $<HTMLInputElement>("csv").addEventListener("change", async (e) => {
   const f = (e.target as HTMLInputElement).files?.[0];
   if (!f) return;
   if (f.size > 2_000_000) {
-    $("csv-info").textContent = "File is larger than 2 MB; please export a smaller playlist.";
+    $("csv-info").textContent = t("ui.csvTooBig");
     csvParsed = null;
     return;
   }
   csvParsed = parseCsv(await f.text());
-  $("csv-info").textContent = `${plural(csvParsed.tracks.length, "song")} read from ${f.name}.${
-    csvParsed.errors.length ? ` ${plural(csvParsed.errors.length, "row")} skipped.` : ""
-  }`;
+  const skipped = csvParsed.issues.filter((i) => i.code === "csv-missing").length;
+  $("csv-info").textContent =
+    t("ui.csvRead", { n: csvParsed.tracks.length, file: f.name }) +
+    (skipped ? t("ui.csvSkipped", { n: skipped }) : "") +
+    csvParsed.issues
+      .filter((i) => i.code !== "csv-missing")
+      .map((i) => ` ${formatIssue(i, d)}`)
+      .join("");
 });
 
-function collectInput(): ParseResult {
-  if (activeTab === "paste") return parsePastedList($<HTMLTextAreaElement>("paste").value);
-  if (activeTab === "csv") return csvParsed ?? { tracks: [], errors: ["Choose a CSV file first."] };
+function collectInput(): { tracks: InputTrack[]; messages: string[] } {
+  const show = (issues: ParseIssue[]) => issues.map((i) => formatIssue(i, d));
+  if (activeTab === "paste") {
+    const r = parsePastedList($<HTMLTextAreaElement>("paste").value);
+    return { tracks: r.tracks, messages: show(r.issues) };
+  }
+  if (activeTab === "csv") return csvParsed ? { tracks: csvParsed.tracks, messages: show(csvParsed.issues) } : { tracks: [], messages: [t("ui.chooseCsv")] };
   const tracks: InputTrack[] = [];
   $("manual-rows")
     .querySelectorAll(".manual-row")
-    .forEach((row, i) => {
-      const [a, t] = [...row.querySelectorAll("input")].map((x) => x.value.trim());
-      if (a && t) tracks.push({ artist: a, title: t, sourceRef: `row ${i + 1}` });
+    .forEach((row) => {
+      const [a, ti] = [...row.querySelectorAll("input")].map((x) => x.value.trim());
+      if (a && ti) tracks.push({ artist: a, title: ti });
     });
-  return parsePastedList(tracks.map((t) => `${t.artist}\t${t.title}`).join("\n"));
+  const r = parsePastedList(tracks.map((x) => `${x.artist}\t${x.title}`).join("\n"));
+  return { tracks: r.tracks, messages: show(r.issues) };
 }
 
 // ---------------------------------------------------------------------------
@@ -108,9 +168,9 @@ let controller: AbortController | null = null;
 
 $("go").addEventListener("click", async () => {
   const parsed = collectInput();
-  $("input-msg").textContent = parsed.errors.slice(0, 3).join(" ");
+  $("input-msg").textContent = parsed.messages.slice(0, 3).join(" ");
   if (!parsed.tracks.length) {
-    $("input-msg").textContent = parsed.errors[0] ?? "Enter at least one song.";
+    $("input-msg").textContent = parsed.messages[0] ?? t("ui.enterSong");
     return;
   }
   inputs = parsed.tracks;
@@ -121,24 +181,27 @@ $("go").addEventListener("click", async () => {
   const bar = $<HTMLProgressElement>("progress-bar");
   bar.value = 0;
   const text = $("progress-text");
-  text.textContent = `Looking up ${plural(inputs.length, "song")}… (about one per second for songs not looked up before)`;
+  text.dataset.state = "running";
+  text.textContent = t("ui.lookingUp", { n: inputs.length });
 
-  const source = new ApiSource("", (secs) => (text.textContent = `Metadata service is busy; retrying in ${secs}s…`));
+  const source = new ApiSource("", (secs) => (text.textContent = t("ui.busy", { s: secs })));
   try {
     run = await runMatch(
       source,
       inputs,
       (done, total, last) => {
         bar.value = done / total;
-        text.textContent = `${done}/${total}: ${last.input.artist} — ${last.input.title}`;
+        text.textContent = t("ui.progress", { done, total, artist: last.input.artist, title: last.input.title });
       },
       controller.signal,
     );
     shown = 20;
     render();
-    text.textContent = controller.signal.aborted ? "Stopped. Showing results for the songs looked up so far." : "Done.";
+    text.textContent = controller.signal.aborted ? t("ui.stopped") : t("ui.done");
+    text.dataset.state = controller.signal.aborted ? "stopped" : "done";
   } catch (e) {
-    text.textContent = `Something went wrong: ${e instanceof Error ? e.message : e}`;
+    text.textContent = t("ui.failed", { msg: e instanceof Error ? e.message : String(e) });
+    text.dataset.state = "failed";
   } finally {
     $<HTMLButtonElement>("go").disabled = false;
     $("cancel").hidden = true;
@@ -175,14 +238,15 @@ function render() {
   const ranked = rankAlbums(run.albums, total, run.resolvedInputs, options());
   const notFound = run.resolutions.filter((r) => r.status !== "matched").length;
   $("summary").textContent =
-    `Identified ${run.resolvedInputs.length} of ${looked} songs${looked < total ? ` (stopped early; ${total - looked} not looked up)` : ""}` +
-    `${notFound ? `; ${notFound} not identified (see "Song by song")` : ""}. ` +
-    `${plural(ranked.length, "album")} contain at least one of them.`;
+    t("ui.summaryIdentified", { ok: run.resolvedInputs.length, n: looked }) +
+    (looked < total ? t("ui.summaryStoppedEarly", { n: total - looked }) : "") +
+    (notFound ? t("ui.summaryNotIdentified", { n: notFound }) : "") +
+    t("ui.summaryAlbums", { n: ranked.length });
 
-  const list = $("albums");
-  list.replaceChildren(...ranked.slice(0, shown).map((r, i) => albumCard(r, i + 1)));
+  const albums = $("albums");
+  albums.replaceChildren(...ranked.slice(0, shown).map((r, i) => albumCard(r, i + 1)));
   $("more").hidden = ranked.length <= shown;
-  if (!ranked.length) list.append(h("li", { class: "note" }, "No albums match with the current filters. Try allowing other formats, singles or uncertain matches."));
+  if (!ranked.length) albums.append(h("li", { class: "note" }, t("ui.noAlbums")));
 
   $("songs").replaceChildren(...run.resolutions.map(songRow));
   renderPlans();
@@ -191,9 +255,9 @@ function render() {
 // ---------------------------------------------------------------------------
 // Purchase plans
 // ---------------------------------------------------------------------------
-const PLAN_TITLE: Record<PlanObjective, string> = {
-  "fewest-albums": "Fewest records",
-  "fewest-extra-tracks": "Fewest tracks not on your list",
+const PLAN_TITLE: Record<PlanObjective, Key> = {
+  "fewest-albums": "ui.planFewestRecords",
+  "fewest-extra-tracks": "ui.planFewestExtra",
 };
 
 function renderPlans() {
@@ -213,21 +277,19 @@ function renderPlans() {
   const same = key(plans[0]!) === key(plans[1]!);
   const box = $("plans");
   if (!run!.resolvedInputs.length) {
-    box.replaceChildren(h("p", { class: "note" }, "None of your songs were identified, so there is nothing to plan."));
+    box.replaceChildren(h("p", { class: "note" }, t("ui.planNothing")));
     return;
   }
-  box.replaceChildren(
-    ...(same ? [planCard(plans[0]!, "Fewest records and fewest extra tracks")] : plans.map((p) => planCard(p, PLAN_TITLE[p.objective]))),
-  );
+  box.replaceChildren(...(same ? [planCard(plans[0]!, t("ui.planSame"))] : plans.map((p) => planCard(p, t(PLAN_TITLE[p.objective])))));
   const un = uncoverableNote(plans[0]!, verifiedOnly);
   if (un) box.append(un);
 }
 
 function planCard(p: PurchasePlan, title: string): HTMLElement {
   if (!p.items.length) {
-    return h("div", { class: "plan" }, h("h3", {}, title), h("p", { class: "note" }, "No record with the current filters contains your songs."));
+    return h("div", { class: "plan" }, h("h3", {}, title), h("p", { class: "note" }, t("ui.planNoRecord")));
   }
-  const tracks = `${p.tracksEstimated ? "about " : ""}${p.totalTracks}`;
+  const approx = (n: number) => (p.tracksEstimated ? t("ui.planAbout", { n }) : String(n));
   return h(
     "div",
     { class: "plan" },
@@ -235,11 +297,11 @@ function planCard(p: PurchasePlan, title: string): HTMLElement {
     h(
       "p",
       { class: "stats" },
-      h("strong", {}, plural(p.items.length, "record")),
-      ` · ${tracks} tracks · ${p.tracksEstimated ? "about " : ""}${p.extraTracks} not on your list · covers ${p.covered.length} of your songs `,
+      h("strong", {}, t("ui.planRecords", { n: p.items.length })),
+      t("ui.planStats", { tracks: approx(p.totalTracks), extra: approx(p.extraTracks), covered: p.covered.length }),
       p.optimal
-        ? h("span", { class: "badge ok", title: "Checked exhaustively: no smaller plan exists." }, "best possible")
-        : h("span", { class: "badge warn", title: "The search ran out of time; a slightly better plan may exist." }, "good, not proven best"),
+        ? h("span", { class: "badge ok", title: t("ui.planBestTitle") }, t("ui.planBest"))
+        : h("span", { class: "badge warn", title: t("ui.planGoodTitle") }, t("ui.planGood")),
     ),
     h(
       "ol",
@@ -254,18 +316,16 @@ function planCard(p: PurchasePlan, title: string): HTMLElement {
           h(
             "div",
             { class: "muted" },
-            [e.date ?? "date unknown", e.country, e.disambiguation && `“${e.disambiguation}”`, it.edition.formats.join(" + ")].filter(Boolean).join(" · "),
-            ` · ${it.trackCountKnown ? `${it.trackCount} tracks` : "track count unknown"}`,
-            it.edition.formatKind === "unknown" ? " · format not recorded" : "",
+            [editionLine(e), formats(it.edition.formats)].join(" · "),
+            ` · ${it.trackCountKnown ? t("ui.planTracks", { n: it.trackCount }) : t("ui.planTracksUnknown")}`,
+            it.edition.formatKind === "unknown" ? t("ui.planFormatUnknown") : "",
           ),
-          h("div", { class: "songs-on" }, `Your songs: ${it.covers.map((i) => inputs[i]!.title).join(", ")}`),
-          dup.length ? h("div", { class: "note" }, `Also on another record in this plan: ${dup.map((i) => inputs[i]!.title).join(", ")}`) : null,
+          h("div", { class: "songs-on" }, t("ui.planYourSongs", { list: list(it.covers.map((i) => inputs[i]!.title)) })),
+          dup.length ? h("div", { class: "note" }, t("ui.planDuplicate", { list: list(dup.map((i) => inputs[i]!.title)) })) : null,
         );
       }),
     ),
-    p.items.some((i) => i.edition.formatKind === "unknown" || !i.trackCountKnown)
-      ? h("p", { class: "note" }, "Some details are missing in MusicBrainz; check the edition before buying.")
-      : null,
+    p.items.some((i) => i.edition.formatKind === "unknown" || !i.trackCountKnown) ? h("p", { class: "note" }, t("ui.planMissingDetails")) : null,
   );
 }
 
@@ -273,30 +333,31 @@ function uncoverableNote(p: PurchasePlan, verifiedOnly: boolean): HTMLElement | 
   if (!p.uncoverable.length) return null;
   const uncertain = new Set(p.uncoverableOnlyUncertain);
   const none = p.uncoverable.filter((i) => !uncertain.has(i));
+  const label = $("verified-label").textContent ?? "";
   return h(
     "div",
     { class: "uncoverable" },
-    h("strong", {}, `Not covered by any plan (${p.uncoverable.length}):`),
+    h("strong", {}, t("ui.planNotCovered", { n: p.uncoverable.length })),
     uncertain.size
       ? h(
           "div",
           {},
-          `Only uncertain matches${verifiedOnly ? " — untick “Only verified matches” to include them" : ""}: `,
-          [...uncertain].map((i) => inputs[i]!.title).join(", "),
+          t("ui.planOnlyUncertain") + (verifiedOnly ? t("ui.planUntick", { label }) : "") + (loc.code === "en" ? ": " : "："),
+          list([...uncertain].map((i) => inputs[i]!.title)),
         )
       : null,
-    none.length
-      ? h("div", {}, "No record with the current format and type filters (try allowing digital, singles or compilations): ", none.map((i) => inputs[i]!.title).join(", "))
-      : null,
+    none.length ? h("div", {}, t("ui.planNoRecordFilters"), list(none.map((i) => inputs[i]!.title))) : null,
   );
 }
 
+// ---------------------------------------------------------------------------
+// Album cards
+// ---------------------------------------------------------------------------
 function albumCard(r: RankedAlbum, rank: number): HTMLElement {
   const a = r.album;
   const e = r.edition.release;
-  const types = [a.primaryType ?? "Unknown type", ...a.secondaryTypes];
+  const types = a.primaryType ? [a.primaryType, ...a.secondaryTypes].map((x) => releaseTypeLabel(x, d)) : [t("ui.albumUnknownType")];
   const uncertain = r.matchedCount - r.highCount;
-  const byIndex = new Map(r.edition.appearances.map((x) => [x.inputIndex, x]));
 
   const tracks = h(
     "ul",
@@ -304,26 +365,26 @@ function albumCard(r: RankedAlbum, rank: number): HTMLElement {
     ...r.edition.appearances
       .filter((x) => r.matchedInputs.includes(x.inputIndex))
       .map((x) => {
-        const res = run!.resolutions[x.inputIndex]!;
-        const acc = res.accepted.find((y) => y.recordingId === x.recordingId);
+        const acc = run!.resolutions[x.inputIndex]!.accepted.find((y) => y.recordingId === x.recordingId);
+        const why = acc ? formatReason(acc.why, d) : "";
         return h(
           "li",
-          { title: acc?.reason ?? "" },
+          { title: why },
           h("span", { class: "num" }, `${r.edition.release.trackCount && (r.edition.formats.length > 1 || x.mediumPosition > 1) ? `${x.mediumPosition}-` : ""}${x.trackNumber}`),
           h("span", { class: `conf-${x.confidence}` }, x.confidence === "high" ? "✓ " : "? "),
           x.trackTitle,
-          x.versionClass !== "studio" ? h("span", { class: "muted" }, ` (${versionLabel(x.versionClass)})`) : null,
-          x.confidence === "medium" ? h("span", { class: "muted" }, ` — uncertain: ${acc?.reason ?? ""}`) : null,
+          x.versionClass !== "studio" ? h("span", { class: "muted" }, ` (${versionLabel(x.versionClass, d)})`) : null,
+          x.confidence === "medium" ? h("span", { class: "muted" }, t("ui.albumUncertain", { reason: why })) : null,
         );
       }),
   );
 
   const missing = r.missingResolvedInputs.map((i) => inputs[i]!.title);
   const tracklistSlot = h("div");
-  const tlButton = h("button", { type: "button", class: "link" }, "Show full tracklist");
+  const tlButton = h("button", { type: "button", class: "link" }, t("ui.albumShowTracklist"));
   tlButton.addEventListener("click", async () => {
     tlButton.disabled = true;
-    tlButton.textContent = "Loading tracklist…";
+    tlButton.textContent = t("ui.albumLoadingTracklist");
     try {
       const rel = await new ApiSource().getRelease(e.id);
       const matchedRecs = new Set(r.edition.appearances.map((x) => x.recordingId));
@@ -332,29 +393,29 @@ function albumCard(r: RankedAlbum, rank: number): HTMLElement {
           h(
             "div",
             {},
-            (rel.media?.length ?? 0) > 1 ? h("div", { class: "note" }, `Disc ${m.position}${m.format ? ` (${m.format})` : ""}`) : null,
+            (rel.media?.length ?? 0) > 1 ? h("div", { class: "note" }, t("ui.albumDisc", { n: m.position }) + (m.format ? ` (${formatLabel(m.format, d)})` : "")) : null,
             h(
               "ul",
               { class: "tracks" },
-              ...(m.track ?? []).map((t) => {
-                const hit = t.recording && matchedRecs.has(t.recording.id);
+              ...(m.track ?? []).map((tr) => {
+                const hit = tr.recording && matchedRecs.has(tr.recording.id);
                 return h(
                   "li",
                   {},
-                  h("span", { class: "num" }, t.number),
+                  h("span", { class: "num" }, tr.number),
                   hit ? h("span", { class: "conf-high" }, "✓ ") : h("span", { class: "other" }, "· "),
-                  hit ? t.title : h("span", { class: "other" }, t.title),
+                  hit ? tr.title : h("span", { class: "other" }, tr.title),
                 );
               }),
             ),
           ),
         ),
-        h("p", { class: "note" }, "✓ = in your list. Other tracks are simply not in your list."),
+        h("p", { class: "note" }, t("ui.albumTracklistLegend")),
       );
       tlButton.remove();
     } catch (err) {
       tlButton.disabled = false;
-      tlButton.textContent = `Could not load tracklist (${err instanceof Error ? err.message : err}). Retry`;
+      tlButton.textContent = t("ui.albumTracklistError", { msg: err instanceof Error ? err.message : String(err) });
     }
   });
 
@@ -369,35 +430,33 @@ function albumCard(r: RankedAlbum, rank: number): HTMLElement {
         "div",
         {},
         h("h3", {}, h("span", { class: "rank" }, `${rank}.`), a.title),
-        h("div", {}, a.artistCredit, a.firstYear ? h("span", { class: "muted" }, ` · first released ${a.firstYear}`) : null),
-        h("div", { class: "badges" }, ...types.map((t) => h("span", { class: "badge" }, t)), a.isVariousArtists ? h("span", { class: "badge" }, "Various artists") : null),
+        h("div", {}, a.artistCredit, a.firstYear ? h("span", { class: "muted" }, t("ui.albumFirstReleased", { year: a.firstYear })) : null),
+        h("div", { class: "badges" }, ...types.map((x) => h("span", { class: "badge" }, x)), a.isVariousArtists ? h("span", { class: "badge" }, t("ui.albumVa")) : null),
       ),
     ),
     h(
       "div",
       { class: "metrics" },
-      metric(`${r.matchedCount}`, `of your ${inputs.length} songs (${pct(r.inputCoverage)})`),
-      metric(pct(r.albumDensity), `of the album's ${e.trackCount ?? "?"} tracks are yours`),
-      metric(`${r.highCount} ✓${uncertain ? ` · ${uncertain} ?` : ""}`, uncertain ? "verified · uncertain" : "all verified"),
+      metric(`${r.matchedCount}`, t("ui.albumOfYourSongs", { n: inputs.length, pct: pct(r.inputCoverage) })),
+      metric(pct(r.albumDensity), t("ui.albumOfAlbum", { n: e.trackCount ?? "?" })),
+      metric(`${r.highCount} ✓${uncertain ? ` · ${uncertain} ?` : ""}`, uncertain ? t("ui.albumVerifiedUncertain") : t("ui.albumAllVerified")),
     ),
     h(
       "p",
       { class: "edition" },
-      h("strong", {}, "Edition shown: "),
-      [e.date ?? "date unknown", e.country, e.disambiguation && `“${e.disambiguation}”`].filter(Boolean).join(" · "),
-      ` — ${r.edition.formats.join(" + ")}`,
-      r.edition.formatKind === "unknown" ? h("span", { class: "muted" }, " (format not recorded in MusicBrainz)") : null,
+      h("strong", {}, t("ui.albumEditionShown")),
+      editionLine(e),
+      ` — ${formats(r.edition.formats)}`,
+      r.edition.formatKind === "unknown" ? h("span", { class: "muted" }, t("ui.albumFormatNotRecorded")) : null,
     ),
     tracks,
-    missing.length ? h("p", { class: "note" }, `Not on this edition: ${missing.join(", ")}`) : null,
-    r.editionsVary
-      ? h("p", { class: "note" }, "Editions differ: not every edition contains the same songs from your list. Check the edition before buying.")
-      : null,
+    missing.length ? h("p", { class: "note" }, t("ui.albumNotOnEdition", { list: list(missing) })) : null,
+    r.editionsVary ? h("p", { class: "note" }, t("ui.albumEditionsDiffer")) : null,
     editions.length > 1
       ? h(
           "details",
           {},
-          h("summary", {}, `${editions.length} matching editions`),
+          h("summary", {}, t("ui.albumMatchingEditions", { n: editions.length })),
           h(
             "ul",
             {},
@@ -405,22 +464,17 @@ function albumCard(r: RankedAlbum, rank: number): HTMLElement {
               h(
                 "li",
                 {},
-                link(mb("release", m.edition.release.id), [m.edition.release.date ?? "?", m.edition.release.country ?? ""].join(" ").trim()),
-                ` · ${m.edition.formats.join(" + ")} · ${m.matchedCount} of your songs`,
-                m.edition.release.disambiguation ? ` · “${m.edition.release.disambiguation}”` : "",
+                link(mb("release", m.edition.release.id), [m.edition.release.date ?? "?", region(m.edition.release.country)].join(" ").trim()),
+                ` · ${formats(m.edition.formats)}`,
+                t("ui.albumEditionSongs", { n: m.matchedCount }),
+                m.edition.release.disambiguation ? ` · ${quoted(m.edition.release.disambiguation)}` : "",
               ),
             ),
           ),
         )
       : null,
     tracklistSlot,
-    h(
-      "div",
-      { class: "links" },
-      tlButton,
-      link(mb("release", e.id), "This edition on MusicBrainz"),
-      link(mb("release-group", a.releaseGroupId), "All editions on MusicBrainz"),
-    ),
+    h("div", { class: "links" }, tlButton, link(mb("release", e.id), t("ui.albumThisEdition")), link(mb("release-group", a.releaseGroupId), t("ui.albumAllEditions"))),
   );
 }
 
@@ -428,23 +482,30 @@ function metric(value: string, label: string) {
   return h("div", { class: "metric" }, h("b", {}, value), h("span", {}, label));
 }
 
-const STATUS_TEXT: Record<TrackResolution["status"], string> = {
-  matched: "Identified",
-  "not-found": "Not found",
-  "only-other-versions": "Only other versions found",
-  error: "Lookup failed",
+// ---------------------------------------------------------------------------
+// Song-by-song table
+// ---------------------------------------------------------------------------
+const STATUS_TEXT: Record<TrackResolution["status"], Key> = {
+  matched: "ui.statusMatched",
+  "not-found": "ui.statusNotFound",
+  "only-other-versions": "ui.statusOnlyOther",
+  error: "ui.statusError",
 };
 
 function songRow(r: TrackResolution): HTMLElement {
   const high = r.accepted.filter((a) => a.confidence === "high");
   const rejected = r.rejected
     .filter((x) => x.versionClass !== "title-mismatch")
-    .map((x) => `${x.count} ${x.versionClass === "artist-mismatch" ? "by other artists" : versionLabel(x.versionClass as VersionClass)}`);
+    .map((x) =>
+      x.versionClass === "artist-mismatch"
+        ? t("ui.songByOthers", { n: x.count })
+        : t("ui.songVersionCount", { n: x.count, label: versionLabel(x.versionClass, d) }),
+    );
   return h(
     "tr",
     {},
     h("td", {}, `${r.input.artist} — ${r.input.title}`),
-    h("td", { class: `status-${r.status}` }, STATUS_TEXT[r.status], r.message ? `: ${r.message}` : ""),
+    h("td", { class: `status-${r.status}` }, t(STATUS_TEXT[r.status]), r.message ? `: ${r.message}` : ""),
     h(
       "td",
       {},
@@ -452,14 +513,15 @@ function songRow(r: TrackResolution): HTMLElement {
         ? h(
             "span",
             {},
-            `${plural(r.accepted.length, "recording")} accepted (${high.length} verified). `,
-            ...r.accepted.slice(0, 3).flatMap((a, i) => [i ? ", " : "", link(mb("recording", a.recordingId), a.disambiguation || a.title)]),
+            t("ui.songAccepted", { n: r.accepted.length, high: high.length }),
+            ...r.accepted.slice(0, 3).flatMap((a, i) => [i ? t("ui.listSep") : "", link(mb("recording", a.recordingId), a.disambiguation || a.title)]),
             r.accepted.length > 3 ? "…" : "",
           )
         : r.status === "not-found"
-          ? "No official release of this song by this artist found. Check spelling, or try the artist's name as it appears on the record."
+          ? t("ui.songNotFound")
           : "",
-      rejected.length ? h("div", { class: "muted" }, `Not counted: ${rejected.join(", ")}.`) : null,
+      rejected.length ? h("div", { class: "muted" }, t("ui.songNotCounted", { list: list(rejected) })) : null,
     ),
   );
 }
+

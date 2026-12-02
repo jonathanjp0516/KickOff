@@ -4,7 +4,7 @@
 
 ```bash
 npm install
-npm run dev          # builds public/app.js and runs wrangler dev on http://localhost:8787
+npm run dev          # builds the pages and public/app.js, runs wrangler dev on http://localhost:8787
 npm run check        # typecheck (browser + worker) and all tests (offline, no network)
 npm run spike        # Phase 0 scenarios: replays recorded responses, fetches only misses
 npm run spike:refresh   # re-record all fixtures from live MusicBrainz (~90 s)
@@ -25,11 +25,16 @@ Tests never touch the network: `test/fixtures/mb/` holds pruned real MusicBrainz
 
 There are no secrets. OAuth integrations (Phase 3) would run in the browser with PKCE and need no server secret.
 
-## SEO and the site's address
+## Languages, SEO and the site's address
 
-The public URL `https://kickoff.jonathanjp0516.workers.dev/` is written in `public/index.html` (canonical, Open Graph, JSON-LD), `public/robots.txt` and `public/sitemap.xml`. If you move to a custom domain, update all three, then submit the sitemap in Google Search Console. A custom domain also ranks and shares better than a `workers.dev` address.
+Pages exist in English (`/`), Traditional Chinese (`/zh-TW/`) and Japanese (`/ja/`). `npm run build` generates them from `site/index.html` and the dictionaries in `src/i18n/`, together with `public/sitemap.xml`. These generated files are git-ignored, and Cloudflare's build runs the same command.
 
-`public/og-image.png` (social share preview) and `public/apple-touch-icon.png` are generated from `scripts/og/` with `npm run images`. Cloudflare prepends its own AI "content signals" comments to `robots.txt`; that's expected.
+- **Site address**: `SITE_URL` in `src/i18n/site.ts`, used for canonical, hreflang, Open Graph, JSON-LD and the sitemap. It also appears in `public/robots.txt`. If you move to a custom domain, change both, then resubmit the sitemap in Google Search Console.
+- **Wording**: edit `src/i18n/en.ts`, `zh-TW.ts` and `ja.ts`. The type system and `test/i18n.test.ts` reject a missing key, a mismatched `{placeholder}` or an untranslated sentence.
+- **Adding a language**: copy a dictionary, add an entry to `LOCALES` and `EXAMPLES` in `src/i18n/site.ts` and to `TEXT` in `scripts/og/build-images.ts`, then run `npm run images`.
+- **Share images**: `public/og-image*.png` and `apple-touch-icon.png` are generated from `scripts/og/` with `npm run images`, then committed.
+- **Donation button**: set `DONATION.url` and `DONATION.platform` in `src/i18n/site.ts`. While `url` is empty, the section is not rendered. It is a plain link (no third-party script), shown after a statement that it is a donation, not a purchase, and never affects results.
+- **robots.txt**: Cloudflare prepends its own AI "content signals" comments to `robots.txt`; that's expected.
 
 ## Deploy and rollback
 

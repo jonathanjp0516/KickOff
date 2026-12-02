@@ -112,6 +112,14 @@ For each input track, usually 1 upstream call (`src/core/match.ts`). A song that
 - **Songs that cannot be covered** are reported in two groups: "only uncertain matches" (tick to include) and "no record with these filters".
 - **No prices or retailer data.** A cost-based plan is a separate Phase 3 feature and must stay independent of the ranking.
 
+### Languages
+
+- **Separate pages per language** (`/`, `/zh-TW/`, `/ja/`) are rendered at build time, so search engines index each language. Client-side switching would only expose English. The pages are tied together with hreflang (`zh-HK` readers are pointed at the Traditional Chinese page), `og:locale` and per-language JSON-LD and share images.
+- **The browser UI** reads `<html lang>` and takes every string from the same dictionary. The core never emits prose for the UI: match explanations are `Reason` codes with parameters, and input problems are `ParseIssue` codes. Both are rendered per language, and English renderings are kept for the CLI and reports.
+- **Localised details**: country names come from `Intl.DisplayNames` (`JP` → 日本 / 台灣 / Japan), and release types and common formats are translated (オムニバス, 群星合輯, アナログ盤, 黑膠). CJK pages use CJK font stacks so Han characters get the right regional glyphs.
+- **Asian input**: full-width separators (`－`, `―`) are accepted, CSV headers can be Japanese or Chinese (アーティスト, 曲名, 歌手, 歌名), and the katakana long-vowel mark `ー` is never treated as a separator.
+- **No automatic redirects.** A reader whose browser prefers another available language sees a one-line suggestion in the top bar. It appears in a fixed-height slot, so the page doesn't shift.
+
 ## 5. Implementation plan and acceptance criteria
 
 | Phase | Deliverable | Acceptance criteria | Status |
@@ -121,6 +129,7 @@ For each input track, usually 1 upstream call (`src/core/match.ts`). A song that
 | 1b | Worker API: cache, gate, limiter | Allowlisted routes only; the cache answers repeats without upstream calls; upstream ≤ 1 req/s globally; 503/429 propagate with Retry-After | **Done** (unit tests, plus manual checks under `wrangler dev`) |
 | 1c | UI | A user pastes songs and sees albums with type, year, edition, format, counts, percentages, exact tracks, confidence, and MusicBrainz links; reranks without refetching; no third-party requests (CSP `default-src 'self'`) | **Done** (Playwright run against live data) |
 | 1d | Purchase plan (fewest records / fewest tracks not on the list) | Matches brute force on 300 random instances; valid on every recorded scenario; 50 songs × 300 editions under 0.5 s; uncoverable songs explained | **Done** |
+| 1e | Traditional Chinese and Japanese | Every key translated with matching placeholders (enforced by tests); pages indexable per language with hreflang; Lighthouse 100 on `/` and `/ja/`; full flow verified in each language | **Done** |
 | 2 | Deploy | `wrangler deploy` with a real User-Agent contact; health check; rollback tested; cost reviewed after 30 days | Next |
 | 2 | Quality loop | 20 real user playlists (CSV) run through `npm run cli`, with every top-3 result checked by hand; target ≥ 90% "correct album, correct confidence" | Next |
 | 3 | Integrations | Only after Phase 2 shows the engine is useful: CSV export guides, browser-side Spotify import (PKCE, no refresh token), Discogs edition cross-check, retailer links in a separate table with an affiliate disclosure, donation link | Later |

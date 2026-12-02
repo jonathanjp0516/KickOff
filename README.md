@@ -4,6 +4,7 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 
 > Streaming helps people discover music. This helps them find the records worth owning.
 
+- In English, 繁體中文 and 日本語 (`/`, `/zh-TW/`, `/ja/`).
 - No accounts, cookies, analytics or trackers. Your list is processed in your browser.
 - Real data only: every result links to its MusicBrainz release and release group.
 - Live, remix, karaoke, demo and re-recorded versions are never treated as the studio original. Uncertain matches are marked and explained.
@@ -17,7 +18,7 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 ```bash
 npm install
 npm run dev     # http://localhost:8787
-npm run check   # typecheck + 115 offline tests
+npm run check   # typecheck + offline tests
 ```
 
 ## Layout
@@ -32,9 +33,11 @@ src/core/      matching engine (pure TS, runs in the browser and Node)
   parse.ts       paste / CSV / manual input; InputProvider for future imports
   mb.ts          MusicBrainz query building + response pruning
 src/worker/    Cloudflare Worker: /api routes, cache, MbGate Durable Object
+src/i18n/      en / zh-TW / ja dictionaries, formatting, site settings (URL, donation link)
 src/client/    browser UI (no framework)
+site/          page template; `npm run build` renders one page per language
 public/        static assets
-scripts/       spike.ts (Phase 0), cli.ts, build
+scripts/       build.ts, spike.ts (Phase 0), cli.ts, og/ (share images)
 test/          unit tests + recorded real MusicBrainz responses
 docs/          ARCHITECTURE.md, OPERATIONS.md, PHASE0_REPORT.md
 ```

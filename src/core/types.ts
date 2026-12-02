@@ -35,8 +35,28 @@ export interface AcceptedRecording {
   lengthMs: number | null;
   versionClass: VersionClass;
   confidence: Confidence;
-  /** Human-readable explanation of the confidence assignment. */
+  /** Why this confidence was assigned, as a code + parameters (translatable). */
+  why: Reason;
+  /** The same explanation rendered in English (logs, CLI, reports). */
   reason: string;
+}
+
+export type ReasonCode =
+  | "version-exact" // requested non-studio version, exact title {cls, n}
+  | "version-unverified" // requested non-studio version, performance unverified {cls}
+  | "loose-title" // matched only after ignoring brackets {title}
+  | "primary" // reference recording {n}, variant adds {label}
+  | "own-album" // studio recording on the artist's own album {album}
+  | "variant" // different edit or mix {label}
+  | "same-length" // separate entry, matching length {len, ref}
+  | "length-unknown"
+  | "length-differs"; // {len, ref}
+
+export interface Reason {
+  code: ReasonCode;
+  params: Record<string, string | number>;
+  /** Matched through a performance name ("is person"). */
+  alias?: { credited: string; name: string };
 }
 
 export interface RejectedRecordingSummary {

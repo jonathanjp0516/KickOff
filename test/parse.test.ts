@@ -12,8 +12,8 @@ describe("parsePastedList", () => {
       ["Ben E. King", "Stand by Me"],
       ["Blur", "Song 2"],
     ]);
-    expect(r.errors).toHaveLength(1);
-    expect(r.errors[0]).toMatch(/line 7/);
+    expect(r.issues).toEqual([{ code: "unsplittable", line: 7, text: "nonsense" }]);
+    expect(r.errors[0]).toMatch(/Line 7/);
   });
   it("keeps title suffixes after the first dash", () => {
     expect(parsePastedList("Queen - Bohemian Rhapsody - Remastered 2011").tracks[0]).toMatchObject({
@@ -52,6 +52,26 @@ describe("CSV", () => {
   it("reports rows missing data", () => {
     const r = parseCsv("artist,title\nBlur,\n");
     expect(r.tracks).toHaveLength(0);
-    expect(r.errors[0]).toMatch(/row 2/);
+    expect(r.issues).toEqual([{ code: "csv-missing", row: 2 }]);
+  });
+});
+
+describe("Japanese and Chinese input", () => {
+  it("accepts full-width dashes and full-width spaces as separators", () => {
+    const r = parsePastedList("宇多田ヒカル － First Love\n周杰倫　―　晴天\n澤野弘之 - βίος");
+    expect(r.tracks.map((t) => [t.artist, t.title])).toEqual([
+      ["宇多田ヒカル", "First Love"],
+      ["周杰倫", "晴天"],
+      ["澤野弘之", "βίος"],
+    ]);
+  });
+  it("does not split on the katakana long-vowel mark", () => {
+    expect(parsePastedList("ヨルシカ ー だから僕は音楽を辞めた").tracks).toHaveLength(0);
+  });
+  it.each([
+    ["アーティスト,曲名,アルバム\n宇多田ヒカル,First Love,First Love", "宇多田ヒカル", "First Love"],
+    ["歌名,歌手,專輯\n晴天,周杰倫,葉惠美", "周杰倫", "晴天"],
+  ])("reads CSV headers: %s", (csv, artist, title) => {
+    expect(parseCsv(csv).tracks[0]).toMatchObject({ artist, title });
   });
 });
