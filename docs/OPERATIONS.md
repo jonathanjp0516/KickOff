@@ -25,6 +25,12 @@ Tests never touch the network: `test/fixtures/mb/` holds pruned real MusicBrainz
 
 There are no secrets. OAuth integrations (Phase 3) would run in the browser with PKCE and need no server secret.
 
+## SEO and the site's address
+
+The public URL `https://kickoff.jonathanjp0516.workers.dev/` is written in `public/index.html` (canonical, Open Graph, JSON-LD), `public/robots.txt` and `public/sitemap.xml`. If you move to a custom domain, update all three, then submit the sitemap in Google Search Console. A custom domain also ranks and shares better than a `workers.dev` address.
+
+`public/og-image.png` (social share preview) and `public/apple-touch-icon.png` are generated from `scripts/og/` with `npm run images`. Cloudflare prepends its own AI "content signals" comments to `robots.txt`; that's expected.
+
 ## Deploy and rollback
 
 ```bash

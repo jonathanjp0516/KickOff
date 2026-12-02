@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://kickoff.jonathanjp0516.workers.dev/sitemap.xml
