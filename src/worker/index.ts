@@ -38,9 +38,22 @@ export class MbGate extends DurableObject<Env> {
   }
 }
 
+/**
+ * Google Search Console HTML-file verification: answer 200 at the exact
+ * "/googleXXXX.html" URL. The file itself lives in public/; asset routing would
+ * otherwise 307-redirect to the extensionless path.
+ */
+async function serveVerificationFile(req: Request, env: Env, name: string): Promise<Response> {
+  const asset = await env.ASSETS.fetch(new Request(new URL(`/${name.replace(/\.html$/, "")}`, req.url), { method: "GET" }));
+  if (!asset.ok) return new Response("Not found", { status: 404 });
+  return new Response(asset.body, { headers: { "content-type": "text/html; charset=utf-8", "x-content-type-options": "nosniff" } });
+}
+
 export default {
   async fetch(req: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     const url = new URL(req.url);
+    const verification = /^\/(google[0-9a-f]{16}\.html)$/.exec(url.pathname);
+    if (verification) return serveVerificationFile(req, env, verification[1]!);
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(req);
 
     const cache = (caches as unknown as { default: Cache }).default;
