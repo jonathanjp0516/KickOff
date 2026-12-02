@@ -20,6 +20,8 @@ export const zhTW: Dict = {
   "input.example": "填入範例",
   "input.addRow": "＋ 再加一首",
   "input.csvLabel": "含歌手與歌名欄位的 CSV（例如匯出的歌單）。檔案只在你的瀏覽器中讀取，不會上傳。",
+  "input.csvChoose": "選擇 CSV 檔案",
+  "input.csvNone": "尚未選擇檔案",
   "input.go": "尋找專輯",
   "input.stop": "停止",
 

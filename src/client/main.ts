@@ -123,6 +123,7 @@ $("example").addEventListener("click", () => {
 
 $<HTMLInputElement>("csv").addEventListener("change", async (e) => {
   const f = (e.target as HTMLInputElement).files?.[0];
+  $("csv-name").textContent = f ? f.name : d["input.csvNone"];
   if (!f) return;
   if (f.size > 2_000_000) {
     $("csv-info").textContent = t("ui.csvTooBig");

@@ -76,7 +76,21 @@ describe("generated pages", () => {
     expect(html).toContain('src="/app.js"');
   });
   it("hides the donation section while no link is configured", () => {
-    expect(renderPage(template, LOCALES[0]!)).not.toContain("donate-link");
+    const saved = { ...DONATION };
+    Object.assign(DONATION, { url: "", platform: "" });
+    try {
+      expect(renderPage(template, LOCALES[0]!)).not.toContain("donate-link");
+    } finally {
+      Object.assign(DONATION, saved);
+    }
+  });
+  it("links the donation button to Ko-fi on every page", () => {
+    for (const l of LOCALES) expect(renderPage(template, l)).toContain('href="https://ko-fi.com/jonathanjp0516" rel="noopener"');
+  });
+  it.each(LOCALES)("$code file picker text comes from the page language, not the browser", (l) => {
+    const html = renderPage(template, l);
+    expect(html).toContain(`<label for="csv" class="file-button">${l.dict["input.csvChoose"]}</label>`);
+    expect(html).toContain(`<span id="csv-name" class="muted">${l.dict["input.csvNone"]}</span>`);
   });
   it.each(LOCALES)("$code shows the donation disclaimer before the button once a link is set", (l) => {
     const saved = { ...DONATION };

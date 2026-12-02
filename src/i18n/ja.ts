@@ -21,6 +21,8 @@ export const ja: Dict = {
   "input.example": "例を入力する",
   "input.addRow": "＋ 曲を追加",
   "input.csvLabel": "アーティスト列と曲名列のあるCSV（プレイリストの書き出しなど）。ファイルはブラウザ内で読み込まれ、アップロードはされません。",
+  "input.csvChoose": "CSVファイルを選択",
+  "input.csvNone": "ファイルが選択されていません",
   "input.go": "アルバムを探す",
   "input.stop": "中止",
 

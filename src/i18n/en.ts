@@ -32,6 +32,8 @@ export const en = {
   "input.example": "Fill in an example",
   "input.addRow": "+ Add another song",
   "input.csvLabel": "CSV with artist and title columns (e.g. a playlist export). The file is read in your browser and never uploaded.",
+  "input.csvChoose": "Choose CSV file",
+  "input.csvNone": "No file chosen",
   "input.go": "Find albums",
   "input.stop": "Stop",
 

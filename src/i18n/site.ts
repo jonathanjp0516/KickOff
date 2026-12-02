@@ -37,8 +37,8 @@ export function localeOf(lang: string | null | undefined): Locale {
  * It is a plain link: no third-party widget or script is loaded.
  */
 export const DONATION: { url: string; platform: string } = {
-  url: "",
-  platform: "",
+  url: "https://ko-fi.com/jonathanjp0516",
+  platform: "Ko-fi",
 };
 
 /** Example list per language (songs verified against MusicBrainz). */

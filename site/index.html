@@ -44,8 +44,14 @@
     </div>
 
     <div class="tabpanel" data-panel="csv" role="tabpanel" aria-labelledby="tab-csv" hidden>
-      <label for="csv">{{input.csvLabel}}</label>
-      <input type="file" id="csv" accept=".csv,.tsv,text/csv,text/plain">
+      <p id="csv-desc">{{input.csvLabel}}</p>
+      <!-- The native file control's text follows the browser's language, so it is
+           visually hidden (still focusable) and replaced by a translated label. -->
+      <div class="file-picker">
+        <input type="file" id="csv" class="visually-hidden" accept=".csv,.tsv,text/csv,text/plain" aria-describedby="csv-desc csv-name">
+        <label for="csv" class="file-button">{{input.csvChoose}}</label>
+        <span id="csv-name" class="muted">{{input.csvNone}}</span>
+      </div>
       <p id="csv-info" class="muted"></p>
     </div>
 
