@@ -17,7 +17,7 @@ Tests never touch the network: `test/fixtures/mb/` holds pruned real MusicBrainz
 
 | Setting | Purpose |
 |---|---|
-| `vars.MB_USER_AGENT` | **Must be set before deploying**: `AppName/version ( contact-url-or-email )`, as MusicBrainz requires. |
+| `vars.MB_USER_AGENT` | `AppName/version ( contact-url-or-email )`, as MusicBrainz requires. Set to the GitHub repository URL; bump the version on releases. |
 | `durable_objects` `MB_GATE` | Global upstream pacer (1 req / 1.1 s). One instance, holds no stored state. |
 | `ratelimits` `CLIENT_LIMITER` | 60 uncached lookups per minute per IP. Remove the block to disable. |
 | `assets.run_worker_first: ["/api/*"]` | Static files are served without running Worker code. |

@@ -5,7 +5,7 @@ import { DirectMbSource } from "../../src/core/direct-source";
 import { Pacer } from "../../src/core/pacer";
 
 export const USER_AGENT =
-  process.env.MB_USER_AGENT ?? "PlaylistToAlbum/0.1 (development; contact via project repository)";
+  process.env.MB_USER_AGENT ?? "PlaylistToAlbum/0.1 ( https://github.com/jonathanjp0516/Kickoff )";
 
 export class DirStore implements KvStore {
   constructor(private readonly dir: string) {

@@ -16,8 +16,8 @@
   // Per-client limit on *uncached* lookups (60 per minute per IP, in-memory at the edge; never stored by us).
   "ratelimits": [{ "name": "CLIENT_LIMITER", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }],
   "vars": {
-    // REQUIRED before deploying: MusicBrainz asks for an app name, version and a contact URL or email.
-    "MB_USER_AGENT": "PlaylistToAlbum/0.1 ( set-a-contact-url-before-deploying )"
+    // MusicBrainz requires an app name, version and a contact URL or email. Bump the version on releases.
+    "MB_USER_AGENT": "PlaylistToAlbum/0.1 ( https://github.com/jonathanjp0516/Kickoff )"
   },
   "observability": { "enabled": false }
 }
