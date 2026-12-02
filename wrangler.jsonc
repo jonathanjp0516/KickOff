@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "playlist-to-album",
+  "name": "kickoff",
   "main": "src/worker/index.ts",
   "compatibility_date": "2026-10-01",
   "assets": {
