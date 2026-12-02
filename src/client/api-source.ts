@@ -1,4 +1,4 @@
-import type { MbArtistSearch, MbRecordingSearch, MbRelease, RecordingQuery } from "../core/mb";
+import type { MbArtist, MbArtistSearch, MbRecordingSearch, MbRelease, RecordingQuery } from "../core/mb";
 import type { MetadataSource } from "../core/source";
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
@@ -24,10 +24,17 @@ export class ApiSource implements MetadataSource {
   }
 
   searchRecordings(q: RecordingQuery): Promise<MbRecordingSearch> {
-    return this.get("/api/recordings", q.artistId ? { title: q.title, arid: q.artistId } : { title: q.title, artist: q.artist ?? "" });
+    return this.get("/api/recordings", {
+      title: q.title,
+      ...(q.artistIds?.length ? { arid: q.artistIds.join(",") } : { artist: q.artist ?? "" }),
+      ...(q.matchTerms ? { terms: "1" } : {}),
+    });
   }
   searchArtists(name: string): Promise<MbArtistSearch> {
     return this.get("/api/artists", { name });
+  }
+  getArtist(id: string): Promise<MbArtist> {
+    return this.get(`/api/artist/${encodeURIComponent(id)}`);
   }
   getRelease(id: string): Promise<MbRelease> {
     return this.get(`/api/release/${encodeURIComponent(id)}`);

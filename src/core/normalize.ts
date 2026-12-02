@@ -19,6 +19,75 @@ export function fold(s: string): string {
     .replace(/\s+/g, " ");
 }
 
+// ---------------------------------------------------------------------------
+// Look-alike characters. Streaming services and MusicBrainz often spell
+// stylised titles differently: "sh0ut" (zero) vs "shØut" (O with stroke),
+// "βios" (Greek beta + Latin "ios") vs "βίος" (all Greek). Comparison keys map
+// such characters onto one Latin skeleton; search fallbacks rewrite the query.
+// ---------------------------------------------------------------------------
+
+/** Greek -> Latin, chosen by visual similarity where a look-alike exists. */
+const GREEK_TO_LATIN: Record<string, string> = {
+  α: "a", β: "b", γ: "y", δ: "d", ε: "e", ζ: "z", η: "n", θ: "th", ι: "i", κ: "k", λ: "l", μ: "m",
+  ν: "v", ξ: "x", ο: "o", π: "p", ρ: "p", σ: "s", ς: "s", τ: "t", υ: "u", φ: "ph", χ: "x", ψ: "ps", ω: "w",
+};
+/** Latin letters NFKD does not decompose. */
+const LATIN_SPECIAL: Record<string, string> = { ø: "o", æ: "ae", œ: "oe", ß: "ss", đ: "d", ł: "l", ı: "i", þ: "th", ð: "d" };
+
+const GREEK_RE = /\p{Script=Greek}/u;
+const LATIN_RE = /\p{Script=Latin}/u;
+
+/**
+ * Comparison key over folded text: Greek and special Latin letters become
+ * plain Latin, and a zero inside a word that also has letters becomes "o".
+ * Used only for equality checks, never displayed.
+ */
+export function skeleton(folded: string): string {
+  return folded
+    .split(" ")
+    .map((tok) => {
+      let t = [...tok].map((c) => GREEK_TO_LATIN[c] ?? LATIN_SPECIAL[c] ?? c).join("");
+      if (/\p{L}/u.test(t) && /\d/.test(t)) t = t.replace(/0/g, "o");
+      return t;
+    })
+    .join(" ");
+}
+
+/** Latin look-alikes of Greek letters, for rewriting mixed-script words. */
+const LATIN_TO_GREEK: Record<string, string> = {
+  a: "α", b: "β", e: "ε", i: "ι", k: "κ", n: "η", o: "ο", p: "ρ", s: "σ", t: "τ", u: "υ", v: "ν", x: "χ", y: "γ",
+};
+
+/**
+ * Alternative spellings to search for when the title as typed finds nothing.
+ * MusicBrainz search folds accents and Ø->o itself, but not digits or mixed
+ * scripts. Returns variants other than `title`, most likely first.
+ */
+export function titleSearchVariants(title: string): string[] {
+  const words = title.split(/(\s+)/);
+  // "sh0ut" -> "shout": zero inside a word that also has letters.
+  const deZero = words.map((w) => (/\p{L}/u.test(w) && /0/.test(w) ? w.replace(/0/g, "o") : w)).join("");
+  // "βios" -> "βιοσ": a word mixing Greek and Latin is written fully in Greek.
+  const greek = words
+    .map((w) => (GREEK_RE.test(w) && LATIN_RE.test(w) ? [...w].map((c) => LATIN_TO_GREEK[c.toLowerCase()] ?? c).join("") : w))
+    .join("");
+  return [...new Set([deZero, greek])].filter((v) => v !== title);
+}
+
+/**
+ * Punctuation inside a word ("E.M.A", "YouSeeBIGGIRL/T:T") makes the search
+ * engine tokenise differently from the stored title ("E・M・A"), and a phrase
+ * ending in a stopword ("a") then matches nothing. Such titles get one extra
+ * every-word-required query; exact title comparison still happens locally.
+ */
+export function needsTermQuery(title: string): boolean {
+  return /[\p{L}\p{N}][^\p{L}\p{N}\s]+[\p{L}\p{N}]/u.test(title);
+}
+
+export function titleTerms(title: string): string[] {
+  return title.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+}
+
 export function foldArtist(s: string): string {
   return fold(s).replace(/^the /, "");
 }
@@ -64,7 +133,7 @@ const VERSION_RULES: Array<[VersionClass, RegExp]> = [
   ["demo", /\b(demo|4 ?track|four track|home recording|rough mix|work tape|early version|alternate take|alt take|outtake|take \d+|rehearsal)\b/],
   ["other", /\b(commentary|interview|voice memo|sped up|slowed|nightcore|reverb|8d|snippet|excerpt|reprise|medley|cover|tribute)\b/],
   ["studio", /\b(remaster|remastered|original|album version|lp version|original version|original mix)\b/],
-  ["variant", /\b(edit|radio edit|single version|single edit|mono|stereo|mix|extended|clean|explicit|dirty|censored|short version|long version|version|atmos|binaural|spatial)\b/],
+  ["variant", /\b(tv size|tv version|tv edit|short size|movie size|game size|edit|radio edit|single version|single edit|mono|stereo|mix|extended|clean|explicit|dirty|censored|short version|long version|version|atmos|binaural|spatial)\b/],
 ];
 
 /** Classify free text (tags and/or MB disambiguation). Returns null if no keyword. */
@@ -143,8 +212,8 @@ export function splitTitle(title: string): TitleParts {
   const base = fold([neutralKept, ...neutralDashTags].join(" "));
 
   return {
-    base,
-    core: fold(coreOnly),
+    base: skeleton(base),
+    core: skeleton(fold(coreOnly)),
     tags,
     versionClass,
     queryTitle: neutralKept.replace(/\s+/g, " ").trim() || title.trim(),

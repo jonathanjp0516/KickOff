@@ -10,8 +10,8 @@
  *    never treated as the studio original (and vice versa);
  *  - only releases with status "Official" are used.
  */
-import { VARIOUS_ARTISTS_ID, creditString, type MbRecording, type MbRecordingSearch, type MbRelease } from "./mb";
-import { classifyText, combineClasses, fold, foldArtist, inputArtistNames, queryArtist, splitTitle } from "./normalize";
+import { MAX_ARTIST_IDS, VARIOUS_ARTISTS_ID, creditString, type RecordingQuery, type MbRecording, type MbRecordingSearch, type MbRelease } from "./mb";
+import { classifyText, combineClasses, fold, foldArtist, inputArtistNames, queryArtist, needsTermQuery, splitTitle, titleSearchVariants } from "./normalize";
 import type { MetadataSource } from "./source";
 import type {
   AcceptedRecording,
@@ -35,6 +35,26 @@ export interface ResolvedTrack {
   appearances: Array<{ release: ReleaseInfo; appearance: ReleaseAppearance }>;
 }
 
+/**
+ * An artist plus the names MusicBrainz records as the same person
+ * ("is person": e.g. SawanoHiroyuki[nZk] is a performance name of 澤野弘之).
+ */
+async function performanceNames(source: MetadataSource, id: string, name: string) {
+  const ids = [id];
+  const notes = new Map<string, string>();
+  try {
+    const a = await source.getArtist(id);
+    for (const r of a.relations ?? []) {
+      if (r.type !== "is person" || ids.includes(r.artist.id) || ids.length >= MAX_ARTIST_IDS) continue;
+      ids.push(r.artist.id);
+      notes.set(r.artist.id, `Credited as "${r.artist.name}", which MusicBrainz records as the same person as ${name}.`);
+    }
+  } catch {
+    // Relations are an enhancement; fall back to the artist alone.
+  }
+  return { ids, notes };
+}
+
 export function releaseInfo(r: MbRelease): ReleaseInfo {
   const ac = r["artist-credit"];
   const rg = r["release-group"];
@@ -56,9 +76,9 @@ export function releaseInfo(r: MbRelease): ReleaseInfo {
   };
 }
 
-function artistMatches(rec: MbRecording, wanted: string[], artistId?: string): boolean {
+function artistMatches(rec: MbRecording, wanted: string[], artistIds?: string[]): boolean {
   const ac = rec["artist-credit"] ?? [];
-  if (artistId) return ac.some((c) => c.artist.id === artistId);
+  if (artistIds?.length) return ac.some((c) => artistIds.includes(c.artist.id));
   const names = new Set<string>([foldArtist(creditString(ac))]);
   for (const c of ac) {
     names.add(foldArtist(c.name));
@@ -110,7 +130,11 @@ export function resolveFromSearch(
   input: InputTrack,
   inputIndex: number,
   search: MbRecordingSearch,
-  opts: { artistId?: string } = {},
+  opts: {
+    artistIds?: string[];
+    /** Performance names: credited id -> how to explain it to the user. */
+    aliasNotes?: Map<string, string>;
+  } = {},
 ): ResolvedTrack {
   const inParts = splitTitle(input.title);
   const intent = versionFamily(inParts.versionClass);
@@ -130,7 +154,7 @@ export function resolveFromSearch(
   for (const rec of search.recordings) {
     const releases = (rec.releases ?? []).filter(isUsableRelease);
     if (!releases.length) continue; // nothing official to own
-    if (!artistMatches(rec, wantedArtists, opts.artistId)) {
+    if (!artistMatches(rec, wantedArtists, opts.artistIds)) {
       reject("artist-mismatch");
       continue;
     }
@@ -203,6 +227,9 @@ export function resolveFromSearch(
           : `Same title and artist, but length differs (${secs(len)} vs ${secs(primaryLen)}); probably a different edit or recording.`;
     }
 
+    const aliasNote = (c.rec["artist-credit"] ?? []).map((a) => opts.aliasNotes?.get(a.artist.id)).find(Boolean);
+    if (aliasNote) reason += ` ${aliasNote}`;
+
     accepted.push({
       recordingId: c.rec.id,
       title: c.rec.title,
@@ -262,26 +289,51 @@ export function resolveFromSearch(
 }
 
 /**
- * Full resolution for one input track: name-based query, then (if nothing
- * matched on artist) an alias-aware artist lookup and an MBID-based query.
- * At most 3 upstream requests per track; usually 1.
+ * Full resolution for one input track:
+ *  1. name-based query with the title as typed, then with look-alike spellings
+ *     ("sh0ut" -> "shout", "βios" -> "βιοσ") and, for titles with punctuation
+ *     inside words ("E.M.A"), an every-word query, until something matches;
+ *  2. if the artist name found nothing, an alias-aware artist lookup plus its
+ *     MusicBrainz performance names ("is person"), and an MBID-based query
+ *     for each title spelling.
+ * Usually 1 upstream request. Titles needing no fallback spellings cost at
+ * most 3 when nothing matches; the worst case (several spellings) is 10.
  */
 export async function resolveTrack(source: MetadataSource, input: InputTrack, inputIndex: number): Promise<ResolvedTrack> {
   const title = splitTitle(input.title).queryTitle;
+  const titles: Array<Pick<RecordingQuery, "title" | "matchTerms">> = [
+    { title },
+    ...titleSearchVariants(title).map((t) => ({ title: t })),
+    ...(needsTermQuery(title) ? [{ title, matchTerms: true }] : []),
+  ];
   try {
-    const first = resolveFromSearch(input, inputIndex, await source.searchRecordings({ title, artist: queryArtist(input.artist) }));
-    if (first.resolution.status === "matched") return first;
+    const tried: ResolvedTrack[] = [];
+    for (const t of titles) {
+      const r = resolveFromSearch(input, inputIndex, await source.searchRecordings({ ...t, artist: queryArtist(input.artist) }));
+      if (r.resolution.status === "matched") return r;
+      tried.push(r);
+    }
 
-    const artistMiss = first.resolution.searchedCount === 0 || first.resolution.rejected.some((r) => r.versionClass === "artist-mismatch");
-    if (!artistMiss) return first;
-
-    const artists = await source.searchArtists(queryArtist(input.artist));
-    const top = artists.artists[0];
-    if (!top || (top.score ?? 0) < 90) return first;
-    const second = resolveFromSearch(input, inputIndex, await source.searchRecordings({ title, artistId: top.id }), {
-      artistId: top.id,
-    });
-    return second.resolution.status === "matched" || second.resolution.searchedCount > 0 ? second : first;
+    const artistMiss = tried.some(
+      (r) => r.resolution.searchedCount === 0 || r.resolution.rejected.some((x) => x.versionClass === "artist-mismatch"),
+    );
+    if (artistMiss) {
+      const artists = await source.searchArtists(queryArtist(input.artist));
+      const top = artists.artists[0];
+      if (top && (top.score ?? 0) >= 90) {
+        const { ids, notes } = await performanceNames(source, top.id, top.name);
+        for (const t of titles) {
+          const r = resolveFromSearch(input, inputIndex, await source.searchRecordings({ ...t, artistIds: ids }), {
+            artistIds: ids,
+            aliasNotes: notes,
+          });
+          if (r.resolution.status === "matched") return r;
+          tried.push(r);
+        }
+      }
+    }
+    // Nothing matched: report the most informative attempt.
+    return tried.find((r) => r.resolution.status === "only-other-versions") ?? tried.find((r) => r.resolution.searchedCount > 0) ?? tried[0]!;
   } catch (err) {
     return {
       resolution: {

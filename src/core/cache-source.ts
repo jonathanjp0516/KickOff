@@ -2,7 +2,7 @@
  * Key/value caching wrapper around any MetadataSource. The store is injected:
  * a directory of JSON files (Node scripts, test fixtures) or an in-memory Map.
  */
-import type { MbArtistSearch, MbRecordingSearch, MbRelease, RecordingQuery } from "./mb";
+import type { MbArtist, MbArtistSearch, MbRecordingSearch, MbRelease, RecordingQuery } from "./mb";
 import type { MetadataSource } from "./source";
 
 export interface KvStore {
@@ -23,10 +23,10 @@ export function slug(s: string): string {
 }
 
 export function cacheKey(kind: "recording", q: RecordingQuery): string;
-export function cacheKey(kind: "artist" | "release", s: string): string;
+export function cacheKey(kind: "artist" | "artist-id" | "release", s: string): string;
 export function cacheKey(kind: string, q: RecordingQuery | string): string {
   if (typeof q === "string") return `${kind}__${slug(q)}`;
-  return `recording__${slug(q.title)}__${q.artistId ? `arid-${q.artistId}` : slug(q.artist ?? "")}`;
+  return `recording__${slug(q.title)}__${q.artistIds?.length ? `arid-${q.artistIds.join("+")}` : slug(q.artist ?? "")}${q.matchTerms ? "__terms" : ""}`;
 }
 
 export class CachingSource implements MetadataSource {
@@ -50,6 +50,9 @@ export class CachingSource implements MetadataSource {
   }
   getRelease(id: string): Promise<MbRelease> {
     return this.through(cacheKey("release", id), (s) => s.getRelease(id));
+  }
+  getArtist(id: string): Promise<MbArtist> {
+    return this.through(cacheKey("artist-id", id), (s) => s.getArtist(id));
   }
 }
 

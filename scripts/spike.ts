@@ -24,6 +24,7 @@ const counted: MetadataSource = {
   searchRecordings: (q) => (calls++, inner.searchRecordings(q)),
   searchArtists: (n) => (calls++, inner.searchArtists(n)),
   getRelease: (id) => (calls++, inner.getRelease(id)),
+  getArtist: (id) => (calls++, inner.getArtist(id)),
 };
 
 const pct = (x: number | null) => (x === null ? "n/a" : `${Math.round(x * 100)}%`);

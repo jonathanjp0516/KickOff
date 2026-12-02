@@ -4,12 +4,15 @@
  * requires, paces requests, retries on 503, and prunes responses.
  */
 import {
+  artistLookupUrl,
   artistSearchUrl,
+  pruneArtist,
   pruneArtistSearch,
   pruneRecordingSearch,
   pruneRelease,
   recordingSearchUrl,
   releaseLookupUrl,
+  type MbArtist,
   type MbArtistSearch,
   type MbRecordingSearch,
   type MbRelease,
@@ -55,6 +58,9 @@ export class DirectMbSource implements MetadataSource {
   }
   async searchArtists(name: string): Promise<MbArtistSearch> {
     return pruneArtistSearch(await fetchMbJson<MbArtistSearch>(artistSearchUrl(name), this.o));
+  }
+  async getArtist(id: string): Promise<MbArtist> {
+    return pruneArtist(await fetchMbJson<MbArtist>(artistLookupUrl(id), this.o));
   }
   async getRelease(id: string): Promise<MbRelease> {
     return pruneRelease(await fetchMbJson<MbRelease>(releaseLookupUrl(id), this.o));

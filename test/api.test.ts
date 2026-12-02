@@ -30,6 +30,19 @@ describe("API", () => {
     expect(upstream).toHaveBeenCalledTimes(1);
   });
 
+  it("supports performance-name artist ids, every-word queries and artist lookups", async () => {
+    const upstream = vi.fn(async () => json({ count: 0, recordings: [] }));
+    const deps = { upstream, cache: memCache() };
+    const a = "60d2ea34-1912-425f-bf9c-fc544e4448cd";
+    const b = "cb191900-8ad8-46b9-b021-a093ee2b2f9b";
+    expect((await get(`/api/recordings?title=E.M.A&arid=${a},${b}&terms=1`, deps)).status).toBe(200);
+    expect(upstream).toHaveBeenLastCalledWith({ op: "searchRecordings", arg: { title: "E.M.A", artistIds: [a, b], matchTerms: true } });
+    expect((await get(`/api/artist/${a}`, deps)).status).toBe(200);
+    expect(upstream).toHaveBeenLastCalledWith({ op: "getArtist", arg: a });
+    const six = Array(6).fill(a).join(",");
+    expect((await get(`/api/recordings?title=x&arid=${six}`, deps)).status).toBe(400);
+  });
+
   it("validates input", async () => {
     const deps = { upstream: vi.fn(), cache: null };
     expect((await get("/api/recordings?title=x", deps)).status).toBe(400);

@@ -1,4 +1,4 @@
-import type { MbArtistSearch, MbRecordingSearch, MbRelease, RecordingQuery } from "./mb";
+import type { MbArtist, MbArtistSearch, MbRecordingSearch, MbRelease, RecordingQuery } from "./mb";
 
 /**
  * Where metadata comes from. Implementations:
@@ -10,4 +10,6 @@ export interface MetadataSource {
   searchRecordings(q: RecordingQuery): Promise<MbRecordingSearch>;
   searchArtists(name: string): Promise<MbArtistSearch>;
   getRelease(id: string): Promise<MbRelease>;
+  /** Artist with its performance-name ("is person") relations. */
+  getArtist(id: string): Promise<MbArtist>;
 }

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { classifyText, fold, inputArtistNames, queryArtist, splitTitle } from "../src/core/normalize";
+import { classifyText, fold, inputArtistNames, needsTermQuery, queryArtist, splitTitle, titleSearchVariants, titleTerms } from "../src/core/normalize";
 
 describe("fold", () => {
   it("unifies typographic punctuation and diacritics", () => {
@@ -80,4 +80,34 @@ describe("Phase 1 end-to-end findings", () => {
     ["Let Down (Thom 4track)", "demo"],
     ["Get Lucky (DMC Hotmix)", "remix"],
   ])("%s -> %s", (title, cls) => expect(splitTitle(title).versionClass).toBe(cls));
+});
+
+describe("look-alike characters (Phase 1: Hiroyuki Sawano titles)", () => {
+  it("compares mixed-script and stylised spellings equal", () => {
+    expect(splitTitle("βios").base).toBe(splitTitle("βίος").base);
+    expect(splitTitle("sh0ut").base).toBe(splitTitle("shØut").base);
+    expect(splitTitle("E.M.A").base).toBe(splitTitle("E・M・A").base);
+  });
+  it("keeps genuinely different titles apart", () => {
+    expect(splitTitle("βίος").base).not.toBe(splitTitle("βίος-δ").base);
+    expect(splitTitle("Song 2").base).toBe("song 2"); // standalone digits are untouched
+    expect(splitTitle("1979").base).toBe("1979");
+  });
+  it("offers search spellings only when they differ", () => {
+    expect(titleSearchVariants("sh0ut")).toEqual(["shout"]);
+    expect(titleSearchVariants("βios")).toEqual(["βιοσ"]);
+    expect(titleSearchVariants("Karma Police")).toEqual([]);
+    expect(titleSearchVariants("Song 2")).toEqual([]);
+  });
+  it("uses an every-word query only for punctuation inside words", () => {
+    expect(needsTermQuery("E.M.A")).toBe(true);
+    expect(needsTermQuery("YouSeeBIGGIRL/T:T")).toBe(true);
+    expect(needsTermQuery("Karma Police")).toBe(false);
+    expect(needsTermQuery("Don't Stop Me Now")).toBe(true); // harmless: only tried if the phrase found nothing
+    expect(titleTerms("YouSeeBIGGIRL/T:T")).toEqual(["YouSeeBIGGIRL", "T", "T"]);
+  });
+  it("treats anime TV-size edits as a different edit", () => {
+    expect(splitTitle("&Z (TV size)").versionClass).toBe("variant");
+    expect(classifyText("DJ-mixed: MiX ~SACRA MUSIC~")).toBe("remix");
+  });
 });

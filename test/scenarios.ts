@@ -195,6 +195,54 @@ export const SCENARIOS: Scenario[] = [
     ],
   },
   {
+    id: "stylised-titles",
+    name: "Stylised titles: Hiroyuki Sawano",
+    challenge:
+      'Streaming spellings differ from MusicBrainz: "βios" vs "βίος", "sh0ut" (zero) vs "shØut", "E.M.A" vs "E・M・A"; ' +
+      "vocal tracks are credited to the performance name SawanoHiroyuki[nZk].",
+    tracks: [
+      t("澤野弘之", "βios"),
+      t("Hiroyuki Sawano", "sh0ut"),
+      t("SawanoHiroyuki[nZk], Tielle, Gemie", "sh0ut"),
+      t("澤野弘之", "E.M.A"),
+      t("澤野弘之", "&Z"),
+      t("澤野弘之", "YouSeeBIGGIRL/T:T"),
+    ],
+    rank: { mode: "coverage" },
+    expect: [
+      {
+        description: "All six inputs resolve",
+        check: (_r, run) => run.resolvedInputs.length === 6 || `resolved ${run.resolvedInputs.length}/6: missing ${run.resolutions.filter((r) => r.status !== "matched").map((r) => r.input.title).join(", ")}`,
+      },
+      {
+        description: '"sh0ut" resolves to the studio "shØut", never the live, DJ-mixed or instrumental versions',
+        check: (_r, run) => {
+          const acc = run.resolutions.filter((r) => r.input.title === "sh0ut").flatMap((r) => r.accepted);
+          const bad = acc.find((a) => !["studio", "variant"].includes(a.versionClass) || a.title !== "shØut");
+          return (acc.length > 0 && !bad) || `accepted ${bad?.title} (${bad?.versionClass} ${bad?.disambiguation})`;
+        },
+      },
+      {
+        description: '"&Z (TV size)" is never counted as the verified studio recording',
+        check: (_r, run) => {
+          const tv = run.resolutions.flatMap((r) => r.accepted).find((a) => /tv size/i.test(a.title));
+          return !tv || (tv.versionClass === "variant" && tv.confidence === "medium") || `${tv.versionClass}/${tv.confidence}`;
+        },
+      },
+      {
+        description: "Top result is a physical [nZk] best-of containing both sh0ut and &Z",
+        check: (r, run) => {
+          const x = top(r);
+          const titles = new Set(x?.edition.appearances.map((a) => run.resolutions[a.inputIndex]!.input.title));
+          return (
+            (/BEST OF VOCAL WORKS \[nZk\] 2/.test(x?.album.title ?? "") && x?.edition.formatKind === "physical" && titles.has("sh0ut") && titles.has("&Z")) ||
+            `got ${titleOf(x)}`
+          );
+        },
+      },
+    ],
+  },
+  {
     id: "greatest-hits",
     name: "Greatest hits vs studio albums: Queen",
     challenge: "Five hits from four studio albums; a compilation by the artist covers all of them.",

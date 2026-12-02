@@ -77,11 +77,11 @@ No table holds playlists, sessions, users or tokens.
 
 ## 4. Recording-to-release matching algorithm
 
-For each input track, at most 3 upstream calls and usually 1 (`src/core/match.ts`):
+For each input track, usually 1 upstream call (`src/core/match.ts`). A song that isn't found costs at most 3, or up to 10 when its title has look-alike characters or punctuation inside words:
 
-1. **Normalise the input.** Fold Unicode and diacritics, unify typographic quotes and dashes, `&`→`and`. Split the title into a *base* plus *tags* (bracketed segments and dash suffixes such as `- Remastered 2011` or `-Strings Mix-`). Remaster tags and `feat.` tags are dropped. Tags are classified into a **version class**: studio, variant (edit/mix), live, remix, instrumental/karaoke, acoustic, demo, re-recording, other. The input's own tags set the *intent* ("Hotel California (Live)" means live only).
+1. **Normalise the input.** Fold Unicode and diacritics, unify typographic quotes and dashes, `&`→`and`. For comparisons, also map look-alike characters onto one Latin skeleton: Greek letters, `ø`/`Ø`, `ß`, and a zero inside a word that has letters (`βios` = `βίος`, `sh0ut` = `shØut`). Split the title into a *base* plus *tags* (bracketed segments and dash suffixes such as `- Remastered 2011` or `-Strings Mix-`). Remaster tags and `feat.` tags are dropped. Tags are classified into a **version class**: studio, variant (edit/mix), live, remix, instrumental/karaoke, acoustic, demo, re-recording, other. The input's own tags set the *intent* ("Hotel California (Live)" means live only).
 2. **Query**: `recording:"<title>" AND artist:"<first artist>" AND status:official AND video:false` with `limit=100`. One request returns each recording together with **all** its releases, including release group type, status, country, date, track count, medium format and track number. That is enough to rank without fetching each release.
-3. **Fallback for the artist.** If nothing matched on the artist, search the artist by name or alias (for example "Utada Hikaru" → 宇多田ヒカル) and repeat the query with `arid:<mbid>`.
+3. **Fallbacks.** If nothing matched, retry with look-alike spellings (`sh0ut`→`shout`; a word mixing Greek and Latin is written fully in Greek, `βios`→`βιοσ`). For punctuation inside words (`E.M.A` stored as `E・M・A`), also try an every-word query instead of the phrase. If the artist name found nothing, search the artist by name or alias (for example "Utada Hikaru" → 宇多田ヒカル), add its MusicBrainz performance names ("is person": 澤野弘之 → SawanoHiroyuki[nZk]), and repeat the queries with `arid:`.
 4. **Filter recordings.** The artist must match a credited artist (name, credit string, alias, or MBID). The title base must match exactly; matching only after removing all brackets is accepted but marked uncertain. The version class must belong to the same family as the intent. A recording whose official releases are *all* Live release groups is reclassified as live, because many live takes carry no label.
 5. **Pick a reference recording.** Prefer the one on the artist's own studio album (Album, no secondary type), then an unlabelled one, then the most widely released.
 6. **Assign confidence per accepted recording.**
@@ -100,8 +100,8 @@ For each input track, at most 3 upstream calls and usually 1 (`src/core/match.ts
 
 | Phase | Deliverable | Acceptance criteria | Status |
 |---|---|---|---|
-| 0 | Feasibility spike (`npm run spike`) | ≥ 90% of expectations pass on 10 hard scenarios using live data; gaps documented | **Done: 17/17** (`docs/PHASE0_REPORT.md`) |
-| 1a | Engine: normalise, match, aggregate, rank | Unit tests cover version classes, CSV/paste parsing, ranking semantics (10/10 vs 16/20), and edition choice; offline replay of recorded real responses | **Done: 70 tests** |
+| 0 | Feasibility spike (`npm run spike`) | ≥ 90% of expectations pass on 11 hard scenarios using live data; gaps documented | **Done: 21/21** (`docs/PHASE0_REPORT.md`) |
+| 1a | Engine: normalise, match, aggregate, rank | Unit tests cover version classes, CSV/paste parsing, ranking semantics (10/10 vs 16/20), and edition choice; offline replay of recorded real responses | **Done: 80 tests** |
 | 1b | Worker API: cache, gate, limiter | Allowlisted routes only; the cache answers repeats without upstream calls; upstream ≤ 1 req/s globally; 503/429 propagate with Retry-After | **Done** (unit tests, plus manual checks under `wrangler dev`) |
 | 1c | UI | A user pastes songs and sees albums with type, year, edition, format, counts, percentages, exact tracks, confidence, and MusicBrainz links; reranks without refetching; no third-party requests (CSP `default-src 'self'`) | **Done** (Playwright run against live data) |
 | 2 | Deploy | `wrangler deploy` with a real User-Agent contact; health check; rollback tested; cost reviewed after 30 days | Next |
@@ -121,4 +121,6 @@ What the spike showed (scenarios in `test/scenarios.ts`, live output in `docs/PH
 - **Format metadata is incomplete.** Some releases have no medium format and are shown as "format not recorded". The default filter includes them, labelled. *Gap:* medium formats appear in search results only for the media containing matched tracks.
 - **Search returns at most 100 recordings per page.** For extremely common titles, the studio master could in theory fall outside page 1. This hasn't happened in testing, because the `status:official` filter keeps results small (11–30). Monitor with the CLI.
 - **Availability cannot be inferred.** A release existing says nothing about whether it can be bought. The UI says so explicitly, and purchase links are deferred to Phase 3.
+- **Stylised titles** (Hiroyuki Sawano: `βios`, `sh0ut`, `E.M.A`) fail an exact phrase search because streaming and MusicBrainz spell them differently. Fixed with look-alike comparison keys, fallback spellings, an every-word query, and performance-name artists. Even on a single release, the track title (`sh0ut`) can differ from the recording title (`shØut`).
+- **Anime "TV size" edits** are classified as a different edit, not the studio recording.
 - **Classical music** (work, performer and conductor credits) is out of scope for the MVP heuristics.

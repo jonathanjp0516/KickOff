@@ -3,7 +3,7 @@
  * Pruned objects keep MusicBrainz field names, so the engine accepts either a
  * raw response or a pruned one.
  */
-import { escapePhrase } from "./normalize";
+import { escapePhrase, titleTerms } from "./normalize";
 
 export const MB_BASE = "https://musicbrainz.org/ws/2";
 export const VARIOUS_ARTISTS_ID = "89ad4ac3-39f7-470e-963a-56509c546377";
@@ -67,6 +67,13 @@ export interface MbRecordingSearch {
   recordings: MbRecording[];
 }
 
+/** Artist lookup, reduced to the "is person" relations (performance names). */
+export interface MbArtist {
+  id: string;
+  name: string;
+  relations?: Array<{ type: string; direction?: string; artist: { id: string; name: string } }>;
+}
+
 export interface MbArtistSearch {
   count: number;
   artists: Array<{ id: string; name: string; score?: number; disambiguation?: string; country?: string }>;
@@ -79,17 +86,24 @@ export interface MbArtistSearch {
 export interface RecordingQuery {
   title: string;
   artist?: string;
-  artistId?: string;
+  /** One artist, or an artist plus its performance names (MusicBrainz "is person"). */
+  artistIds?: string[];
+  /** Require every word of the title instead of the exact phrase. */
+  matchTerms?: boolean;
 }
 
 const MBID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 export const isMbid = (s: string) => MBID_RE.test(s);
 
 export function recordingSearchQuery(q: RecordingQuery): string {
-  const parts = [`recording:"${escapePhrase(q.title)}"`];
-  if (q.artistId) {
-    if (!isMbid(q.artistId)) throw new Error("invalid artist id");
-    parts.push(`arid:${q.artistId}`);
+  const terms = q.matchTerms ? titleTerms(q.title).slice(0, 12) : [];
+  const parts = [
+    terms.length ? `recording:(${terms.map((t) => `+"${escapePhrase(t)}"`).join(" ")})` : `recording:"${escapePhrase(q.title)}"`,
+  ];
+  if (q.artistIds?.length) {
+    if (q.artistIds.length > MAX_ARTIST_IDS || !q.artistIds.every(isMbid)) throw new Error("invalid artist id");
+    const ids = q.artistIds.map((id) => `arid:${id}`);
+    parts.push(ids.length === 1 ? ids[0]! : `(${ids.join(" OR ")})`);
   } else if (q.artist) {
     parts.push(`artist:"${escapePhrase(q.artist)}"`);
   }
@@ -107,6 +121,23 @@ export function artistSearchUrl(name: string): string {
   const n = escapePhrase(name);
   const p = new URLSearchParams({ query: `artist:"${n}" OR alias:"${n}"`, fmt: "json", limit: "5" });
   return `${MB_BASE}/artist?${p}`;
+}
+
+export const MAX_ARTIST_IDS = 5;
+
+export function artistLookupUrl(id: string): string {
+  if (!isMbid(id)) throw new Error("invalid artist id");
+  return `${MB_BASE}/artist/${id}?inc=artist-rels&fmt=json`;
+}
+
+export function pruneArtist(a: MbArtist): MbArtist {
+  return {
+    id: a.id,
+    name: a.name,
+    relations: (a.relations ?? [])
+      .filter((r) => r.type === "is person" && r.artist)
+      .map((r) => ({ type: r.type, direction: r.direction, artist: { id: r.artist.id, name: r.artist.name } })),
+  };
 }
 
 export function releaseLookupUrl(id: string): string {

@@ -1,9 +1,10 @@
 /**
  * HTTP API, independent of Cloudflare bindings so it can be unit-tested.
  *
- *   GET /api/recordings?title=..&artist=..   (or &arid=<mbid>)
+ *   GET /api/recordings?title=..&artist=..   (or &arid=<mbid>[,<mbid>...]; &terms=1 = every word required)
  *   GET /api/artists?name=..
  *   GET /api/release/<mbid>
+ *   GET /api/artist/<mbid>          (performance-name relations only)
  *   GET /api/health
  *
  * The client never supplies a raw MusicBrainz query: the Worker builds the
@@ -12,13 +13,14 @@
  * keyed by the normalised query.
  */
 import { cacheKey } from "../core/cache-source";
-import { isMbid, type RecordingQuery } from "../core/mb";
+import { MAX_ARTIST_IDS, isMbid, type RecordingQuery } from "../core/mb";
 import type { MetadataSource } from "../core/source";
 
 export type UpstreamOp =
   | { op: "searchRecordings"; arg: RecordingQuery }
   | { op: "searchArtists"; arg: string }
-  | { op: "getRelease"; arg: string };
+  | { op: "getRelease"; arg: string }
+  | { op: "getArtist"; arg: string };
 
 export interface CacheLike {
   match(key: string): Promise<Response | undefined>;
@@ -65,14 +67,20 @@ export function route(url: URL): { op: UpstreamOp; key: string; ttl: number } | 
     const arid = field(url, "arid", false);
     if (arid instanceof Response) return arid;
     if (!artist && !arid) return bad("artist or arid required");
-    if (arid && !isMbid(arid)) return bad("invalid arid");
-    const arg: RecordingQuery = arid ? { title: title!, artistId: arid } : { title: title!, artist: artist! };
+    const ids = arid ? arid.split(",") : [];
+    if (ids.length > MAX_ARTIST_IDS || !ids.every(isMbid)) return bad("invalid arid");
+    const arg: RecordingQuery = ids.length ? { title: title!, artistIds: ids } : { title: title!, artist: artist! };
+    if (url.searchParams.get("terms") === "1") arg.matchTerms = true;
     return { op: { op: "searchRecordings", arg }, key: cacheKey("recording", arg), ttl: SEARCH_TTL };
   }
   if (p === "/api/artists") {
     const name = field(url, "name", true);
     if (name instanceof Response) return name;
     return { op: { op: "searchArtists", arg: name! }, key: cacheKey("artist", name!), ttl: SEARCH_TTL };
+  }
+  const a = /^\/api\/artist\/([0-9a-f-]{36})$/.exec(p);
+  if (a && isMbid(a[1]!)) {
+    return { op: { op: "getArtist", arg: a[1]! }, key: cacheKey("artist-id", a[1]!), ttl: RELEASE_TTL };
   }
   const m = /^\/api\/release\/([0-9a-f-]{36})$/.exec(p);
   if (m && isMbid(m[1]!)) {
@@ -134,5 +142,7 @@ export async function runOp(source: MetadataSource, op: UpstreamOp): Promise<unk
       return source.searchArtists(op.arg);
     case "getRelease":
       return source.getRelease(op.arg);
+    case "getArtist":
+      return source.getArtist(op.arg);
   }
 }

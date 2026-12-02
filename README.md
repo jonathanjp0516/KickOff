@@ -16,7 +16,7 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 ```bash
 npm install
 npm run dev     # http://localhost:8787
-npm run check   # typecheck + 70 offline tests
+npm run check   # typecheck + 80 offline tests
 ```
 
 ## Layout
