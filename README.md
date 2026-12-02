@@ -7,7 +7,8 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 - No accounts, cookies, analytics or trackers. Your list is processed in your browser.
 - Real data only: every result links to its MusicBrainz release and release group.
 - Live, remix, karaoke, demo and re-recorded versions are never treated as the studio original. Uncertain matches are marked and explained.
-- Ranking can never be influenced by shops or affiliate links: the ranking code has no input for them.
+- "What to buy" plans: the fewest records, or the fewest tracks not on your list, that together cover your songs.
+- Ranking and plans can never be influenced by shops or affiliate links: the code has no input for them.
 
 ![Result card](docs/screenshot-results.png)
 
@@ -16,7 +17,7 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 ```bash
 npm install
 npm run dev     # http://localhost:8787
-npm run check   # typecheck + 80 offline tests
+npm run check   # typecheck + 115 offline tests
 ```
 
 ## Layout
@@ -27,6 +28,7 @@ src/core/      matching engine (pure TS, runs in the browser and Node)
   match.ts       recording resolution + confidence rules
   aggregate.ts   releases → editions → albums
   rank.ts        metrics and ranking modes (no retailer input, by design)
+  plan.ts        purchase plans: exact weighted set cover (branch and bound)
   parse.ts       paste / CSV / manual input; InputProvider for future imports
   mb.ts          MusicBrainz query building + response pruning
 src/worker/    Cloudflare Worker: /api routes, cache, MbGate Durable Object

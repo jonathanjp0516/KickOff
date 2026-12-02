@@ -48,7 +48,7 @@ export interface RankedAlbum extends EditionMetrics {
   missingResolvedInputs: number[];
 }
 
-function editionAllowed(e: Edition, o: RankOptions): boolean {
+export function editionAllowed(e: Edition, o: Pick<RankOptions, "formats">): boolean {
   if (o.formats === "physical") return e.formatKind === "physical";
   if (o.formats === "physical-or-unknown") return e.formatKind !== "digital";
   return true;
@@ -68,7 +68,7 @@ export function editionMetrics(e: Edition, o: Pick<RankOptions, "includeMedium">
 }
 
 /** "1997" sorts after "1997-06-16": vaguely dated editions are less identifiable. */
-const sortableDate = (d: string | null) => (d ? (d + "-99-99").slice(0, 10) : "9999");
+export const sortableDate = (d: string | null) => (d ? (d + "-99-99").slice(0, 10) : "9999");
 
 const KIND_ORDER = { physical: 0, unknown: 1, digital: 2 } as const;
 

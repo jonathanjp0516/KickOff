@@ -10,6 +10,7 @@
 import { rmSync, writeFileSync } from "node:fs";
 import { runMatch } from "../src/core/engine";
 import { versionLabel } from "../src/core/match";
+import { DEFAULT_PLAN_OPTIONS, planPurchase } from "../src/core/plan";
 import { DEFAULT_RANK_OPTIONS, rankAlbums, type RankedAlbum } from "../src/core/rank";
 import type { MetadataSource } from "../src/core/source";
 import { SCENARIOS } from "../test/scenarios";
@@ -72,7 +73,18 @@ for (const sc of SCENARIOS) {
     "|---|---|---|---|---|---|---|---|---|",
     ...ranked.slice(0, 5).map(albumLine),
     "",
+    "**Purchase plans** (verified matches, physical or unknown format)",
+    "",
   );
+  for (const objective of ["fewest-albums", "fewest-extra-tracks"] as const) {
+    const p = planPurchase(run.albums, run.resolvedInputs, { ...DEFAULT_PLAN_OPTIONS, objective });
+    const items = p.items.map((i) => `${i.album.title} (${i.edition.release.date ?? "?"} ${i.edition.release.country ?? ""} ${i.edition.formats.join("+")}, ${i.trackCount} tracks)`);
+    out.push(
+      `- *${objective}*: ${items.join(" + ") || "nothing to buy"} — ${p.covered.length} songs covered, ${p.totalTracks} tracks, ${p.extraTracks} not on the list` +
+        `${p.optimal ? ", proven optimal" : ""}${p.uncoverable.length ? `; not coverable: ${p.uncoverable.map((i) => sc.tracks[i]!.title).join(", ")}` : ""}`,
+    );
+  }
+  out.push("");
   console.log(`${sc.id}: ${sc.expect.map((e) => (e.check(ranked, run) === true ? "PASS" : "FAIL")).join(" ")}`);
 }
 

@@ -96,14 +96,31 @@ For each input track, usually 1 upstream call (`src/core/match.ts`). A song that
    - Example: a 10/10 album scores 10, 10, 100%; a 16/20 album scores 16, 12.8, 80%. Coverage picks the second, density picks the first, balanced picks the second, and the numbers on both cards show the difference.
    - Songs that are not on an album are shown as "not in your list", never as negative signals.
 
+### Purchase plan ("what to buy to cover my list")
+
+`src/core/plan.ts`, browser-side, no extra upstream requests. A weighted set-cover problem over editions:
+
+- **Candidates**: every edition allowed by the format, single and compilation filters, with the input songs it contains. By default only verified (high-confidence) matches count. Two editions of one album may both be bought when each has a song the other lacks.
+- **Objectives** (lexicographic):
+  - *fewest records*: number of records, then total tracks;
+  - *fewest tracks not on the list*: total tracks, then number of records. Since the covered songs are fixed, minimising total tracks is the same as minimising tracks not on the list, and duplicates count as waste.
+- **Solver**:
+  1. Dominance pruning: drop an edition when another covers a superset with no more tracks.
+  2. Greedy initial solution.
+  3. Exact branch and bound: branch on the uncovered song with fewest candidates, with a fractional lower bound, and a 200 ms budget. The UI says "best possible" only when optimality was proven.
+- **Unknown track count**: assumed to be 30 and labelled as an estimate.
+- **Songs that cannot be covered** are reported in two groups: "only uncertain matches" (tick to include) and "no record with these filters".
+- **No prices or retailer data.** A cost-based plan is a separate Phase 3 feature and must stay independent of the ranking.
+
 ## 5. Implementation plan and acceptance criteria
 
 | Phase | Deliverable | Acceptance criteria | Status |
 |---|---|---|---|
-| 0 | Feasibility spike (`npm run spike`) | ≥ 90% of expectations pass on 11 hard scenarios using live data; gaps documented | **Done: 21/21** (`docs/PHASE0_REPORT.md`) |
-| 1a | Engine: normalise, match, aggregate, rank | Unit tests cover version classes, CSV/paste parsing, ranking semantics (10/10 vs 16/20), and edition choice; offline replay of recorded real responses | **Done: 80 tests** |
+| 0 | Feasibility spike (`npm run spike`) | ≥ 90% of expectations pass on 11 hard scenarios using live data; gaps documented | **Done: 23/23** (`docs/PHASE0_REPORT.md`) |
+| 1a | Engine: normalise, match, aggregate, rank | Unit tests cover version classes, CSV/paste parsing, ranking semantics (10/10 vs 16/20), and edition choice; offline replay of recorded real responses | **Done: 115 tests** |
 | 1b | Worker API: cache, gate, limiter | Allowlisted routes only; the cache answers repeats without upstream calls; upstream ≤ 1 req/s globally; 503/429 propagate with Retry-After | **Done** (unit tests, plus manual checks under `wrangler dev`) |
 | 1c | UI | A user pastes songs and sees albums with type, year, edition, format, counts, percentages, exact tracks, confidence, and MusicBrainz links; reranks without refetching; no third-party requests (CSP `default-src 'self'`) | **Done** (Playwright run against live data) |
+| 1d | Purchase plan (fewest records / fewest tracks not on the list) | Matches brute force on 300 random instances; valid on every recorded scenario; 50 songs × 300 editions under 0.5 s; uncoverable songs explained | **Done** |
 | 2 | Deploy | `wrangler deploy` with a real User-Agent contact; health check; rollback tested; cost reviewed after 30 days | Next |
 | 2 | Quality loop | 20 real user playlists (CSV) run through `npm run cli`, with every top-3 result checked by hand; target ≥ 90% "correct album, correct confidence" | Next |
 | 3 | Integrations | Only after Phase 2 shows the engine is useful: CSV export guides, browser-side Spotify import (PKCE, no refresh token), Discogs edition cross-check, retailer links in a separate table with an affiliate disclosure, donation link | Later |

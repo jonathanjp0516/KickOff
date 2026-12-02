@@ -8,6 +8,7 @@
  */
 import type { RankedAlbum, RankOptions } from "../src/core/rank";
 import type { MatchRun } from "../src/core/engine";
+import { DEFAULT_PLAN_OPTIONS, planPurchase, type PlanObjective } from "../src/core/plan";
 import type { InputTrack } from "../src/core/types";
 
 const t = (artist: string, title: string): InputTrack => ({ artist, title });
@@ -27,6 +28,7 @@ export interface Scenario {
 }
 
 const top = (r: RankedAlbum[]) => r[0];
+const plan = (run: MatchRun, objective: PlanObjective) => planPurchase(run.albums, run.resolvedInputs, { ...DEFAULT_PLAN_OPTIONS, objective });
 const titleOf = (r: RankedAlbum | undefined) => (r ? `${r.album.title} (${r.matchedCount} matches)` : "nothing");
 
 export const SCENARIOS: Scenario[] = [
@@ -46,6 +48,27 @@ export const SCENARIOS: Scenario[] = [
       {
         description: "Top result is OK Computer with all 5 of its songs",
         check: (r) => (top(r)?.album.title === "OK Computer" && top(r)?.matchedCount === 5) || `got ${titleOf(top(r))}`,
+      },
+      {
+        description: "Purchase plan, fewest albums: one release with all 6 songs",
+        check: (_r, run) => {
+          const p = plan(run, "fewest-albums");
+          return (p.items.length === 1 && p.covered.length === 6 && p.optimal) || `${p.items.length} items covering ${p.covered.length}`;
+        },
+      },
+      {
+        description: "Purchase plan, fewest extra tracks: OK Computer plus a release with Creep, fewer tracks in total",
+        check: (_r, run) => {
+          const p = plan(run, "fewest-extra-tracks");
+          const few = plan(run, "fewest-albums");
+          return (
+            (p.items.some((i) => i.album.title === "OK Computer" && i.covers.length === 5) &&
+              p.covered.length === 6 &&
+              p.totalTracks < few.totalTracks &&
+              p.optimal) ||
+            `${p.items.map((i) => i.album.title).join(" + ")} (${p.totalTracks} tracks)`
+          );
+        },
       },
       {
         description: "Pablo Honey (Creep) is found",

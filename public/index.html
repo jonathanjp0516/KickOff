@@ -53,7 +53,7 @@ Daft Punk - Get Lucky"></textarea>
   </section>
 
   <section id="results" class="panel" hidden aria-labelledby="results-h">
-    <h2 id="results-h">Albums containing your songs</h2>
+    <h2 id="results-h">Results</h2>
     <p id="summary"></p>
     <form id="options" class="options">
       <label>Rank by
@@ -72,8 +72,19 @@ Daft Punk - Get Lucky"></textarea>
       </label>
       <label><input type="checkbox" name="includeVariousArtists" checked> Various-artists compilations</label>
       <label><input type="checkbox" name="includeSingles"> Singles</label>
-      <label><input type="checkbox" name="includeMedium" checked> Count uncertain matches</label>
+      <label><input type="checkbox" name="includeMedium" checked> Count uncertain matches in ranking</label>
     </form>
+
+    <section aria-labelledby="plan-h" class="plan-section">
+      <h2 id="plan-h">What to buy to cover your list</h2>
+      <p class="muted">The smallest set of records that together contain every song we could place on a record, using the format and type filters above. No prices or shops are involved.</p>
+      <form id="plan-options" class="options">
+        <label><input type="checkbox" name="verifiedOnly" checked> Only verified matches</label>
+      </form>
+      <div id="plans" class="plans"></div>
+    </section>
+
+    <h2>Albums ranked</h2>
     <ol id="albums" class="albums"></ol>
     <button type="button" id="more" hidden>Show more albums</button>
 

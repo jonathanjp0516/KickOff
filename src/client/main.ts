@@ -1,6 +1,7 @@
 import { runMatch, type MatchRun } from "../core/engine";
 import { versionLabel } from "../core/match";
 import { parseCsv, parsePastedList, type ParseResult } from "../core/parse";
+import { DEFAULT_PLAN_OPTIONS, planPurchase, type PlanObjective, type PurchasePlan } from "../core/plan";
 import { DEFAULT_RANK_OPTIONS, rankAlbums, type RankedAlbum, type RankOptions } from "../core/rank";
 import type { InputTrack, TrackResolution, VersionClass } from "../core/types";
 import { ApiSource } from "./api-source";
@@ -160,6 +161,7 @@ function options(): RankOptions {
   };
 }
 $("options").addEventListener("change", () => render());
+$("plan-options").addEventListener("change", () => render());
 $("more").addEventListener("click", () => {
   shown += 20;
   render();
@@ -183,6 +185,110 @@ function render() {
   if (!ranked.length) list.append(h("li", { class: "note" }, "No albums match with the current filters. Try allowing other formats, singles or uncertain matches."));
 
   $("songs").replaceChildren(...run.resolutions.map(songRow));
+  renderPlans();
+}
+
+// ---------------------------------------------------------------------------
+// Purchase plans
+// ---------------------------------------------------------------------------
+const PLAN_TITLE: Record<PlanObjective, string> = {
+  "fewest-albums": "Fewest records",
+  "fewest-extra-tracks": "Fewest tracks not on your list",
+};
+
+function renderPlans() {
+  const o = options();
+  const verifiedOnly = new FormData($<HTMLFormElement>("plan-options")).has("verifiedOnly");
+  const plans = (["fewest-albums", "fewest-extra-tracks"] as const).map((objective) =>
+    planPurchase(run!.albums, run!.resolvedInputs, {
+      ...DEFAULT_PLAN_OPTIONS,
+      objective,
+      verifiedOnly,
+      formats: o.formats,
+      includeSingles: o.includeSingles,
+      includeVariousArtists: o.includeVariousArtists,
+    }),
+  );
+  const key = (p: PurchasePlan) => p.items.map((i) => i.edition.release.id).sort().join();
+  const same = key(plans[0]!) === key(plans[1]!);
+  const box = $("plans");
+  if (!run!.resolvedInputs.length) {
+    box.replaceChildren(h("p", { class: "note" }, "None of your songs were identified, so there is nothing to plan."));
+    return;
+  }
+  box.replaceChildren(
+    ...(same ? [planCard(plans[0]!, "Fewest records and fewest extra tracks")] : plans.map((p) => planCard(p, PLAN_TITLE[p.objective]))),
+  );
+  const un = uncoverableNote(plans[0]!, verifiedOnly);
+  if (un) box.append(un);
+}
+
+function planCard(p: PurchasePlan, title: string): HTMLElement {
+  if (!p.items.length) {
+    return h("div", { class: "plan" }, h("h3", {}, title), h("p", { class: "note" }, "No record with the current filters contains your songs."));
+  }
+  const tracks = `${p.tracksEstimated ? "about " : ""}${p.totalTracks}`;
+  return h(
+    "div",
+    { class: "plan" },
+    h("h3", {}, title),
+    h(
+      "p",
+      { class: "stats" },
+      h("strong", {}, plural(p.items.length, "record")),
+      ` · ${tracks} tracks · ${p.tracksEstimated ? "about " : ""}${p.extraTracks} not on your list · covers ${p.covered.length} of your songs `,
+      p.optimal
+        ? h("span", { class: "badge ok", title: "Checked exhaustively: no smaller plan exists." }, "best possible")
+        : h("span", { class: "badge warn", title: "The search ran out of time; a slightly better plan may exist." }, "good, not proven best"),
+    ),
+    h(
+      "ol",
+      {},
+      ...p.items.map((it) => {
+        const e = it.edition.release;
+        const dup = it.covers.filter((i) => p.duplicates.includes(i));
+        return h(
+          "li",
+          {},
+          h("div", { class: "item-title" }, link(mb("release", e.id), it.album.title), h("span", { class: "muted" }, ` — ${it.album.artistCredit}`)),
+          h(
+            "div",
+            { class: "muted" },
+            [e.date ?? "date unknown", e.country, e.disambiguation && `“${e.disambiguation}”`, it.edition.formats.join(" + ")].filter(Boolean).join(" · "),
+            ` · ${it.trackCountKnown ? `${it.trackCount} tracks` : "track count unknown"}`,
+            it.edition.formatKind === "unknown" ? " · format not recorded" : "",
+          ),
+          h("div", { class: "songs-on" }, `Your songs: ${it.covers.map((i) => inputs[i]!.title).join(", ")}`),
+          dup.length ? h("div", { class: "note" }, `Also on another record in this plan: ${dup.map((i) => inputs[i]!.title).join(", ")}`) : null,
+        );
+      }),
+    ),
+    p.items.some((i) => i.edition.formatKind === "unknown" || !i.trackCountKnown)
+      ? h("p", { class: "note" }, "Some details are missing in MusicBrainz; check the edition before buying.")
+      : null,
+  );
+}
+
+function uncoverableNote(p: PurchasePlan, verifiedOnly: boolean): HTMLElement | null {
+  if (!p.uncoverable.length) return null;
+  const uncertain = new Set(p.uncoverableOnlyUncertain);
+  const none = p.uncoverable.filter((i) => !uncertain.has(i));
+  return h(
+    "div",
+    { class: "uncoverable" },
+    h("strong", {}, `Not covered by any plan (${p.uncoverable.length}):`),
+    uncertain.size
+      ? h(
+          "div",
+          {},
+          `Only uncertain matches${verifiedOnly ? " — untick “Only verified matches” to include them" : ""}: `,
+          [...uncertain].map((i) => inputs[i]!.title).join(", "),
+        )
+      : null,
+    none.length
+      ? h("div", {}, "No record with the current format and type filters (try allowing digital, singles or compilations): ", none.map((i) => inputs[i]!.title).join(", "))
+      : null,
+  );
 }
 
 function albumCard(r: RankedAlbum, rank: number): HTMLElement {
