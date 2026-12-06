@@ -50,12 +50,18 @@ html:lang(zh-TW) body {
 .lang-nav a[aria-current="page"] { color: var(--fg); font-weight: 600; }
 .lang-suggest { margin: 0; padding: 2px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--panel); display: flex; align-items: center; gap: 10px; }
 .lang-suggest[hidden] { display: none; }
-.donate p { margin: 0 0 14px; }
+/* Tip jar: one compact row above the footer. */
+.donate {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  margin: 0 0 24px; padding: 10px 14px; border: 1px dashed var(--line); border-radius: 10px; font-size: 0.9rem;
+}
 .donate-link {
-  display: inline-block; padding: 8px 18px; border-radius: 6px; border: 1px solid var(--accent);
+  flex: 0 0 auto; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--accent);
   color: var(--accent); font-weight: 600; text-decoration: none;
 }
 .donate-link:hover { background: var(--accent); color: var(--accent-fg); }
+.donate-via { font-weight: 400; font-size: 0.85em; opacity: 0.8; }
+.donate-note { flex: 1 1 260px; margin: 0; color: var(--muted); font-size: 0.85rem; }
 header h1 { margin: 20px 0 4px; font-size: 1.9rem; letter-spacing: -0.01em; }
 .tagline { margin: 0 0 24px; color: var(--muted); }
 h2 { font-size: 1.2rem; margin: 0 0 12px; }

@@ -86,10 +86,14 @@ export const en = {
   "faq.a5":
     "Not yet. Results describe what was released, not what is in stock; check with a shop before buying. If shop links are added, they will be labelled and will never affect the ranking.",
 
-  "donate.heading": "Support this site",
-  "donate.button": "Donate via {platform}",
-  "donate.disclaimer":
-    "This is a donation, not a purchase. You get nothing in return: it doesn't unlock any feature and it never affects results. It only helps pay for running and improving the site, which stays free either way.",
+  // Donation: one random joke label per page load; the note stays plain and honest.
+  "donate.label": "Tip jar",
+  "donate.joke1": "☕ Buy the author a coffee",
+  "donate.joke2": "🧠 Sponsor the author's brain crutches",
+  "donate.joke3": "💿 Add one record to the author's shelf",
+  "donate.joke4": "🐛 Fund the bug-hunting snacks",
+  "donate.via": "via {platform}",
+  "donate.note": "Just a tip, not a purchase: you get nothing in return, nothing unlocks, and results never change. The site stays free either way.",
 
   "footer.dataHtml":
     '<strong>Data:</strong> recording and release metadata from <a href="https://musicbrainz.org/">MusicBrainz</a> (core data CC0). Release information is not an availability claim: check with a shop before buying.',

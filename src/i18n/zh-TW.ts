@@ -68,10 +68,13 @@ export const zhTW: Dict = {
   "faq.q5": "會顯示價格或購買地點嗎？",
   "faq.a5": "目前不會。結果描述的是曾經發行過的唱片，不代表現在有貨，購買前請向店家確認。日後如果加入商店連結，會清楚標示，而且絕不影響排名。",
 
-  "donate.heading": "斗內支持這個網站",
-  "donate.button": "透過 {platform} 斗內",
-  "donate.disclaimer":
-    "這是斗內（自願贊助），不是購買。你不會得到任何回報：不會解鎖任何功能，也不會影響搜尋結果。斗內只用來支付網站的營運和改進費用；不斗內，網站也一樣免費使用。",
+  "donate.label": "斗內",
+  "donate.joke1": "☕ 請作者喝杯咖啡",
+  "donate.joke2": "🧠 贊助作者的智力拐杖",
+  "donate.joke3": "💿 幫作者的唱片櫃添一張",
+  "donate.joke4": "🐛 資助作者抓 bug 的宵夜",
+  "donate.via": "（{platform}）",
+  "donate.note": "純斗內，不是購買：沒有任何回報、不會解鎖功能，也不影響搜尋結果。不斗內，網站一樣免費。",
 
   "footer.dataHtml":
     '<strong>資料來源：</strong>錄音與發行資訊來自 <a href="https://musicbrainz.org/">MusicBrainz</a>（核心資料為 CC0）。發行資訊不代表目前有貨，購買前請向店家確認。',

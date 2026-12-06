@@ -33,7 +33,7 @@ Pages exist in English (`/`), Traditional Chinese (`/zh-TW/`) and Japanese (`/ja
 - **Wording**: edit `src/i18n/en.ts`, `zh-TW.ts` and `ja.ts`. The type system and `test/i18n.test.ts` reject a missing key, a mismatched `{placeholder}` or an untranslated sentence.
 - **Adding a language**: copy a dictionary, add an entry to `LOCALES` and `EXAMPLES` in `src/i18n/site.ts` and to `TEXT` in `scripts/og/build-images.ts`, then run `npm run images`.
 - **Share images**: `public/og-image*.png` and `apple-touch-icon.png` are generated from `scripts/og/` with `npm run images`, then committed.
-- **Donation button**: set `DONATION.url` and `DONATION.platform` in `src/i18n/site.ts`. While `url` is empty, the section is not rendered. It is a plain link (no third-party script), shown after a statement that it is a donation, not a purchase, and never affects results.
+- **Donation button**: set `DONATION.url` and `DONATION.platform` in `src/i18n/site.ts`. While `url` is empty, the block is not rendered. It's a compact row above the footer: a joke label (`donate.joke1`–`joke4`, picked at random on each load), the platform name, and a one-line note that it's a tip, not a purchase, which unlocks nothing and never affects results. It's a plain link with no third-party script.
 - **robots.txt**: Cloudflare prepends its own AI "content signals" comments to `robots.txt`; that's expected.
 
 ## Deploy and rollback

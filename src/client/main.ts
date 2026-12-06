@@ -89,6 +89,13 @@ document.querySelectorAll(".lang-nav a").forEach((a) => a.addEventListener("clic
   }
 }
 
+// Tip jar: a different joke label on each visit (purely cosmetic).
+{
+  const joke = document.querySelector<HTMLElement>(".donate-joke");
+  const jokes: Key[] = ["donate.joke1", "donate.joke2", "donate.joke3", "donate.joke4"];
+  if (joke) joke.textContent = t(jokes[Math.floor(Math.random() * jokes.length)]!);
+}
+
 // ---------------------------------------------------------------------------
 // Input
 // ---------------------------------------------------------------------------

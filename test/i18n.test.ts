@@ -92,15 +92,16 @@ describe("generated pages", () => {
     expect(html).toContain(`<label for="csv" class="file-button">${l.dict["input.csvChoose"]}</label>`);
     expect(html).toContain(`<span id="csv-name" class="muted">${l.dict["input.csvNone"]}</span>`);
   });
-  it.each(LOCALES)("$code shows the donation disclaimer before the button once a link is set", (l) => {
+  it.each(LOCALES)("$code shows the donation note beside the button once a link is set", (l) => {
     const saved = { ...DONATION };
     Object.assign(DONATION, { url: "https://example.org/donate", platform: "Example" });
     try {
       const html = renderPage(template, l);
-      const disclaimer = html.indexOf(l.dict["donate.disclaimer"]);
-      const button = html.indexOf('class="donate-link"');
-      expect(disclaimer).toBeGreaterThan(0);
-      expect(button).toBeGreaterThan(disclaimer);
+      // The honest note is part of the same compact block, right next to the button.
+      const block = /<aside class="donate"[\s\S]*?<\/aside>/.exec(html)![0];
+      expect(block).toContain(l.dict["donate.note"]);
+      expect(block).toContain(l.dict["donate.joke1"]);
+      expect(block).toContain(fmt(l.dict, "donate.via", { platform: "Example" }));
       expect(html).toContain('href="https://example.org/donate" rel="noopener"');
     } finally {
       Object.assign(DONATION, saved);

@@ -69,11 +69,12 @@ function langNav(l: Locale): string {
 function donateBlock(l: Locale): string {
   if (!DONATION.url) return "";
   const d = l.dict;
-  return `  <section class="panel donate" aria-labelledby="donate-h">
-    <h2 id="donate-h">${esc(d["donate.heading"])}</h2>
-    <p>${esc(d["donate.disclaimer"])}</p>
-    <a class="donate-link" href="${esc(DONATION.url)}" rel="noopener" target="_blank">${esc(fmt(d, "donate.button", { platform: DONATION.platform }))}</a>
-  </section>`;
+  const via = fmt(d, "donate.via", { platform: DONATION.platform });
+  // joke1 is the static default; the browser swaps in a random joke on load.
+  return `  <aside class="donate" aria-label="${esc(d["donate.label"])}">
+    <a class="donate-link" href="${esc(DONATION.url)}" rel="noopener" target="_blank"><span class="donate-joke">${esc(d["donate.joke1"])}</span> <span class="donate-via">${esc(via)}</span></a>
+    <p class="donate-note">${esc(d["donate.note"])}</p>
+  </aside>`;
 }
 
 export function renderPage(template: string, l: Locale): string {
