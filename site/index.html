@@ -69,6 +69,11 @@
   <section id="results" class="panel" hidden aria-labelledby="results-h">
     <h2 id="results-h">{{results.heading}}</h2>
     <p id="summary"></p>
+    <div class="share-row">
+      <button type="button" id="share">{{results.share}}</button>
+      <span id="share-msg" class="muted" aria-live="polite"></span>
+      <input type="text" id="share-url" readonly hidden aria-label="{{results.share}}">
+    </div>
     <form id="options" class="options">
       <label>{{options.rankBy}}
         <select name="mode">

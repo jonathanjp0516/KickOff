@@ -1,5 +1,6 @@
 import { runMatch, type MatchRun } from "../core/engine";
 import { parseCsv, parsePastedList, type ParseIssue, type ParseResult } from "../core/parse";
+import { decodeShare, encodeShare } from "../core/share";
 import { DEFAULT_PLAN_OPTIONS, planPurchase, type PlanObjective, type PurchasePlan } from "../core/plan";
 import { DEFAULT_RANK_OPTIONS, rankAlbums, type RankedAlbum, type RankOptions } from "../core/rank";
 import type { InputTrack, ReleaseInfo, TrackResolution } from "../core/types";
@@ -174,14 +175,18 @@ let inputs: InputTrack[] = [];
 let shown = 20;
 let controller: AbortController | null = null;
 
-$("go").addEventListener("click", async () => {
+$("go").addEventListener("click", () => {
   const parsed = collectInput();
   $("input-msg").textContent = parsed.messages.slice(0, 3).join(" ");
   if (!parsed.tracks.length) {
     $("input-msg").textContent = parsed.messages[0] ?? t("ui.enterSong");
     return;
   }
-  inputs = parsed.tracks;
+  void lookUp(parsed.tracks);
+});
+
+async function lookUp(tracks: InputTrack[]) {
+  inputs = tracks;
   controller = new AbortController();
   $<HTMLButtonElement>("go").disabled = true;
   $("cancel").hidden = false;
@@ -207,6 +212,7 @@ $("go").addEventListener("click", async () => {
     render();
     text.textContent = controller.signal.aborted ? t("ui.stopped") : t("ui.done");
     text.dataset.state = controller.signal.aborted ? "stopped" : "done";
+    void updateShareUrl();
   } catch (e) {
     text.textContent = t("ui.failed", { msg: e instanceof Error ? e.message : String(e) });
     text.dataset.state = "failed";
@@ -214,7 +220,63 @@ $("go").addEventListener("click", async () => {
     $<HTMLButtonElement>("go").disabled = false;
     $("cancel").hidden = true;
   }
+}
+
+// ---------------------------------------------------------------------------
+// Share links (the list lives in the #fragment, never on the server)
+// ---------------------------------------------------------------------------
+async function shareHash(): Promise<string> {
+  return encodeShare(inputs, options().mode);
+}
+
+/** Keep the address bar shareable without adding history entries. */
+async function updateShareUrl() {
+  try {
+    history.replaceState(null, "", `${location.pathname}${location.search}#${await shareHash()}`);
+  } catch {
+    /* compression unsupported: the share button explains */
+  }
+}
+
+$("share").addEventListener("click", async () => {
+  const msg = $("share-msg");
+  const field = $<HTMLInputElement>("share-url");
+  try {
+    const url = `${location.origin}${location.pathname}#${await shareHash()}`;
+    history.replaceState(null, "", url);
+    try {
+      await navigator.clipboard.writeText(url);
+      field.hidden = true;
+      msg.textContent = t("ui.shareCopied");
+    } catch {
+      field.value = url;
+      field.hidden = false;
+      field.select();
+      msg.textContent = t("ui.shareCopyFallback");
+    }
+  } catch {
+    msg.textContent = t("ui.shareUnsupported");
+  }
 });
+
+/** Opening a shared link: fill the list and look it up. */
+async function openSharedList() {
+  let shared;
+  try {
+    shared = await decodeShare(location.hash);
+  } catch {
+    $("input-msg").textContent = t("ui.shareInvalid");
+    return;
+  }
+  if (!shared) return;
+  $<HTMLTextAreaElement>("paste").value = shared.tracks.map((x) => `${x.artist} - ${x.title}`).join("\n");
+  if (shared.mode) $("options").querySelector<HTMLSelectElement>("select[name=mode]")!.value = shared.mode;
+  $("input-msg").textContent = t("ui.sharedLoaded", { n: shared.tracks.length });
+  void lookUp(shared.tracks);
+}
+void openSharedList();
+window.addEventListener("hashchange", () => void openSharedList());
+
 $("cancel").addEventListener("click", () => controller?.abort());
 
 // ---------------------------------------------------------------------------
@@ -231,7 +293,10 @@ function options(): RankOptions {
     includeMedium: f.has("includeMedium"),
   };
 }
-$("options").addEventListener("change", () => render());
+$("options").addEventListener("change", () => {
+  render();
+  if (run) void updateShareUrl();
+});
 $("plan-options").addEventListener("change", () => render());
 $("more").addEventListener("click", () => {
   shown += 20;
