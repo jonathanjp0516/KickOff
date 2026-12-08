@@ -98,6 +98,10 @@ label { display: block; margin-bottom: 6px; }
 #progress { margin-top: 12px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
 #progress-bar { flex: 1 1 200px; }
 
+.steps { margin: 0 0 12px; padding-left: 1.3em; }
+.steps li { margin-bottom: 4px; }
+.spotify-source { margin-top: 12px; }
+.spotify-source select { display: block; margin-top: 4px; max-width: 100%; padding: 6px; background: var(--bg); border: 1px solid var(--line); border-radius: 6px; }
 .share-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: -4px 0 12px; }
 .share-row input { flex: 1 1 100%; font-size: 0.85rem; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
 .options { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: end; padding: 12px 0 16px; border-bottom: 1px solid var(--line); margin-bottom: 16px; }

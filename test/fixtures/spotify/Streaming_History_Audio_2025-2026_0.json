@@ -1,0 +1,4 @@
+[
+  { "ts": "2026-02-01T10:00:00Z", "ms_played": 240000, "master_metadata_track_name": "Song 2", "master_metadata_album_artist_name": "Blur", "master_metadata_album_album_name": "Blur", "spotify_track_uri": "spotify:track:0000000000000000000003", "episode_name": null },
+  { "ts": "2026-02-01T10:05:00Z", "ms_played": 1800000, "master_metadata_track_name": null, "master_metadata_album_artist_name": null, "episode_name": "Some podcast", "spotify_episode_uri": "spotify:episode:x" }
+]

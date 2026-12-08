@@ -1,0 +1,25 @@
+{
+  "playlists": [
+    {
+      "name": "通勤",
+      "lastModifiedDate": "2026-11-01",
+      "items": [
+        { "track": { "trackName": "First Love", "artistName": "宇多田ヒカル", "albumName": "First Love", "trackUri": "spotify:track:0000000000000000000001" }, "episode": null, "localTrack": null, "audiobook": null, "addedDate": "2026-10-01" },
+        { "track": { "trackName": "Horizon", "artistName": "Daft Punk", "albumName": "Random Access Memories", "trackUri": "spotify:track:0000000000000000000002" }, "episode": null, "localTrack": null, "audiobook": null, "addedDate": "2026-10-02" },
+        { "track": null, "episode": { "episodeName": "Some podcast", "showName": "Some show", "episodeUri": "spotify:episode:x" }, "localTrack": null, "audiobook": null, "addedDate": "2026-10-03" },
+        { "track": null, "episode": null, "localTrack": { "uri": "spotify:local:::My+Demo:200" }, "audiobook": null, "addedDate": "2026-10-04" },
+        { "track": { "trackName": "First Love", "artistName": "宇多田ヒカル", "albumName": "First Love", "trackUri": "spotify:track:0000000000000000000001" }, "episode": null, "localTrack": null, "audiobook": null, "addedDate": "2026-10-05" }
+      ],
+      "description": null,
+      "numberOfFollowers": 0
+    },
+    { "name": "Empty", "lastModifiedDate": "2026-11-02", "items": [], "description": null, "numberOfFollowers": 0 },
+    {
+      "name": "Britpop",
+      "lastModifiedDate": "2026-11-03",
+      "items": [{ "track": { "trackName": "Song 2", "artistName": "Blur", "albumName": "Blur", "trackUri": "spotify:track:0000000000000000000003" }, "episode": null, "localTrack": null, "audiobook": null, "addedDate": "2026-10-06" }],
+      "description": null,
+      "numberOfFollowers": 3
+    }
+  ]
+}

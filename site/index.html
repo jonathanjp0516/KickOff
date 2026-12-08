@@ -29,6 +29,7 @@
     <div class="tabs" role="tablist">
       <button role="tab" aria-selected="true" data-tab="paste" id="tab-paste">{{input.tabPaste}}</button>
       <button role="tab" aria-selected="false" data-tab="manual" id="tab-manual">{{input.tabManual}}</button>
+      <button role="tab" aria-selected="false" data-tab="spotify" id="tab-spotify">{{input.tabSpotify}}</button>
       <button role="tab" aria-selected="false" data-tab="csv" id="tab-csv">{{input.tabCsv}}</button>
     </div>
 
@@ -41,6 +42,19 @@
     <div class="tabpanel" data-panel="manual" role="tabpanel" aria-labelledby="tab-manual" hidden>
       <div id="manual-rows"></div>
       <button type="button" id="add-row">{{input.addRow}}</button>
+    </div>
+
+    <div class="tabpanel" data-panel="spotify" role="tabpanel" aria-labelledby="tab-spotify" hidden>
+      <div id="spotify-desc">{{input.spotifyStepsHtml}}</div>
+      <div class="file-picker">
+        <input type="file" id="spotify-file" class="visually-hidden" accept=".zip,.json,application/zip,application/json" multiple aria-describedby="spotify-desc spotify-name">
+        <label for="spotify-file" class="file-button">{{input.spotifyChoose}}</label>
+        <span id="spotify-name" class="muted">{{input.csvNone}}</span>
+      </div>
+      <label class="spotify-source" id="spotify-source-row" hidden>{{input.spotifySource}}
+        <select id="spotify-source"></select>
+      </label>
+      <p id="spotify-info" class="muted" aria-live="polite"></p>
     </div>
 
     <div class="tabpanel" data-panel="csv" role="tabpanel" aria-labelledby="tab-csv" hidden>

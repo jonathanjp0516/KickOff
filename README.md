@@ -5,6 +5,8 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 > Streaming helps people discover music. This helps them find the records worth owning.
 
 - In English, 繁體中文 and 日本語 (`/`, `/zh-TW/`, `/ja/`).
+- Input: paste, type, CSV, or Spotify's official "Download your data" ZIP (read in the browser).
+- Share links: the list travels in the link's `#fragment`, never stored on the server.
 - No accounts, cookies, analytics or trackers. Your list is processed in your browser.
 - Real data only: every result links to its MusicBrainz release and release group.
 - Live, remix, karaoke, demo and re-recorded versions are never treated as the studio original. Uncertain matches are marked and explained.

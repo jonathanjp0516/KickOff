@@ -1,0 +1,7 @@
+[
+  { "endTime": "2026-01-01 10:00", "artistName": "Radiohead", "trackName": "Karma Police", "msPlayed": 260000 },
+  { "endTime": "2026-01-01 10:05", "artistName": "Radiohead", "trackName": "Karma Police", "msPlayed": 261000 },
+  { "endTime": "2026-01-01 10:10", "artistName": "Blur", "trackName": "Song 2", "msPlayed": 120000 },
+  { "endTime": "2026-01-01 10:12", "artistName": "Blur", "trackName": "Song 2", "msPlayed": 5000 },
+  { "endTime": "2026-01-01 10:13", "artistName": "Blur", "trackName": "Song 2", "msPlayed": 4000 }
+]

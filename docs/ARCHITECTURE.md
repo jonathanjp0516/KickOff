@@ -112,6 +112,21 @@ For each input track, usually 1 upstream call (`src/core/match.ts`). A song that
 - **Songs that cannot be covered** are reported in two groups: "only uncertain matches" (tick to include) and "no record with these filters".
 - **No prices or retailer data.** A cost-based plan is a separate Phase 3 feature and must stay independent of the ranking.
 
+### Spotify import (data export, no API)
+
+Spotify's 2026 rules limit Development-mode/Personal apps to non-commercial use by the owner plus 5 allowlisted Premium users. A public "log in with Spotify" button therefore needs Business-tier approval (registered company + KYB). Until then, import uses Spotify's own **Download your data** ZIP:
+
+- It's read in the browser with a minimal ZIP reader (`src/core/unzip.ts`, `DecompressionStream`), and nothing is uploaded.
+- `src/core/import-spotify.ts` recognises files by shape, not name, because Spotify documents contents but not keys. It reads:
+  - playlists (episodes and local files are skipped);
+  - liked songs;
+  - streaming history, both the account and extended formats, turned into "most played" (plays of 30 s or more, top 50).
+- **Verify against a real export when one is available**: the fixtures in `test/fixtures/spotify/` are synthetic.
+
+### Share links
+
+The list and rank mode are deflate-compressed into the URL fragment (`#s=1.…`), which browsers never send to the server. Opening a link fills the list and runs it. Decoding is capped at 64 KB.
+
 ### Languages
 
 - **Separate pages per language** (`/`, `/zh-TW/`, `/ja/`) are rendered at build time, so search engines index each language. Client-side switching would only expose English. The pages are tied together with hreflang (`zh-HK` readers are pointed at the Traditional Chinese page), `og:locale` and per-language JSON-LD and share images.

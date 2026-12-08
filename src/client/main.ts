@@ -1,5 +1,7 @@
 import { runMatch, type MatchRun } from "../core/engine";
-import { parseCsv, parsePastedList, type ParseIssue, type ParseResult } from "../core/parse";
+import { parseSpotifyFiles, type ImportSource } from "../core/import-spotify";
+import { MAX_TRACKS, mergeInputs, parseCsv, parsePastedList, type ParseIssue, type ParseResult } from "../core/parse";
+import { readJsonEntries } from "../core/unzip";
 import { decodeShare, encodeShare } from "../core/share";
 import { DEFAULT_PLAN_OPTIONS, planPurchase, type PlanObjective, type PurchasePlan } from "../core/plan";
 import { DEFAULT_RANK_OPTIONS, rankAlbums, type RankedAlbum, type RankOptions } from "../core/rank";
@@ -149,10 +151,63 @@ $<HTMLInputElement>("csv").addEventListener("change", async (e) => {
       .join("");
 });
 
+// ---------------------------------------------------------------------------
+// Spotify "Download your data" import (read in the browser, never uploaded)
+// ---------------------------------------------------------------------------
+const SPOTIFY_MAX_MB = 300;
+let spotify: ImportSource[] = [];
+
+function spotifyLabel(s: ImportSource): string {
+  if (s.kind === "top") return t("ui.spotifyTop", { n: s.tracks.length });
+  const name = s.kind === "library" ? t("ui.spotifyLiked") : s.name || "—";
+  return t("ui.spotifyOption", { name, n: s.tracks.length });
+}
+
+function renderSpotifySources() {
+  const select = $<HTMLSelectElement>("spotify-source");
+  select.replaceChildren(...spotify.map((s) => h("option", { value: s.id }, spotifyLabel(s))));
+  $("spotify-source-row").hidden = spotify.length === 0;
+}
+
+$<HTMLInputElement>("spotify-file").addEventListener("change", async (e) => {
+  const chosen = [...((e.target as HTMLInputElement).files ?? [])];
+  $("spotify-name").textContent = chosen.length ? chosen.map((f) => f.name).join(t("ui.listSep")) : d["input.csvNone"];
+  spotify = [];
+  renderSpotifySources();
+  const info = $("spotify-info");
+  info.textContent = "";
+  if (!chosen.length) return;
+  try {
+    const texts: Array<{ name: string; text: string }> = [];
+    for (const f of chosen) {
+      if (f.size > SPOTIFY_MAX_MB * 1024 * 1024) {
+        info.textContent = t("ui.spotifyTooBig", { mb: SPOTIFY_MAX_MB });
+        return;
+      }
+      info.textContent = t("ui.spotifyReading", { file: f.name });
+      if (/\.zip$/i.test(f.name) || /zip/.test(f.type)) texts.push(...(await readJsonEntries(new Uint8Array(await f.arrayBuffer()))));
+      else texts.push({ name: f.name, text: await f.text() });
+    }
+    spotify = parseSpotifyFiles(texts).sources;
+    renderSpotifySources();
+    info.textContent = spotify.length
+      ? t("ui.spotifyFound", { n: spotify.length }) + (spotify.some((s) => s.tracks.length > MAX_TRACKS) ? t("ui.spotifyCapped", { max: MAX_TRACKS }) : "")
+      : t("ui.spotifyNothing");
+  } catch (err) {
+    info.textContent = t("ui.spotifyUnreadable", { msg: err instanceof Error ? err.message : String(err) });
+  }
+});
+
 function collectInput(): { tracks: InputTrack[]; messages: string[] } {
   const show = (issues: ParseIssue[]) => issues.map((i) => formatIssue(i, d));
   if (activeTab === "paste") {
     const r = parsePastedList($<HTMLTextAreaElement>("paste").value);
+    return { tracks: r.tracks, messages: show(r.issues) };
+  }
+  if (activeTab === "spotify") {
+    const chosen = spotify.find((x) => x.id === $<HTMLSelectElement>("spotify-source").value);
+    if (!chosen) return { tracks: [], messages: [t("ui.spotifyChooseFirst")] };
+    const r = mergeInputs(chosen.tracks);
     return { tracks: r.tracks, messages: show(r.issues) };
   }
   if (activeTab === "csv") return csvParsed ? { tracks: csvParsed.tracks, messages: show(csvParsed.issues) } : { tracks: [], messages: [t("ui.chooseCsv")] };
