@@ -29,19 +29,19 @@
    "records": 4
   },
   {
-   "title": "ORION",
-   "records": 3
-  },
-  {
-   "title": "Poker Face",
-   "records": 3
-  },
-  {
    "title": "六等星の夜",
    "records": 3
   },
   {
    "title": "Re:pray",
+   "records": 3
+  },
+  {
+   "title": "雪の降る街",
+   "records": 3
+  },
+  {
+   "title": "あなたに出会わなければ〜夏雪冬花〜",
    "records": 3
   }
  ],
@@ -49,6 +49,24 @@
   "fewestRecords": {
    "items": [
     {
+     "rgId": "0f19804c-c9e8-4195-9d4d-24659e3b5ca9",
+     "rgTitle": "BEST SELECTION “blanc”",
+     "releaseId": "9534cb66-6cf0-46c1-9e81-891463665be5",
+     "date": "2017-05-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "broKen NIGHT",
+      "六等星の夜",
+      "Re:pray",
+      "雪の降る街",
+      "あなたに出会わなければ〜夏雪冬花〜"
+     ]
+    },
+    {
      "rgId": "afc8948e-15a1-448a-8bbd-a9ea3b3144d5",
      "rgTitle": "Sun Dance & Penny Rain",
      "releaseId": "5a9a2e7b-9f0f-4f4f-9554-a7b402a648a1",
@@ -64,37 +82,6 @@
       "ONE",
       "Ref:rain",
       "I beg you"
-     ]
-    },
-    {
-     "rgId": "0f19804c-c9e8-4195-9d4d-24659e3b5ca9",
-     "rgTitle": "BEST SELECTION “blanc”",
-     "releaseId": "9534cb66-6cf0-46c1-9e81-891463665be5",
-     "date": "2017-05-03",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "broKen NIGHT",
-      "六等星の夜",
-      "Re:pray"
-     ]
-    },
-    {
-     "rgId": "e7262877-e2cc-46a5-a2d0-266fa67ab28d",
-     "rgTitle": "Bitter & Sweet",
-     "releaseId": "2b99bcde-ecbc-4790-802f-7df8f3955756",
-     "date": "2012-12-12",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "ORION",
-      "Poker Face"
      ]
     },
     {
@@ -114,8 +101,8 @@
      ]
     }
    ],
-   "totalTracks": 120,
-   "extraTracks": 110,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -123,6 +110,24 @@
   "fewestExtra": {
    "items": [
     {
+     "rgId": "0f19804c-c9e8-4195-9d4d-24659e3b5ca9",
+     "rgTitle": "BEST SELECTION “blanc”",
+     "releaseId": "9534cb66-6cf0-46c1-9e81-891463665be5",
+     "date": "2017-05-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "broKen NIGHT",
+      "六等星の夜",
+      "Re:pray",
+      "雪の降る街",
+      "あなたに出会わなければ〜夏雪冬花〜"
+     ]
+    },
+    {
      "rgId": "afc8948e-15a1-448a-8bbd-a9ea3b3144d5",
      "rgTitle": "Sun Dance & Penny Rain",
      "releaseId": "5a9a2e7b-9f0f-4f4f-9554-a7b402a648a1",
@@ -138,37 +143,6 @@
       "ONE",
       "Ref:rain",
       "I beg you"
-     ]
-    },
-    {
-     "rgId": "0f19804c-c9e8-4195-9d4d-24659e3b5ca9",
-     "rgTitle": "BEST SELECTION “blanc”",
-     "releaseId": "9534cb66-6cf0-46c1-9e81-891463665be5",
-     "date": "2017-05-03",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "broKen NIGHT",
-      "六等星の夜",
-      "Re:pray"
-     ]
-    },
-    {
-     "rgId": "e7262877-e2cc-46a5-a2d0-266fa67ab28d",
-     "rgTitle": "Bitter & Sweet",
-     "releaseId": "2b99bcde-ecbc-4790-802f-7df8f3955756",
-     "date": "2012-12-12",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "ORION",
-      "Poker Face"
      ]
     },
     {
@@ -188,8 +162,8 @@
      ]
     }
    ],
-   "totalTracks": 120,
-   "extraTracks": 110,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

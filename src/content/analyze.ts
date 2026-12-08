@@ -11,6 +11,10 @@ import { planPurchase, type PurchasePlan } from "../core/plan";
 import type { AlbumCandidate, Edition, ReleaseAppearance } from "../core/types";
 
 export const TOP_SONGS = 10;
+/** Releases with more tracks than this are box sets / multi-album sets: not counted for popularity. */
+const MAX_COUNTED_TRACKS = 40;
+/** Extra weight for a song that was the title of a single. */
+const SINGLE_BONUS = 3;
 const MAX_ROWS = 12;
 /** Fewer tracks than this is not treated as an album in the edition comparison. */
 const MIN_ALBUM_TRACKS = 6;
@@ -122,23 +126,33 @@ export function analyzeArtist(slug: string, mbid: string, releaseCount: number, 
   const rel = releases.filter((r) => r.status === "Official" && usable(r));
   const tracks = new Map(rel.map((r) => [r.id, tracksOf(r)]));
 
-  // 1. Most-released songs: distinct release groups per song (studio/variant versions only).
+  // 1. Best-known songs. Signals: distinct release groups with a physical
+  //    release containing the song, ignoring box sets (they repeat whole albums
+  //    and inflate early album tracks), plus a bonus when the song was the
+  //    title of a physical single.
   const groupsBySong = new Map<string, Set<string>>();
+  const singles = new Set<string>();
   const titleVotes = new Map<string, Map<string, number>>();
   const firstDate = new Map<string, string>();
   for (const r of rel) {
-    for (const t of tracks.get(r.id)!) {
+    const rg = r["release-group"];
+    const ts = tracks.get(r.id)!;
+    // Physical records only (these pages are about what to own), and no box sets.
+    if (!isPhysical(r) || (r["track-count"] ?? ts.length) > MAX_COUNTED_TRACKS) continue;
+    if (rg["primary-type"] === "Single") for (const part of rg.title.split(/\s+\/\s+/)) singles.add(splitTitle(part).base);
+    for (const t of ts) {
       if (!t.isSong || !t.key) continue;
-      (groupsBySong.get(t.key) ?? groupsBySong.set(t.key, new Set()).get(t.key)!).add(r["release-group"].id);
+      (groupsBySong.get(t.key) ?? groupsBySong.set(t.key, new Set()).get(t.key)!).add(rg.id);
       const votes = titleVotes.get(t.key) ?? titleVotes.set(t.key, new Map()).get(t.key)!;
       votes.set(t.recTitle, (votes.get(t.recTitle) ?? 0) + 1);
       const d = r.date ?? "9999";
       if (d < (firstDate.get(t.key) ?? "9999")) firstDate.set(t.key, d);
     }
   }
+  const score = (k: string, g: Set<string>) => g.size + (singles.has(k) ? SINGLE_BONUS : 0);
   const top = [...groupsBySong.entries()]
     .filter(([, g]) => g.size >= 2)
-    .sort((a, b) => b[1].size - a[1].size || (firstDate.get(a[0]) ?? "9999").localeCompare(firstDate.get(b[0]) ?? "9999") || a[0].localeCompare(b[0]))
+    .sort((a, b) => score(b[0], b[1]) - score(a[0], a[1]) || b[1].size - a[1].size || (firstDate.get(a[0]) ?? "9999").localeCompare(firstDate.get(b[0]) ?? "9999") || a[0].localeCompare(b[0]))
     .slice(0, TOP_SONGS);
   const topIndex = new Map(top.map(([k], i) => [k, i]));
   // Show the plain title ("Automatic", not "Automatic -Album Edit-") when the catalogue has one.

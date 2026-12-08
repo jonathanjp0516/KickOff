@@ -6,7 +6,7 @@
  "topSongs": [
   {
    "title": "One More Time",
-   "records": 8
+   "records": 7
   },
   {
    "title": "Digital Love",
@@ -14,14 +14,6 @@
   },
   {
    "title": "Harder, Better, Faster, Stronger",
-   "records": 7
-  },
-  {
-   "title": "Something About Us",
-   "records": 7
-  },
-  {
-   "title": "Veridis Quo",
    "records": 7
   },
   {
@@ -33,15 +25,23 @@
    "records": 6
   },
   {
-   "title": "Voyager",
-   "records": 6
-  },
-  {
-   "title": "Alive",
+   "title": "Da Funk",
    "records": 5
   },
   {
-   "title": "Da Funk",
+   "title": "Burnin’",
+   "records": 5
+  },
+  {
+   "title": "Revolution 909",
+   "records": 5
+  },
+  {
+   "title": "Human After All",
+   "records": 5
+  },
+  {
+   "title": "Robot Rock",
    "records": 5
   }
  ],
@@ -62,18 +62,38 @@
       "One More Time",
       "Digital Love",
       "Harder, Better, Faster, Stronger",
-      "Something About Us",
-      "Veridis Quo",
       "Around the World",
       "Aerodynamic",
-      "Voyager",
-      "Alive",
-      "Da Funk"
+      "Da Funk",
+      "Burnin’",
+      "Revolution 909"
+     ]
+    },
+    {
+     "rgId": "66ecf2c3-441f-3981-b85f-a005d9cc582d",
+     "rgTitle": "Musique, Volume 1: 1993–2005",
+     "releaseId": "fa2fb470-cf05-4c57-840b-4f6a65190392",
+     "date": "2006-03-06",
+     "country": "XE",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "One More Time",
+      "Harder, Better, Faster, Stronger",
+      "Around the World",
+      "Da Funk",
+      "Burnin’",
+      "Revolution 909",
+      "Human After All",
+      "Robot Rock"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -94,18 +114,38 @@
       "One More Time",
       "Digital Love",
       "Harder, Better, Faster, Stronger",
-      "Something About Us",
-      "Veridis Quo",
       "Around the World",
       "Aerodynamic",
-      "Voyager",
-      "Alive",
-      "Da Funk"
+      "Da Funk",
+      "Burnin’",
+      "Revolution 909"
+     ]
+    },
+    {
+     "rgId": "66ecf2c3-441f-3981-b85f-a005d9cc582d",
+     "rgTitle": "Musique, Volume 1: 1993–2005",
+     "releaseId": "fa2fb470-cf05-4c57-840b-4f6a65190392",
+     "date": "2006-03-06",
+     "country": "XE",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "One More Time",
+      "Harder, Better, Faster, Stronger",
+      "Around the World",
+      "Da Funk",
+      "Burnin’",
+      "Revolution 909",
+      "Human After All",
+      "Robot Rock"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

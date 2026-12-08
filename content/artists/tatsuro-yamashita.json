@@ -6,53 +6,53 @@
  "topSongs": [
   {
    "title": "YOUR EYES",
-   "records": 10
-  },
-  {
-   "title": "あまく危険な香り",
-   "records": 9
-  },
-  {
-   "title": "LOVELAND, ISLAND",
    "records": 8
   },
   {
-   "title": "RIDE ON TIME",
+   "title": "あまく危険な香り",
    "records": 7
   },
   {
-   "title": "SPARKLE",
-   "records": 7
-  },
-  {
-   "title": "WINDY LADY",
+   "title": "LOVELAND, ISLAND",
    "records": 6
   },
   {
-   "title": "Love Space",
-   "records": 6
+   "title": "Ride On Time",
+   "records": 5
   },
   {
-   "title": "SOLID SLIDER",
-   "records": 6
+   "title": "パレード",
+   "records": 4
   },
   {
-   "title": "BOMBER",
-   "records": 6
+   "title": "さよなら夏の日",
+   "records": 4
   },
   {
-   "title": "LET'S DANCE BABY",
-   "records": 6
+   "title": "Christmas Eve",
+   "records": 4
+  },
+  {
+   "title": "スプリンクラー",
+   "records": 3
+  },
+  {
+   "title": "モーニング・シャイン",
+   "records": 3
+  },
+  {
+   "title": "いつか晴れた日に",
+   "records": 3
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
     {
-     "rgId": "153c3adb-45b9-4e75-aaef-1f93377b4693",
-     "rgTitle": "GREATEST HITS! OF TATSURO YAMASHITA",
-     "releaseId": "8594b93d-ed45-4318-ab58-0d51535deffc",
-     "date": "1997-06-04",
+     "rgId": "f5089ee6-8d09-4028-a064-7613c088da26",
+     "rgTitle": "OPUS 〜ALL TIME BEST 1975–2012〜",
+     "releaseId": "1beec8f8-c83e-4bdf-b726-01f1bafad78e",
+     "date": "2012-09-26",
      "country": "JP",
      "formats": [
       "CD"
@@ -62,18 +62,50 @@
       "YOUR EYES",
       "あまく危険な香り",
       "LOVELAND, ISLAND",
-      "RIDE ON TIME",
-      "SPARKLE",
-      "WINDY LADY",
-      "Love Space",
-      "SOLID SLIDER",
-      "BOMBER",
-      "LET'S DANCE BABY"
+      "Ride On Time",
+      "パレード",
+      "さよなら夏の日",
+      "スプリンクラー",
+      "いつか晴れた日に"
+     ]
+    },
+    {
+     "rgId": "55c3c4f3-10d3-3ba5-bc01-7698890a64bd",
+     "rgTitle": "BEST PACK山下達郎Ⅱ(1979-1982)",
+     "releaseId": "b182fbbd-9d5d-44e0-94a5-5a1a9f3bcaad",
+     "date": null,
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "YOUR EYES",
+      "あまく危険な香り",
+      "LOVELAND, ISLAND",
+      "Ride On Time",
+      "Christmas Eve"
+     ]
+    },
+    {
+     "rgId": "80026701-d2d7-4202-a6b2-82c5c7aff0f5",
+     "rgTitle": "RARITIES",
+     "releaseId": "68c2dc2b-5d89-4dfe-8077-b65bce9e0cd0",
+     "date": "2002-10-30",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "スプリンクラー",
+      "モーニング・シャイン",
+      "いつか晴れた日に"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -81,10 +113,10 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "153c3adb-45b9-4e75-aaef-1f93377b4693",
-     "rgTitle": "GREATEST HITS! OF TATSURO YAMASHITA",
-     "releaseId": "8594b93d-ed45-4318-ab58-0d51535deffc",
-     "date": "1997-06-04",
+     "rgId": "f5089ee6-8d09-4028-a064-7613c088da26",
+     "rgTitle": "OPUS 〜ALL TIME BEST 1975–2012〜",
+     "releaseId": "1beec8f8-c83e-4bdf-b726-01f1bafad78e",
+     "date": "2012-09-26",
      "country": "JP",
      "formats": [
       "CD"
@@ -94,18 +126,50 @@
       "YOUR EYES",
       "あまく危険な香り",
       "LOVELAND, ISLAND",
-      "RIDE ON TIME",
-      "SPARKLE",
-      "WINDY LADY",
-      "Love Space",
-      "SOLID SLIDER",
-      "BOMBER",
-      "LET'S DANCE BABY"
+      "Ride On Time",
+      "パレード",
+      "さよなら夏の日",
+      "スプリンクラー",
+      "いつか晴れた日に"
+     ]
+    },
+    {
+     "rgId": "55c3c4f3-10d3-3ba5-bc01-7698890a64bd",
+     "rgTitle": "BEST PACK山下達郎Ⅱ(1979-1982)",
+     "releaseId": "b182fbbd-9d5d-44e0-94a5-5a1a9f3bcaad",
+     "date": null,
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "YOUR EYES",
+      "あまく危険な香り",
+      "LOVELAND, ISLAND",
+      "Ride On Time",
+      "Christmas Eve"
+     ]
+    },
+    {
+     "rgId": "80026701-d2d7-4202-a6b2-82c5c7aff0f5",
+     "rgTitle": "RARITIES",
+     "releaseId": "68c2dc2b-5d89-4dfe-8077-b65bce9e0cd0",
+     "date": "2002-10-30",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "スプリンクラー",
+      "モーニング・シャイン",
+      "いつか晴れた日に"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

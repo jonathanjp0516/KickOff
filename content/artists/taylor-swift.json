@@ -1,0 +1,2292 @@
+{
+ "slug": "taylor-swift",
+ "mbid": "20244d07-534f-4eff-b4d4-930878889970",
+ "retrieved": "2026-12-08",
+ "releaseCount": 1863,
+ "topSongs": [
+  {
+   "title": "Our Song",
+   "records": 5
+  },
+  {
+   "title": "Picture to Burn",
+   "records": 4
+  },
+  {
+   "title": "Should’ve Said No",
+   "records": 4
+  },
+  {
+   "title": "Teardrops on My Guitar",
+   "records": 3
+  },
+  {
+   "title": "Tim McGraw",
+   "records": 3
+  },
+  {
+   "title": "Love Story",
+   "records": 3
+  },
+  {
+   "title": "You Belong With Me",
+   "records": 3
+  },
+  {
+   "title": "Mean",
+   "records": 3
+  },
+  {
+   "title": "Fifteen",
+   "records": 2
+  },
+  {
+   "title": "Mine",
+   "records": 2
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "b58e2837-7645-496c-a28f-9a5a9f6af02f",
+     "rgTitle": "Complete Album Collection",
+     "releaseId": "7d63c0df-1fc3-4092-b0d5-9fa8a16c8bcf",
+     "date": "2013-11-22",
+     "country": "DE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Our Song",
+      "Picture to Burn",
+      "Should’ve Said No",
+      "Teardrops on My Guitar",
+      "Tim McGraw",
+      "Love Story",
+      "You Belong With Me",
+      "Mean",
+      "Fifteen",
+      "Mine"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "b58e2837-7645-496c-a28f-9a5a9f6af02f",
+     "rgTitle": "Complete Album Collection",
+     "releaseId": "7d63c0df-1fc3-4092-b0d5-9fa8a16c8bcf",
+     "date": "2013-11-22",
+     "country": "DE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Our Song",
+      "Picture to Burn",
+      "Should’ve Said No",
+      "Teardrops on My Guitar",
+      "Tim McGraw",
+      "Love Story",
+      "You Belong With Me",
+      "Mean",
+      "Fifteen",
+      "Mine"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "ba1d0c2a-bb07-38bc-835c-a880f76f1309",
+   "title": "Taylor Swift",
+   "year": "2006",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "3b04b2a6-160f-407e-afea-c60d239a51da",
+     "date": "2008",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "39131c18-5e52-45b5-9378-ac68c020bb78",
+     "date": "2006",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "3abd5b90-20f0-4f1d-b1a3-49147628eeb5",
+     "date": "2006",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "6c38eb6f-5415-4d65-94d6-a3951eec4075",
+     "date": "2006",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "ab0f019d-c2ff-4d93-a282-92782b1d7c2a",
+     "date": "2006",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "edited lyrics",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "c0ba36da-ae1f-4161-b632-e5e4291fb6c2",
+     "date": "2006",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "97223203-e8c2-3075-b09c-27f97e0a346a",
+     "date": "2006-10-24",
+     "country": "CA",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "f36b9775-89a8-4290-92c6-1f1988d2207b",
+     "date": "2006-10-24",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "8d2d32b6-ba59-463d-87f8-8e7c1830ee15",
+     "date": "2006-10-26",
+     "country": "CA",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "Best Buy exclusive",
+     "extra": [
+      "I Heart ?"
+     ],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "09689c80-1ecd-463d-b212-ad252cb138c9",
+     "date": "2007-11-06",
+     "country": "US",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 25,
+     "disambiguation": "",
+     "extra": [
+      "Taylor’s 1st Phone Call With Tim McGraw",
+      "First Grand Ole Opry Performance of “Tim McGraw”",
+      "Yahoo! Music Performance & Interview Feature of “Tim McGraw”",
+      "“Teardrops on My Guitar” Video Behind the Scenes",
+      "“Our Song” Video",
+      "“Our Song” Video Behind the Scenes",
+      "GAC Short Cuts Series “A Place in This World”",
+      "CMT’s Unplugged at 330 Sessions Video Performance of “Picture to Burn”",
+      "Taylor’s Home Movie"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "9dd1346c-9b0a-4551-a2f1-f059e701d18a",
+     "date": "2007-11-06",
+     "country": "CA",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 25,
+     "disambiguation": "",
+     "extra": [
+      "Taylor’s 1st Phone Call With Tim McGraw",
+      "First Grand Ole Opry Performance of “Tim McGraw”",
+      "Yahoo! Performance & Interview Feature of “Tim McGraw”",
+      "“Teardrops on My Guitar” Behind the Scenes",
+      "“Our Song” (music video)",
+      "“Our Song” Behind the Scenes",
+      "GAC Short Cuts Series “A Place in This World”",
+      "CMT’s Unplugged at 330 Sessions Video Performance of “Picture to Burn”",
+      "Taylor’s Home Movie"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "45f2b2cb-69a0-4201-ae9c-95745953a42c",
+     "date": "2010-06-30",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe",
+     "extra": [
+      "Taylor’s 1st Phone Call With Tim McGraw",
+      "Yahoo! Music Performance & Interview Feature of “Tim McGraw”",
+      "“Teardrops on My Guitar” Video Behind the Scenes",
+      "“Our Song” Video",
+      "“Our Song” Video Behind the Scenes",
+      "Taylor’s Home Movie"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 22
+  },
+  {
+   "rgId": "b6ba14c4-b8c4-3eb9-a562-dfb2f02181e8",
+   "title": "Sounds of the Season: The Taylor Swift Holiday Collection",
+   "year": "2007",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "7db71774-434a-4a41-ac8a-deeebf91aea1",
+     "date": "2007-10-14",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 10
+  },
+  {
+   "rgId": "eff166f0-1fe3-3aca-9313-566adfa502c0",
+   "title": "Beautiful Eyes",
+   "year": "2008",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "0d741fcf-1210-4b90-a165-d37abdb06511",
+     "date": "2008-07-15",
+     "country": "US",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "63eba062-847c-3b73-8b0f-6baf27bba6fa",
+   "title": "Fearless",
+   "year": "2008",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "1da1d4ae-2e07-48d6-8852-333f1e5fb1c9",
+     "date": "2009",
+     "country": "AR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "156671ad-34d7-41f6-b9d2-7e910019a3ef",
+     "date": "2008-11-11",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "217ce011-2937-423a-93dc-3ae39542afc6",
+     "date": "2008-11-11",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Walmart exclusive",
+     "extra": [
+      "The Making of \"Picture to Burn\" video"
+     ],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "36a43883-c36e-4107-92ee-147ad80e7626",
+     "date": "2008-11-11",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "deluxe box set",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "422a6273-51b6-4a2e-b592-6918bdd34953",
+     "date": "2008-11-11",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "8474bc97-11e6-4df3-9c35-98169978ce5f",
+     "date": "2008-11-11",
+     "country": "US",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "9d363e43-f24f-4b39-bc5a-7ef305c677c7",
+     "date": "2008-11-11",
+     "country": "CA",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "gold text",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "b015be5b-66ea-4515-8c66-f91b9afc6e99",
+     "date": "2008-11-11",
+     "country": "US",
+     "formats": [
+      "Enhanced CD",
+      "DVD-Video"
+     ],
+     "trackCount": 15,
+     "disambiguation": "Target exclusive",
+     "extra": [
+      "Exclusive! Watch the Recording Session of \"Change\"",
+      "Exclusive! In the Studio With Taylor and Colbie Caillat Recording \"Breathe\""
+     ],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "dc141946-5459-4821-9826-9975c84c1bb7",
+     "date": "2008-11-11",
+     "country": "CA",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "f9db7801-474f-446a-8838-73fa166e834b",
+     "date": "2008-11-11",
+     "country": "CA",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "red text",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "145c07d0-4d88-4155-8c12-47247445bcac",
+     "date": "2009",
+     "country": "AU",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "1b1a725a-c12d-46e9-a726-8c07d58abca8",
+     "date": "2009",
+     "country": "PH",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "disambiguation": "",
+     "extra": [
+      "Jump Then Fall",
+      "Untouchable",
+      "Forever & Always (piano version)",
+      "Come In With the Rain",
+      "SuperStar",
+      "The Other Side of the Door",
+      "Love Story (on the set)",
+      "White Horse (on the set)",
+      "You Belong With Me (on the set)",
+      "Fearless Tour 2009 Photo Gallery",
+      "Fearless Tour 2009 First Show Behind the Scenes!",
+      "CMT Awards “Thug Story”"
+     ],
+     "missing": 3,
+     "standard": false
+    }
+   ],
+   "moreStandard": 22
+  },
+  {
+   "rgId": "ba1259eb-d41e-41c5-a70c-0e6fa73e6708",
+   "title": "Speak Now",
+   "year": "2010",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "1dced38d-c595-4599-a4e6-b26cd5fe4057",
+     "date": "2010",
+     "country": "BG",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1a06a73b-3929-4dc0-a9fa-a07015efcc5d",
+     "date": "2010",
+     "country": "MX",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "24297b39-dd13-4ace-badf-b12adbe67577",
+     "date": "2010",
+     "country": "AR",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "27189be8-1b4f-45ee-8300-3a1f3be0f032",
+     "date": "2010",
+     "country": "NZ",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "6289c5cb-5d1f-4120-8323-c32afa107b89",
+     "date": "2010",
+     "country": "MY",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "72050cc2-ff61-4059-9423-b8abb7864d48",
+     "date": "2010",
+     "country": "BR",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "versão deluxe",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "d4646907-ddf9-40d1-a4ad-91ee4ef39b6b",
+     "date": "2010",
+     "country": "AR",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "e46ec2c5-9cf6-4578-be78-52737d0a6f12",
+     "date": "2010",
+     "country": "PH",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "fd3de120-fb53-41b5-8a20-a2ec5946f0a0",
+     "date": "2010",
+     "country": "TH",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "16f0d285-7651-4e59-896d-d39114e2c921",
+     "date": "2010-10-25",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "5c367a37-85d1-42c6-b8d6-8822a8464533",
+     "date": "2010-10-25",
+     "country": "SG",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "811f81ec-fa09-35a5-bf18-4c363f881698",
+     "date": "2010-10-25",
+     "country": "US",
+     "formats": [
+      "CD",
+      "Enhanced CD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "Target exclusive",
+     "extra": [
+      "Ours",
+      "If This Was a Movie",
+      "Superman",
+      "Back to December (acoustic)",
+      "Haunted (acoustic)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 34
+  },
+  {
+   "rgId": "a73cecde-0923-40ad-aad1-e8c24ba6c3d2",
+   "title": "Red",
+   "year": "2012",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "6e439129-833e-412c-87fd-1dad984014a4",
+     "date": "2012",
+     "country": "TR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1e1932b1-a5eb-4231-882f-5b9f3acc9877",
+     "date": "2012",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew 我知道的那一刻",
+      "Come Back… Be Here 回來我身邊",
+      "Girl at Home 在家的女孩",
+      "Treacherous [original demo recording] 危險關係 DEMO版",
+      "Red [original demo recording] 红 DEMO版",
+      "State of Grace [acoustic version] 恩寵狀態 原音版"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "d46ab14f-5c20-4077-8687-31b531eff748",
+     "date": "2012",
+     "country": "BN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "fb3722ca-69b8-4219-bfdb-0736f243405a",
+     "date": "2012",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew 我知道的那一刻",
+      "Come Back… Be Here 回來我身邊",
+      "Girl at Home 在家的女孩",
+      "Treacherous [original demo recording] 危險關係 DEMO版",
+      "Red [original demo recording] 红 DEMO版",
+      "State of Grace [acoustic version] 恩寵狀態 原音版"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "07a57e84-efa8-4f76-88b4-f314c968eb36",
+     "date": "2012",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "cb367203-8b63-4509-8244-cccb5481c09e",
+     "date": "2012-10",
+     "country": "KR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "0f109fce-3c07-4d64-9df2-9beb867c0907",
+     "date": "2012-10-22",
+     "country": "KR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "14cd0c13-c5b9-41fd-a680-039a52d9765a",
+     "date": "2012-10-22",
+     "country": "AR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "2a7f21e1-4990-4ee6-8f80-50992a6c273a",
+     "date": "2012-10-22",
+     "country": "IN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "34ec05d2-4e74-4545-8d8a-a2ae2241884c",
+     "date": "2012-10-22",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back… Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "66fb2d58-8ac8-45cf-bdd4-ff9d925f60f1",
+     "date": "2012-10-22",
+     "country": "AU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back... Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "90d96ad7-ca44-41f2-bc47-cbc9c762be3b",
+     "date": "2012-10-22",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "deluxe edition",
+     "extra": [
+      "The Moment I Knew",
+      "Come Back... Be Here",
+      "Girl at Home",
+      "Treacherous (original demo recording)",
+      "Red (original demo recording)",
+      "State of Grace (acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 35
+  },
+  {
+   "rgId": "4d9ec1c2-58ec-48a4-aa0a-916718adead0",
+   "title": "1989",
+   "year": "2014",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "40d0baef-139b-419b-b84b-6e87578f5630",
+     "date": "2014",
+     "country": "RU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "0dc1f3dd-6135-48cf-b2f9-24e6a4e13ff1",
+     "date": "2014",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "3aa4e319-626d-4ffe-aed7-5a8450c6119c",
+     "date": "2014",
+     "country": "TH",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "7024b0cf-522c-4638-a7fc-09cff62b33a0",
+     "date": "2014",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "8e19056a-b929-460c-934e-bac791ac1a62",
+     "date": "2014",
+     "country": "BN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "8e770637-ae30-4473-815b-aee558bcd2de",
+     "date": "2014",
+     "country": "MY",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "b8d2dd24-9ef2-4644-a3ba-80f45d736636",
+     "date": "2014",
+     "country": "AR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "6084b225-0712-4029-b003-5b386605c891",
+     "date": "2014",
+     "country": "MX",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "7b702bd8-4247-42a1-8704-7c3cbc3844eb",
+     "date": "2014-10-27",
+     "country": "PH",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "c6f24f5f-aa18-4428-8d1b-7ed3c540393b",
+     "date": "2014-10-27",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "eb1acde0-35b3-4acc-bd36-b5a7037b7f38",
+     "date": "2014-10-27",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (voice memo)",
+      "I Wish You Would (voice memo)",
+      "Blank Space (voice memo)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "6ad551ab-f684-45cd-8f2d-2cd4ae35478d",
+     "date": "2014-10-27",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "Target exclusive",
+     "extra": [
+      "Wonderland",
+      "You Are in Love",
+      "New Romantics",
+      "I Know Places (piano/vocal)",
+      "I Wish You Would (track/vocal)",
+      "Blank Space (guitar/vocal)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 32
+  },
+  {
+   "rgId": "f060c8fd-bec9-426e-800e-8efc040a71e6",
+   "title": "reputation",
+   "year": "2017",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "184069ee-1d7a-4f33-a813-4a502356dc43",
+     "date": "2017-11-10",
+     "country": "KR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "ac986c1f-1d9c-43c0-a45c-8d56fad3d886",
+     "date": "2017-11-10",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 27,
+     "disambiguation": "special edition",
+     "extra": [
+      "Look What You Made Me Do (behind the scenes) (1)",
+      "Look What You Made Me Do (behind the scenes) (2)",
+      "Look What You Made Me Do (behind the scenes) (3)",
+      "Look What You Made Me Do (behind the scenes) (4)",
+      "Look What You Made Me Do (behind the scenes) (5)",
+      "Look What You Made Me Do (behind the scenes) (6)",
+      "Look What You Made Me Do (behind the scenes) (7)",
+      "Look What You Made Me Do (behind the scenes) (8)",
+      "Look What You Made Me Do (behind the scenes) (9)",
+      "Look What You Made Me Do (behind the scenes) (10)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "2250ff56-f315-489f-903e-e99ce0da4943",
+     "date": "2018",
+     "country": "US",
+     "formats": [
+      "Other",
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "VIP tour package",
+     "extra": [
+      "reputation Stadium Tour: VIP Package Message"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 25
+  },
+  {
+   "rgId": "30e9785b-7b50-4d29-b3d1-96fb55e3397f",
+   "title": "Lover",
+   "year": "2019",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "10815cb1-56f6-47c8-881c-c587db35cf8f",
+     "date": "2019-08-23",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1c43447e-4bcc-49db-9962-cfe1911aba6b",
+     "date": "2019-08-23",
+     "country": "GB",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "69e2a04e-46c9-40b7-9e99-fe58a0332ec2",
+     "date": "2019-08-23",
+     "country": "MX",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "b670dfcf-9824-4309-a57e-03595aaba286",
+     "date": "2019-08-23",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "e453d1f0-8774-42c2-bc52-7ccb7a9f4c9f",
+     "date": "2019-08-23",
+     "country": "KR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "f7a4f010-f572-4bab-a3b4-4992a0c462ca",
+     "date": "2019-08-23",
+     "country": "AU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "2eac5cbd-916b-452d-bed9-4549c341b9dd",
+     "date": "2019-08-23",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 29,
+     "disambiguation": "",
+     "extra": [
+      "ME! (lyric video)",
+      "ME! (behind the scenes: The Story of Benjamin Button)",
+      "ME! (behind the scenes: Je Suis Calme)",
+      "You Need to Calm Down (lyric video)",
+      "You Need to Calm Down (behind the scenes: Pop Queen Pageant)",
+      "You Need to Calm Down (behind the scenes: Taylor Park)",
+      "You Need to Calm Down (behind the scenes: Morning Routine)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "b46cfd25-e697-44ed-ba55-4757fee620de",
+     "date": "2019-08-23",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "0c7f7058-d680-44f4-bdbc-e67bc4e50dc7",
+     "date": "2019-08-30",
+     "country": "US",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "b452563f-2a83-4d8f-a10f-5f734f62544d",
+     "date": "2019-09-05",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "b5ef51bb-17cd-42c1-b76d-62a588e20b8b",
+     "date": "2019-09-06",
+     "country": "AR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "923b3d3b-2f3b-4cf9-9e82-a4337dad1270",
+     "date": "2019-10-18",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 17
+  },
+  {
+   "rgId": "e86d6219-f5a2-4edd-bf2b-3f9eab190ae0",
+   "title": "evermore",
+   "year": "2020",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "28a0d486-0f71-4bee-b2b0-31f90ea60599",
+     "date": "2020-12-18",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "clean",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "2cbf9798-63ca-451e-8cac-46dbcb6a799a",
+     "date": "2021-01-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "willow (dancing witch version) (Elvira remix)",
+      "willow (lonely witch version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "3d87e7c2-789a-4dc7-b6dc-91c4fca96cc2",
+     "date": "2021-01-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "willow (dancing witch version) (Elvira remix)",
+      "willow (lonely witch version)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 17
+  },
+  {
+   "rgId": "f1d08326-c23b-4b43-be3b-20b33ab10bf6",
+   "title": "folklore",
+   "year": "2020",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "d4d0043f-3223-455e-9fd1-4cec3297659a",
+     "date": "2020",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "‘in the trees’ deluxe edition",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "afba7aef-188c-4420-9e71-9f19b4b71c31",
+     "date": "2020-08-07",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 34,
+     "disambiguation": "スペシャル・エディション [限定盤]",
+     "extra": [
+      "the 1 (lyric video)",
+      "cardigan (lyric video)",
+      "the last great american dynasty (lyric video)",
+      "exile (lyric video)",
+      "my tears ricochet (lyric video)",
+      "mirrorball (lyric video)",
+      "seven (lyric video)",
+      "august (lyric video)",
+      "this is me trying (lyric video)",
+      "illicit affairs (lyric video)",
+      "invisible string (lyric video)",
+      "mad woman (lyric video)",
+      "epiphany (lyric video)",
+      "betty (lyric video)",
+      "peace (lyric video)",
+      "hoax (lyric video)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 64
+  },
+  {
+   "rgId": "d2e4838d-90e1-471c-bda0-fd816dabb2d4",
+   "title": "Fearless (Taylor’s version)",
+   "year": "2021",
+   "standardTracks": 27,
+   "editions": [
+    {
+     "id": "3a0b4079-db47-4e6b-8b7d-177bb7643306",
+     "date": "2021",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 27,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "41903616-3a3e-43b5-8f08-72da7dc204f2",
+     "date": "2022-04-11",
+     "country": "CN",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 26,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 17
+  },
+  {
+   "rgId": "67727253-f1c0-4243-9270-f9f1401c3b8c",
+   "title": "Red (Taylor’s version)",
+   "year": "2021",
+   "standardTracks": 30,
+   "editions": [
+    {
+     "id": "cefe4b24-f918-4858-b3ff-08bca9e932ec",
+     "date": "2021",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "disambiguation": "clean",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c8857b8f-2e44-4fdc-88c1-64cd916126fd",
+     "date": "2022",
+     "country": "CN",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 8,
+     "standard": false
+    }
+   ],
+   "moreStandard": 16
+  },
+  {
+   "rgId": "0dcc84fb-c592-46e9-ba92-a52bb44dd553",
+   "title": "Midnights",
+   "year": "2022",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "39fb5412-f7c7-4382-9a9a-73a5aebf1d9d",
+     "date": "2022-10-21",
+     "country": "CA",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "jade green",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "16b23fda-b64a-4909-b73a-1cd12144fee9",
+     "date": "2022-10-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "blood moon, explicit",
+     "extra": [
+      "ヒッツ・ディファレント",
+      "ユーア・オン・ユア・オウン、キッド (ストリングス・リミックス)",
+      "スウィート・ナッシング (ピアノ・リミックス)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "33cdc695-fc12-465a-bf50-6ed1e53b9f75",
+     "date": "2022-10-21",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "mahogany, clean",
+     "extra": [
+      "Vigilante Sh*t"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "398dcf04-e2e2-4201-a3dc-dbb49672b23c",
+     "date": "2022-10-21",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "blood moon, clean",
+     "extra": [
+      "Vigilante Sh*t"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "4606d735-e953-48fe-80af-d1920b967497",
+     "date": "2022-10-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "jade green, explicit",
+     "extra": [
+      "ヒッツ・ディファレント",
+      "ユーア・オン・ユア・オウン、キッド (ストリングス・リミックス)",
+      "スウィート・ナッシング (ピアノ・リミックス)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "5aeda1bc-f390-48dd-b500-7defe062a817",
+     "date": "2022-10-21",
+     "country": "FR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "lavender",
+     "extra": [
+      "Hits Different",
+      "You’re on Your Own, Kid (strings remix)",
+      "Sweet Nothing (piano remix)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "5b470522-1003-4c27-a9ab-3bd788dbf134",
+     "date": "2022-10-21",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "jade green, clean",
+     "extra": [
+      "Vigilante Sh*t"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "6e0b2a56-7320-439f-8f1d-1ab61034d611",
+     "date": "2022-10-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "moonstone blue, explicit",
+     "extra": [
+      "ヒッツ・ディファレント",
+      "ユーア・オン・ユア・オウン、キッド (ストリングス・リミックス)",
+      "スウィート・ナッシング (ピアノ・リミックス)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "843de57c-6336-486d-9f92-9f2470928d43",
+     "date": "2022-10-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "mahogany, explicit",
+     "extra": [
+      "ヒッツ・ディファレント",
+      "ユーア・オン・ユア・オウン、キッド (ストリングス・リミックス)",
+      "スウィート・ナッシング (ピアノ・リミックス)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "b1540802-281a-4d61-b306-78a1d39f386d",
+     "date": "2022-10-21",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "moonstone blue, clean",
+     "extra": [
+      "Vigilante Sh*t"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "b6e89751-ebe1-40ef-9757-d75cfb7bbd37",
+     "date": "2022-10-21",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "lavender",
+     "extra": [
+      "Hits Different",
+      "You’re on Your Own, Kid (strings remix)",
+      "Sweet Nothing (piano remix)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "06142ac0-bd19-4cbf-b1f8-5b4a71e97ccc",
+     "date": "2022-10-21",
+     "country": "GB",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "moonstone blue, clean",
+     "extra": [
+      "Vigilante Sh*t"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 35
+  },
+  {
+   "rgId": "1c4770b3-b7a3-4d44-a7a9-8e2dbb74b85a",
+   "title": "1989 (Taylor’s version)",
+   "year": "2023",
+   "standardTracks": 21,
+   "editions": [
+    {
+     "id": "0277a12c-3e31-491a-9540-f475bea67622",
+     "date": "2023-10-27",
+     "country": "XW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 21,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b73aff89-172e-4af5-9ca1-79dcd1674be0",
+     "date": "2023-10-27",
+     "country": null,
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 22,
+     "disambiguation": "target exclusive, made in France",
+     "extra": [
+      "Sweeter Than Fiction (Taylor’s version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "e0b242f6-ed88-4c55-b39f-9472b8769403",
+     "date": "2023-10-27",
+     "country": "US",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 22,
+     "disambiguation": "Target exclusive",
+     "extra": [
+      "Sweeter Than Fiction (Taylor’s version)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 17
+  },
+  {
+   "rgId": "0441b1b2-de57-4a9a-b007-1f6e159921d5",
+   "title": "Speak Now (Taylor’s version)",
+   "year": "2023",
+   "standardTracks": 22,
+   "editions": [
+    {
+     "id": "f530a72c-aa6e-4337-9942-f02efcfd8537",
+     "date": "2023",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 10
+  },
+  {
+   "rgId": "71c3eed6-466c-4aef-ad12-65a36d19467a",
+   "title": "THE TORTURED POETS DEPARTMENT",
+   "year": "2024",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "1df71a23-68a7-4812-8753-ce3212931766",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 17,
+     "disambiguation": "Target exclusive, made in Mexico",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "0ff72e07-c22f-43b0-8ec4-d216a5232ad9",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Albatross edition",
+     "extra": [
+      "The Albatross"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "1cdce9b4-ffc8-495c-9cbd-ed5b32a78832",
+     "date": "2024-04-19",
+     "country": "AU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Bolter edition",
+     "extra": [
+      "The Bolter"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "58b5443d-41b9-4228-9d6e-8bb5ac54eb0f",
+     "date": "2024-04-19",
+     "country": "AU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Albatross edition",
+     "extra": [
+      "The Albatross"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "6bb0b4b8-feb8-4a76-abc0-c80c21040edb",
+     "date": "2024-04-19",
+     "country": "AU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Black Dog edition",
+     "extra": [
+      "The Black Dog"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "b9df9fc2-fb52-417a-97d9-d685b363b929",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Bolter edition",
+     "extra": [
+      "The Bolter"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "c3dffddc-7cd4-478e-a527-a320d6b266cf",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Black Dog collector’s edition",
+     "extra": [
+      "The Black Dog"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "e9ec9fb2-a22e-4ff0-bb6b-b8a8d0008a58",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Albatross collector’s edition",
+     "extra": [
+      "The Albatross"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "ef5afad8-0560-4ad3-8e6a-e3aeb614e61c",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Black Dog edition",
+     "extra": [
+      "The Black Dog"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "068e14d8-0129-44e3-a7d5-2ed9da3303e4",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Black Dog edition",
+     "extra": [
+      "The Black Dog"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "29948ea9-057a-471f-a96f-fe404c7ee928",
+     "date": "2024-04-19",
+     "country": "CA",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Black Dog edition",
+     "extra": [
+      "The Black Dog"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "369b105f-e43a-4f2f-8537-409296f823f8",
+     "date": "2024-04-19",
+     "country": "FR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "The Black Dog edition",
+     "extra": [
+      "The Black Dog"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 13
+  },
+  {
+   "rgId": "9ae7e7e9-ac40-4874-bd43-d77a9bb9b617",
+   "title": "The Life of a Showgirl",
+   "year": "2025",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "187316db-9322-49bd-bf66-c951b971c6c9",
+     "date": "2025-10-03",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "signed photo 1",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "36df6ae4-a609-4dab-8542-f3e6a341c805",
+     "date": "2025-10-06",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "So Glamorous Cabaret version",
+     "extra": [
+      "Elizabeth Taylor (So Glamorous Cabaret version)",
+      "Elizabeth Taylor (original songwriting voice memo)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "504f9f82-1e2c-4a72-a24b-bae77422104b",
+     "date": "2025-10-06",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Alone in My Tower acoustic version",
+     "extra": [
+      "The Fate of Ophelia (Alone in My Tower acoustic version)",
+      "Eldest Daughter (Now You’re Home acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "8519300c-7cf5-470c-9d64-117fc8ec74dc",
+     "date": "2025-10-06",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Life Is a Song acoustic version",
+     "extra": [
+      "Opalite (Life Is a Song acoustic version)",
+      "Ruin the Friendship (My Advice version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "87324e54-1f57-4963-8ad0-0b6e7961462e",
+     "date": "2025-10-06",
+     "country": "CA",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Dressing Room Rehearsal version",
+     "extra": [
+      "Wi$h Li$t (Settled Down acoustic version)",
+      "The Life of a Showgirl (Dressing Room Rehearsal version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "0a46858d-d2f5-4db2-9b9a-2adc05f6522f",
+     "date": "2025-10-10",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "So Glamorous Cabaret version",
+     "extra": [
+      "Elizabeth Taylor (So Glamorous Cabaret version)",
+      "Elizabeth Taylor (original songwriting voice memo)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "3e6a6b22-67b9-438f-9ca1-14ae90de9f79",
+     "date": "2025-10-10",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Life Is a Song acoustic version",
+     "extra": [
+      "Opalite (Life Is a Song acoustic version)",
+      "Ruin the Friendship (My Advice version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "b50840fd-a9d8-4f70-88d4-8c9ea20140e5",
+     "date": "2025-10-10",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Dressing Room Rehearsal version",
+     "extra": [
+      "Wi$h Li$t (Settled Down acoustic version)",
+      "The Life of a Showgirl (Dressing Room Rehearsal version)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "cf7bf6af-40d0-4f7b-ac0d-4ce1d8a425a9",
+     "date": "2025-10-10",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "Alone in My Tower acoustic version",
+     "extra": [
+      "The Fate of Ophelia (Alone in My Tower acoustic version)",
+      "Eldest Daughter (Now You’re Home acoustic version)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 40
+  }
+ ]
+}

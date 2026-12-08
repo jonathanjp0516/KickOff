@@ -5,44 +5,44 @@
  "releaseCount": 145,
  "topSongs": [
   {
-   "title": "UNDEAD",
-   "records": 4
-  },
-  {
-   "title": "New me",
-   "records": 4
-  },
-  {
-   "title": "PLAYERS",
-   "records": 4
-  },
-  {
-   "title": "Watch me!",
-   "records": 4
-  },
-  {
-   "title": "BABY",
-   "records": 4
-  },
-  {
-   "title": "たぶん",
-   "records": 3
+   "title": "優しい彗星",
+   "records": 2
   },
   {
    "title": "怪物",
-   "records": 3
+   "records": 2
   },
   {
-   "title": "優しい彗星",
-   "records": 3
+   "title": "祝福",
+   "records": 2
   },
   {
-   "title": "ミスター",
-   "records": 3
+   "title": "アイドル",
+   "records": 2
   },
   {
-   "title": "好きだ",
-   "records": 3
+   "title": "勇者",
+   "records": 2
+  },
+  {
+   "title": "Biri‐Biri",
+   "records": 2
+  },
+  {
+   "title": "モノトーン",
+   "records": 2
+  },
+  {
+   "title": "Watch me!",
+   "records": 2
+  },
+  {
+   "title": "BABY",
+   "records": 2
+  },
+  {
+   "title": "アドレナ",
+   "records": 2
   }
  ],
  "plans": {
@@ -59,11 +59,27 @@
      ],
      "trackCount": 30,
      "songs": [
-      "UNDEAD",
-      "New me",
-      "PLAYERS",
+      "Biri‐Biri",
+      "モノトーン",
       "Watch me!",
-      "BABY"
+      "BABY",
+      "アドレナ"
+     ]
+    },
+    {
+     "rgId": "763ff344-f4ea-4bf9-9429-930ca03fddb9",
+     "rgTitle": "THE BOOK 3",
+     "releaseId": "37e42e02-9eb9-41fd-b962-427cd8b30265",
+     "date": "2023-10-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "祝福",
+      "アイドル",
+      "勇者"
      ]
     },
     {
@@ -77,42 +93,13 @@
      ],
      "trackCount": 30,
      "songs": [
-      "怪物",
-      "優しい彗星"
-     ]
-    },
-    {
-     "rgId": "6ce0fa70-7a56-4d55-afc4-a89f45e92961",
-     "rgTitle": "はじめての",
-     "releaseId": "2ade6a5c-15ea-43a2-a95e-aad6db7ca42c",
-     "date": "2023-05-10",
-     "country": "JP",
-     "formats": [
-      "8cm CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "ミスター",
-      "好きだ"
-     ]
-    },
-    {
-     "rgId": "6ddc7e3d-6fc7-4859-9e35-b666e49b40f5",
-     "rgTitle": "THE BOOK",
-     "releaseId": "d04e089c-c90a-41b5-ba70-f86b340b05b4",
-     "date": "2021-01-06",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "たぶん"
+      "優しい彗星",
+      "怪物"
      ]
     }
    ],
-   "totalTracks": 120,
-   "extraTracks": 110,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -130,11 +117,27 @@
      ],
      "trackCount": 30,
      "songs": [
-      "UNDEAD",
-      "New me",
-      "PLAYERS",
+      "Biri‐Biri",
+      "モノトーン",
       "Watch me!",
-      "BABY"
+      "BABY",
+      "アドレナ"
+     ]
+    },
+    {
+     "rgId": "763ff344-f4ea-4bf9-9429-930ca03fddb9",
+     "rgTitle": "THE BOOK 3",
+     "releaseId": "37e42e02-9eb9-41fd-b962-427cd8b30265",
+     "date": "2023-10-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "祝福",
+      "アイドル",
+      "勇者"
      ]
     },
     {
@@ -148,42 +151,13 @@
      ],
      "trackCount": 30,
      "songs": [
-      "怪物",
-      "優しい彗星"
-     ]
-    },
-    {
-     "rgId": "6ce0fa70-7a56-4d55-afc4-a89f45e92961",
-     "rgTitle": "はじめての",
-     "releaseId": "2ade6a5c-15ea-43a2-a95e-aad6db7ca42c",
-     "date": "2023-05-10",
-     "country": "JP",
-     "formats": [
-      "8cm CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "ミスター",
-      "好きだ"
-     ]
-    },
-    {
-     "rgId": "6ddc7e3d-6fc7-4859-9e35-b666e49b40f5",
-     "rgTitle": "THE BOOK",
-     "releaseId": "d04e089c-c90a-41b5-ba70-f86b340b05b4",
-     "date": "2021-01-06",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "たぶん"
+      "優しい彗星",
+      "怪物"
      ]
     }
    ],
-   "totalTracks": 120,
-   "extraTracks": 110,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

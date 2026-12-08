@@ -5,23 +5,7 @@
  "releaseCount": 67,
  "topSongs": [
   {
-   "title": "雨燦々",
-   "records": 4
-  },
-  {
-   "title": "Flash!!!",
-   "records": 3
-  },
-  {
    "title": "Prayer X",
-   "records": 3
-  },
-  {
-   "title": "一途",
-   "records": 3
-  },
-  {
-   "title": "逆夢",
    "records": 3
   },
   {
@@ -29,12 +13,20 @@
    "records": 3
   },
   {
-   "title": "McDonald Romance",
+   "title": "BOY",
    "records": 2
   },
   {
-   "title": "Vinyl",
+   "title": "一途",
    "records": 2
+  },
+  {
+   "title": "逆夢",
+   "records": 2
+  },
+  {
+   "title": "雨燦々",
+   "records": 3
   },
   {
    "title": "Tokyo Rendez‐Vous",
@@ -43,28 +35,19 @@
   {
    "title": "あなたは蜃気楼",
    "records": 2
+  },
+  {
+   "title": "Flash!!!",
+   "records": 2
+  },
+  {
+   "title": "Hitman",
+   "records": 2
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
-    {
-     "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
-     "rgTitle": "Tokyo Rendez‐Vous",
-     "releaseId": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
-     "date": "2017-10-25",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "McDonald Romance",
-      "Vinyl",
-      "Tokyo Rendez‐Vous",
-      "あなたは蜃気楼"
-     ]
-    },
     {
      "rgId": "aaf3c49d-87e6-4965-929a-06a8d42d29bd",
      "rgTitle": "THE GREATEST UNKNOWN",
@@ -76,9 +59,10 @@
      ],
      "trackCount": 30,
      "songs": [
-      "雨燦々",
+      "SPECIALZ",
+      "BOY",
       "逆夢",
-      "SPECIALZ"
+      "雨燦々"
      ]
     },
     {
@@ -92,8 +76,24 @@
      ],
      "trackCount": 30,
      "songs": [
+      "Prayer X",
       "Flash!!!",
-      "Prayer X"
+      "Hitman"
+     ]
+    },
+    {
+     "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
+     "rgTitle": "Tokyo Rendez‐Vous",
+     "releaseId": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
+     "date": "2017-10-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Tokyo Rendez‐Vous",
+      "あなたは蜃気楼"
      ]
     }
    ],
@@ -108,23 +108,6 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
-     "rgTitle": "Tokyo Rendez‐Vous",
-     "releaseId": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
-     "date": "2017-10-25",
-     "country": "JP",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "McDonald Romance",
-      "Vinyl",
-      "Tokyo Rendez‐Vous",
-      "あなたは蜃気楼"
-     ]
-    },
-    {
      "rgId": "aaf3c49d-87e6-4965-929a-06a8d42d29bd",
      "rgTitle": "THE GREATEST UNKNOWN",
      "releaseId": "d3395897-9c4f-4f3e-bfed-4ba4df443ffa",
@@ -135,9 +118,10 @@
      ],
      "trackCount": 30,
      "songs": [
-      "雨燦々",
+      "SPECIALZ",
+      "BOY",
       "逆夢",
-      "SPECIALZ"
+      "雨燦々"
      ]
     },
     {
@@ -151,8 +135,24 @@
      ],
      "trackCount": 30,
      "songs": [
+      "Prayer X",
       "Flash!!!",
-      "Prayer X"
+      "Hitman"
+     ]
+    },
+    {
+     "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
+     "rgTitle": "Tokyo Rendez‐Vous",
+     "releaseId": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
+     "date": "2017-10-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Tokyo Rendez‐Vous",
+      "あなたは蜃気楼"
      ]
     }
    ],

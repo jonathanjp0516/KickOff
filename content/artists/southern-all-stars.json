@@ -6,53 +6,53 @@
  "topSongs": [
   {
    "title": "いとしのエリー",
-   "records": 6
-  },
-  {
-   "title": "勝手にシンドバッド",
-   "records": 5
-  },
-  {
-   "title": "C調言葉に御用心",
-   "records": 5
-  },
-  {
-   "title": "栞のテーマ",
-   "records": 5
-  },
-  {
-   "title": "匂艶 THE NIGHT CLUB",
-   "records": 5
-  },
-  {
-   "title": "EMANON",
-   "records": 5
-  },
-  {
-   "title": "ミス・ブランニュー・デイ（MISS BRAND-NEW DAY）",
-   "records": 5
-  },
-  {
-   "title": "海",
-   "records": 5
+   "records": 4
   },
   {
    "title": "Bye Bye My Love（U are the one）",
-   "records": 5
+   "records": 4
   },
   {
-   "title": "鎌倉物語",
-   "records": 5
+   "title": "さよならベイビー",
+   "records": 4
+  },
+  {
+   "title": "真夏の果実",
+   "records": 4
+  },
+  {
+   "title": "涙のキッス",
+   "records": 4
+  },
+  {
+   "title": "あなただけを ～Summer Heartbreak～",
+   "records": 4
+  },
+  {
+   "title": "愛の言霊 〜Spiritual Message〜",
+   "records": 4
+  },
+  {
+   "title": "BLUE HEAVEN",
+   "records": 4
+  },
+  {
+   "title": "LOVE AFFAIR～秘密のデート",
+   "records": 4
+  },
+  {
+   "title": "C調言葉に御用心",
+   "records": 3
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
     {
-     "rgId": "63321972-9af7-4cd5-9cf4-c3846fc2bcf1",
-     "rgTitle": "Suika",
-     "releaseId": "cdaa0140-30ec-468f-9ccb-618d9ee02c61",
-     "date": "1989-07-21",
+     "rgId": "bfb71a73-d8a2-3472-a462-3db6a6f29fde",
+     "rgTitle": "海のYeah!!",
+     "releaseId": "0c86eee3-8603-4878-b49a-aecf5238d06b",
+     "date": "1998-06-25",
      "country": "JP",
      "formats": [
       "CD"
@@ -60,20 +60,38 @@
      "trackCount": 30,
      "songs": [
       "いとしのエリー",
-      "勝手にシンドバッド",
-      "C調言葉に御用心",
-      "栞のテーマ",
-      "匂艶 THE NIGHT CLUB",
-      "EMANON",
-      "ミス・ブランニュー・デイ（MISS BRAND-NEW DAY）",
-      "海",
       "Bye Bye My Love（U are the one）",
-      "鎌倉物語"
+      "さよならベイビー",
+      "真夏の果実",
+      "涙のキッス",
+      "あなただけを ～Summer Heartbreak～",
+      "愛の言霊 〜Spiritual Message〜",
+      "C調言葉に御用心"
+     ]
+    },
+    {
+     "rgId": "00b6898f-b92d-3125-b559-d0c33fb30204",
+     "rgTitle": "バラッド3 〜the album of LOVE〜",
+     "releaseId": "38a2912a-72df-4dfd-be17-b3637c253fcf",
+     "date": "2000-11-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "さよならベイビー",
+      "真夏の果実",
+      "涙のキッス",
+      "あなただけを ～Summer Heartbreak～",
+      "愛の言霊 〜Spiritual Message〜",
+      "BLUE HEAVEN",
+      "LOVE AFFAIR～秘密のデート"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -81,10 +99,10 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "63321972-9af7-4cd5-9cf4-c3846fc2bcf1",
-     "rgTitle": "Suika",
-     "releaseId": "cdaa0140-30ec-468f-9ccb-618d9ee02c61",
-     "date": "1989-07-21",
+     "rgId": "bfb71a73-d8a2-3472-a462-3db6a6f29fde",
+     "rgTitle": "海のYeah!!",
+     "releaseId": "0c86eee3-8603-4878-b49a-aecf5238d06b",
+     "date": "1998-06-25",
      "country": "JP",
      "formats": [
       "CD"
@@ -92,20 +110,38 @@
      "trackCount": 30,
      "songs": [
       "いとしのエリー",
-      "勝手にシンドバッド",
-      "C調言葉に御用心",
-      "栞のテーマ",
-      "匂艶 THE NIGHT CLUB",
-      "EMANON",
-      "ミス・ブランニュー・デイ（MISS BRAND-NEW DAY）",
-      "海",
       "Bye Bye My Love（U are the one）",
-      "鎌倉物語"
+      "さよならベイビー",
+      "真夏の果実",
+      "涙のキッス",
+      "あなただけを ～Summer Heartbreak～",
+      "愛の言霊 〜Spiritual Message〜",
+      "C調言葉に御用心"
+     ]
+    },
+    {
+     "rgId": "00b6898f-b92d-3125-b559-d0c33fb30204",
+     "rgTitle": "バラッド3 〜the album of LOVE〜",
+     "releaseId": "38a2912a-72df-4dfd-be17-b3637c253fcf",
+     "date": "2000-11-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "さよならベイビー",
+      "真夏の果実",
+      "涙のキッス",
+      "あなただけを ～Summer Heartbreak～",
+      "愛の言霊 〜Spiritual Message〜",
+      "BLUE HEAVEN",
+      "LOVE AFFAIR～秘密のデート"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

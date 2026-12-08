@@ -5,11 +5,27 @@
  "releaseCount": 290,
  "topSongs": [
   {
-   "title": "Aesthetic",
-   "records": 4
+   "title": "Ω",
+   "records": 3
   },
   {
-   "title": "friends",
+   "title": "YAMANAIAME",
+   "records": 3
+  },
+  {
+   "title": "theDOGS",
+   "records": 3
+  },
+  {
+   "title": "KABANERIOFTHEIRONFORTRESS",
+   "records": 3
+  },
+  {
+   "title": "Warcry",
+   "records": 3
+  },
+  {
+   "title": "Aesthetic",
    "records": 4
   },
   {
@@ -25,23 +41,7 @@
    "records": 4
   },
   {
-   "title": "Hill Of Sorrow",
-   "records": 4
-  },
-  {
-   "title": "Ω",
-   "records": 4
-  },
-  {
-   "title": "Bauklötze",
-   "records": 4
-  },
-  {
-   "title": "So ist es immer",
-   "records": 4
-  },
-  {
-   "title": "Perfect Time",
+   "title": "Zero Eclipse",
    "records": 4
   }
  ],
@@ -59,42 +59,44 @@
      ],
      "trackCount": 30,
      "songs": [
+      "Ω",
       "ON YOUR MARK",
       "UNICORN",
-      "祓魔師強奏曲第三楽章: U & Cloud",
-      "Ω",
-      "Perfect Time"
+      "祓魔師強奏曲第三楽章: U & Cloud"
      ]
     },
     {
-     "rgId": "324b61e6-955b-4d0c-a446-2496eeb6b7eb",
-     "rgTitle": "「ギルティクラウン」 オリジナルサウンドトラック",
-     "releaseId": "7b6444df-d9e7-4c2f-a9be-1fcee3c521da",
-     "date": "2012-01-25",
+     "rgId": "3029e624-2d63-4f92-9669-66975c3c6ab5",
+     "rgTitle": "BEST OF VOCAL WORKS [nZk] 2",
+     "releaseId": "068257e4-67eb-4bf7-a439-46266b526d15",
+     "date": "2020-04-08",
      "country": "JP",
      "formats": [
-      "CD"
+      "CD",
+      "Blu-ray"
      ],
      "trackCount": 30,
      "songs": [
-      "friends",
-      "Hill Of Sorrow",
-      "Ω"
+      "theDOGS",
+      "Warcry",
+      "Zero Eclipse"
      ]
     },
     {
-     "rgId": "fdf6999f-0490-4fe4-a1cc-14d1538ee8e9",
-     "rgTitle": "PIANOUTA / Project【emU】",
-     "releaseId": "10f2ed83-c24d-4a0b-b7d4-e8f420fdf30c",
-     "date": "2025-10-01",
+     "rgId": "924146db-e282-47ae-82b5-6d5b00dc4c11",
+     "rgTitle": "scene",
+     "releaseId": "790bca04-7c11-4640-bbda-88ace2035d58",
+     "date": "2021-12-22",
      "country": "JP",
      "formats": [
-      "CD"
+      "CD",
+      "Blu-ray"
      ],
      "trackCount": 30,
      "songs": [
-      "Bauklötze",
-      "So ist es immer"
+      "YAMANAIAME",
+      "KABANERIOFTHEIRONFORTRESS",
+      "Zero Eclipse"
      ]
     },
     {
@@ -131,42 +133,44 @@
      ],
      "trackCount": 30,
      "songs": [
+      "Ω",
       "ON YOUR MARK",
       "UNICORN",
-      "祓魔師強奏曲第三楽章: U & Cloud",
-      "Ω",
-      "Perfect Time"
+      "祓魔師強奏曲第三楽章: U & Cloud"
      ]
     },
     {
-     "rgId": "324b61e6-955b-4d0c-a446-2496eeb6b7eb",
-     "rgTitle": "「ギルティクラウン」 オリジナルサウンドトラック",
-     "releaseId": "7b6444df-d9e7-4c2f-a9be-1fcee3c521da",
-     "date": "2012-01-25",
+     "rgId": "3029e624-2d63-4f92-9669-66975c3c6ab5",
+     "rgTitle": "BEST OF VOCAL WORKS [nZk] 2",
+     "releaseId": "068257e4-67eb-4bf7-a439-46266b526d15",
+     "date": "2020-04-08",
      "country": "JP",
      "formats": [
-      "CD"
+      "CD",
+      "Blu-ray"
      ],
      "trackCount": 30,
      "songs": [
-      "friends",
-      "Hill Of Sorrow",
-      "Ω"
+      "theDOGS",
+      "Warcry",
+      "Zero Eclipse"
      ]
     },
     {
-     "rgId": "fdf6999f-0490-4fe4-a1cc-14d1538ee8e9",
-     "rgTitle": "PIANOUTA / Project【emU】",
-     "releaseId": "10f2ed83-c24d-4a0b-b7d4-e8f420fdf30c",
-     "date": "2025-10-01",
+     "rgId": "924146db-e282-47ae-82b5-6d5b00dc4c11",
+     "rgTitle": "scene",
+     "releaseId": "790bca04-7c11-4640-bbda-88ace2035d58",
+     "date": "2021-12-22",
      "country": "JP",
      "formats": [
-      "CD"
+      "CD",
+      "Blu-ray"
      ],
      "trackCount": 30,
      "songs": [
-      "Bauklötze",
-      "So ist es immer"
+      "YAMANAIAME",
+      "KABANERIOFTHEIRONFORTRESS",
+      "Zero Eclipse"
      ]
     },
     {

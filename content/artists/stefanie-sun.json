@@ -37,22 +37,22 @@
    "records": 3
   },
   {
-   "title": "Someone",
+   "title": "我也很想他",
    "records": 3
   },
   {
-   "title": "橄欖樹",
-   "records": 3
+   "title": "愛情證書",
+   "records": 2
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
     {
-     "rgId": "32c8b6b5-7551-30ee-b8dc-e1e84e3b86bf",
-     "rgTitle": "The Moment",
-     "releaseId": "b6cce093-53b8-378d-b7fc-e7f60314a674",
-     "date": "2003-08-22",
+     "rgId": "fff919ca-062e-3a7a-8360-e72864c2133a",
+     "rgTitle": "My Story, Your Song",
+     "releaseId": "11453cd7-fd61-43b8-9842-06b436680d95",
+     "date": "2006-09-22",
      "country": "TW",
      "formats": [
       "CD",
@@ -68,8 +68,8 @@
       "超快感",
       "逃亡",
       "風箏",
-      "Someone",
-      "橄欖樹"
+      "我也很想他",
+      "愛情證書"
      ]
     }
    ],
@@ -82,10 +82,10 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "32c8b6b5-7551-30ee-b8dc-e1e84e3b86bf",
-     "rgTitle": "The Moment",
-     "releaseId": "b6cce093-53b8-378d-b7fc-e7f60314a674",
-     "date": "2003-08-22",
+     "rgId": "fff919ca-062e-3a7a-8360-e72864c2133a",
+     "rgTitle": "My Story, Your Song",
+     "releaseId": "11453cd7-fd61-43b8-9842-06b436680d95",
+     "date": "2006-09-22",
      "country": "TW",
      "formats": [
       "CD",
@@ -101,8 +101,8 @@
       "超快感",
       "逃亡",
       "風箏",
-      "Someone",
-      "橄欖樹"
+      "我也很想他",
+      "愛情證書"
      ]
     }
    ],

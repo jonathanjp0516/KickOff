@@ -13,6 +13,10 @@
    "records": 5
   },
   {
+   "title": "Belief 〜春を待つ君へ〜",
+   "records": 2
+  },
+  {
    "title": "瘋狂世界",
    "records": 4
   },
@@ -39,36 +43,11 @@
   {
    "title": "孫悟空",
    "records": 4
-  },
-  {
-   "title": "愛情的模樣",
-   "records": 3
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
-    {
-     "rgId": "3b4359c4-4787-3016-ad47-f3137ba2505e",
-     "rgTitle": "知足",
-     "releaseId": "835c2f87-7726-45b3-8b77-b8754e4f5142",
-     "date": "2005",
-     "country": "CN",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "擁抱",
-      "生命有一種絕對",
-      "瘋狂世界",
-      "溫柔",
-      "溫柔（還你自由版）",
-      "倔強",
-      "孫悟空",
-      "愛情的模樣"
-     ]
-    },
     {
      "rgId": "c9e07efb-6a42-3f05-9316-5a11a70a5897",
      "rgTitle": "我們是:)五月天",
@@ -85,8 +64,24 @@
       "瘋狂世界",
       "愛情萬歲",
       "溫柔",
-      "人生海海",
-      "愛情的模樣"
+      "人生海海"
+     ]
+    },
+    {
+     "rgId": "de838f53-3dea-4c50-914a-baaa89267d73",
+     "rgTitle": "Mayday×五月天 The Best of 1999‐2013",
+     "releaseId": "9066e88b-cff4-4bfd-b4ae-4e0e3015c2f6",
+     "date": "2013-11-13",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Belief 〜春を待つ君へ〜",
+      "溫柔（還你自由版）",
+      "倔強",
+      "孫悟空"
      ]
     }
    ],
@@ -99,27 +94,6 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "3b4359c4-4787-3016-ad47-f3137ba2505e",
-     "rgTitle": "知足",
-     "releaseId": "835c2f87-7726-45b3-8b77-b8754e4f5142",
-     "date": "2005",
-     "country": "CN",
-     "formats": [
-      "CD"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "擁抱",
-      "生命有一種絕對",
-      "瘋狂世界",
-      "溫柔",
-      "溫柔（還你自由版）",
-      "倔強",
-      "孫悟空",
-      "愛情的模樣"
-     ]
-    },
-    {
      "rgId": "c9e07efb-6a42-3f05-9316-5a11a70a5897",
      "rgTitle": "我們是:)五月天",
      "releaseId": "0f509758-f894-46b4-91e3-4ac5796c761d",
@@ -135,8 +109,24 @@
       "瘋狂世界",
       "愛情萬歲",
       "溫柔",
-      "人生海海",
-      "愛情的模樣"
+      "人生海海"
+     ]
+    },
+    {
+     "rgId": "de838f53-3dea-4c50-914a-baaa89267d73",
+     "rgTitle": "Mayday×五月天 The Best of 1999‐2013",
+     "releaseId": "9066e88b-cff4-4bfd-b4ae-4e0e3015c2f6",
+     "date": "2013-11-13",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Belief 〜春を待つ君へ〜",
+      "溫柔（還你自由版）",
+      "倔強",
+      "孫悟空"
      ]
     }
    ],

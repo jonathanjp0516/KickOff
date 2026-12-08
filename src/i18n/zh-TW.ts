@@ -95,7 +95,7 @@ export const zhTW: Dict = {
   "guide.cta": "在工具中開啟這些歌",
   "guide.ctaNote": "開啟後可以依自己的喜好增刪歌曲。",
   "guide.topHeading": "最常被收錄的歌",
-  "guide.topNote": "出現在 {artist} 本人作品中次數最多的歌（只算錄音室版本，不含 Live、Remix 或伴唱版）。這只是代表曲的粗略指標，不是銷量或播放次數。",
+  "guide.topNote": "最常被收錄在 {artist} 本人實體作品中的歌，發行過單曲的歌會加重計算。只算錄音室版本（不含 Live、Remix 或伴唱版），也不計盒裝套組。這只是代表曲的粗略指標，不是銷量或播放次數。",
   "guide.topCount": "收錄於 {n} 張作品",
   "guide.planHeading": "收齊這些歌的唱片",
   "guide.planIntro": "只計算實體專輯和 EP，方法和工具的購買方案相同。",

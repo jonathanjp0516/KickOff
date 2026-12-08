@@ -5,43 +5,43 @@
  "releaseCount": 115,
  "topSongs": [
   {
-   "title": "ピースサイン",
-   "records": 4
-  },
-  {
-   "title": "LOSER",
-   "records": 3
-  },
-  {
-   "title": "orion",
-   "records": 3
-  },
-  {
-   "title": "海の幽霊",
-   "records": 3
-  },
-  {
-   "title": "ゆめうつつ",
-   "records": 3
-  },
-  {
-   "title": "POP SONG",
-   "records": 3
-  },
-  {
    "title": "KICK BACK",
    "records": 3
-  },
-  {
-   "title": "百鬼夜行",
-   "records": 2
   },
   {
    "title": "MAD HEAD LOVE",
    "records": 2
   },
   {
-   "title": "アイネクライネ",
+   "title": "Flowerwall",
+   "records": 2
+  },
+  {
+   "title": "アンビリーバーズ",
+   "records": 2
+  },
+  {
+   "title": "LOSER",
+   "records": 2
+  },
+  {
+   "title": "ナンバーナイン",
+   "records": 2
+  },
+  {
+   "title": "orion",
+   "records": 2
+  },
+  {
+   "title": "ピースサイン",
+   "records": 2
+  },
+  {
+   "title": "Lemon",
+   "records": 2
+  },
+  {
+   "title": "Flamingo",
    "records": 2
   }
  ],
@@ -60,28 +60,43 @@
      ],
      "trackCount": 30,
      "songs": [
-      "ピースサイン",
       "LOSER",
       "orion",
-      "海の幽霊",
-      "アイネクライネ"
+      "ピースサイン",
+      "Lemon",
+      "Flamingo"
      ]
     },
     {
-     "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
-     "rgTitle": "LOST CORNER",
-     "releaseId": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
-     "date": "2024-08-21",
+     "rgId": "c7ff52d0-1aad-435b-95cd-18988f705e87",
+     "rgTitle": "BOOTLEG",
+     "releaseId": "02ce8500-8e14-48dc-a216-2e2d807a7ee1",
+     "date": "2017-11-01",
      "country": "JP",
      "formats": [
-      "CD",
-      "DVD"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "ゆめうつつ",
-      "POP SONG",
-      "KICK BACK"
+      "LOSER",
+      "ナンバーナイン",
+      "orion",
+      "ピースサイン"
+     ]
+    },
+    {
+     "rgId": "f46ed688-66e6-4d64-812b-7f68093a1766",
+     "rgTitle": "Bremen",
+     "releaseId": "71bdd2e5-d3dc-478c-9085-4119fdd443de",
+     "date": "2015-10-07",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Flowerwall",
+      "アンビリーバーズ"
      ]
     },
     {
@@ -96,14 +111,27 @@
      ],
      "trackCount": 30,
      "songs": [
-      "百鬼夜行",
-      "MAD HEAD LOVE",
-      "アイネクライネ"
+      "MAD HEAD LOVE"
+     ]
+    },
+    {
+     "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
+     "rgTitle": "LOST CORNER",
+     "releaseId": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "KICK BACK"
      ]
     }
    ],
-   "totalTracks": 90,
-   "extraTracks": 80,
+   "totalTracks": 150,
+   "extraTracks": 140,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -122,28 +150,43 @@
      ],
      "trackCount": 30,
      "songs": [
-      "ピースサイン",
       "LOSER",
       "orion",
-      "海の幽霊",
-      "アイネクライネ"
+      "ピースサイン",
+      "Lemon",
+      "Flamingo"
      ]
     },
     {
-     "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
-     "rgTitle": "LOST CORNER",
-     "releaseId": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
-     "date": "2024-08-21",
+     "rgId": "c7ff52d0-1aad-435b-95cd-18988f705e87",
+     "rgTitle": "BOOTLEG",
+     "releaseId": "02ce8500-8e14-48dc-a216-2e2d807a7ee1",
+     "date": "2017-11-01",
      "country": "JP",
      "formats": [
-      "CD",
-      "DVD"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "ゆめうつつ",
-      "POP SONG",
-      "KICK BACK"
+      "LOSER",
+      "ナンバーナイン",
+      "orion",
+      "ピースサイン"
+     ]
+    },
+    {
+     "rgId": "f46ed688-66e6-4d64-812b-7f68093a1766",
+     "rgTitle": "Bremen",
+     "releaseId": "71bdd2e5-d3dc-478c-9085-4119fdd443de",
+     "date": "2015-10-07",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Flowerwall",
+      "アンビリーバーズ"
      ]
     },
     {
@@ -158,14 +201,27 @@
      ],
      "trackCount": 30,
      "songs": [
-      "百鬼夜行",
-      "MAD HEAD LOVE",
-      "アイネクライネ"
+      "MAD HEAD LOVE"
+     ]
+    },
+    {
+     "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
+     "rgTitle": "LOST CORNER",
+     "releaseId": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "KICK BACK"
      ]
     }
    ],
-   "totalTracks": 90,
-   "extraTracks": 80,
+   "totalTracks": 150,
+   "extraTracks": 140,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

@@ -9,40 +9,40 @@
    "records": 7
   },
   {
-   "title": "エレクトロ・ワールド",
-   "records": 5
+   "title": "スウィートドーナッツ",
+   "records": 3
   },
   {
-   "title": "チョコレイト・ディスコ",
-   "records": 5
+   "title": "モノクロームエフェクト",
+   "records": 3
+  },
+  {
+   "title": "ビタミンドロップ",
+   "records": 3
+  },
+  {
+   "title": "エレクトロ・ワールド",
+   "records": 3
   },
   {
    "title": "ポリリズム",
-   "records": 5
+   "records": 3
   },
   {
    "title": "Baby cruising Love",
-   "records": 5
-  },
-  {
-   "title": "edge",
-   "records": 5
+   "records": 3
   },
   {
    "title": "love the world",
-   "records": 5
+   "records": 3
   },
   {
    "title": "Dream Fighter",
-   "records": 5
+   "records": 3
   },
   {
    "title": "レーザービーム",
-   "records": 5
-  },
-  {
-   "title": "スウィートドーナッツ",
-   "records": 4
+   "records": 3
   }
  ],
  "plans": {
@@ -59,15 +59,15 @@
      ],
      "trackCount": 30,
      "songs": [
+      "スウィートドーナッツ",
+      "モノクロームエフェクト",
+      "ビタミンドロップ",
       "エレクトロ・ワールド",
-      "チョコレイト・ディスコ",
       "ポリリズム",
       "Baby cruising Love",
-      "edge",
       "love the world",
       "Dream Fighter",
-      "レーザービーム",
-      "スウィートドーナッツ"
+      "レーザービーム"
      ]
     },
     {
@@ -105,15 +105,15 @@
      ],
      "trackCount": 30,
      "songs": [
+      "スウィートドーナッツ",
+      "モノクロームエフェクト",
+      "ビタミンドロップ",
       "エレクトロ・ワールド",
-      "チョコレイト・ディスコ",
       "ポリリズム",
       "Baby cruising Love",
-      "edge",
       "love the world",
       "Dream Fighter",
-      "レーザービーム",
-      "スウィートドーナッツ"
+      "レーザービーム"
      ]
     },
     {

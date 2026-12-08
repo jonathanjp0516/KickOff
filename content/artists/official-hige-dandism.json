@@ -5,19 +5,7 @@
  "releaseCount": 86,
  "topSongs": [
   {
-   "title": "FIRE GROUND",
-   "records": 5
-  },
-  {
-   "title": "Tell Me Baby",
-   "records": 4
-  },
-  {
    "title": "ノーダウト",
-   "records": 4
-  },
-  {
-   "title": "Stand By You",
    "records": 4
   },
   {
@@ -29,45 +17,37 @@
    "records": 4
   },
   {
-   "title": "I LOVE...",
+   "title": "Universe",
+   "records": 3
+  },
+  {
+   "title": "FIRE GROUND",
+   "records": 5
+  },
+  {
+   "title": "Chessboard",
+   "records": 2
+  },
+  {
+   "title": "日常",
+   "records": 2
+  },
+  {
+   "title": "Stand By You",
    "records": 4
   },
   {
-   "title": "パラボラ",
-   "records": 4
+   "title": "115万キロのフィルム",
+   "records": 3
   },
   {
-   "title": "Laughter",
-   "records": 4
-  },
-  {
-   "title": "HELLO",
-   "records": 4
+   "title": "たかがアイラブユー",
+   "records": 3
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
-    {
-     "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
-     "rgTitle": "ミックスナッツ EP",
-     "releaseId": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
-     "date": "2022-06-22",
-     "country": "JP",
-     "formats": [
-      "CD",
-      "DVD-Video"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "FIRE GROUND",
-      "Stand By You",
-      "Pretender",
-      "宿命",
-      "I LOVE...",
-      "HELLO"
-     ]
-    },
     {
      "rgId": "b5a43589-11e4-4d10-97c5-7e715a08cae9",
      "rgTitle": "Stand by You EP",
@@ -80,27 +60,45 @@
      ],
      "trackCount": 30,
      "songs": [
-      "FIRE GROUND",
-      "Tell Me Baby",
       "ノーダウト",
+      "FIRE GROUND",
+      "Stand By You",
+      "115万キロのフィルム",
+      "たかがアイラブユー"
+     ]
+    },
+    {
+     "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
+     "rgTitle": "ミックスナッツ EP",
+     "releaseId": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Pretender",
+      "宿命",
+      "Universe",
+      "FIRE GROUND",
       "Stand By You"
      ]
     },
     {
-     "rgId": "dc593316-6b5b-4133-940e-f3b0258311e4",
-     "rgTitle": "Editorial",
-     "releaseId": "14198ea2-deb6-49c3-b75a-6f1271e89dd7",
-     "date": "2021-08-18",
+     "rgId": "8c6c92f6-1ef5-4467-af53-39860af94615",
+     "rgTitle": "Rejoice",
+     "releaseId": "ba54045f-7772-492f-a6c8-e235665507f5",
+     "date": "2024-07-31",
      "country": "JP",
      "formats": [
       "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "I LOVE...",
-      "パラボラ",
-      "Laughter",
-      "HELLO"
+      "Chessboard",
+      "日常"
      ]
     }
    ],
@@ -113,26 +111,6 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
-     "rgTitle": "ミックスナッツ EP",
-     "releaseId": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
-     "date": "2022-06-22",
-     "country": "JP",
-     "formats": [
-      "CD",
-      "DVD-Video"
-     ],
-     "trackCount": 30,
-     "songs": [
-      "FIRE GROUND",
-      "Stand By You",
-      "Pretender",
-      "宿命",
-      "I LOVE...",
-      "HELLO"
-     ]
-    },
-    {
      "rgId": "b5a43589-11e4-4d10-97c5-7e715a08cae9",
      "rgTitle": "Stand by You EP",
      "releaseId": "5835ff9d-3406-4405-a36e-1ea513d762e0",
@@ -144,27 +122,45 @@
      ],
      "trackCount": 30,
      "songs": [
-      "FIRE GROUND",
-      "Tell Me Baby",
       "ノーダウト",
+      "FIRE GROUND",
+      "Stand By You",
+      "115万キロのフィルム",
+      "たかがアイラブユー"
+     ]
+    },
+    {
+     "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
+     "rgTitle": "ミックスナッツ EP",
+     "releaseId": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Pretender",
+      "宿命",
+      "Universe",
+      "FIRE GROUND",
       "Stand By You"
      ]
     },
     {
-     "rgId": "dc593316-6b5b-4133-940e-f3b0258311e4",
-     "rgTitle": "Editorial",
-     "releaseId": "14198ea2-deb6-49c3-b75a-6f1271e89dd7",
-     "date": "2021-08-18",
+     "rgId": "8c6c92f6-1ef5-4467-af53-39860af94615",
+     "rgTitle": "Rejoice",
+     "releaseId": "ba54045f-7772-492f-a6c8-e235665507f5",
+     "date": "2024-07-31",
      "country": "JP",
      "formats": [
       "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "I LOVE...",
-      "パラボラ",
-      "Laughter",
-      "HELLO"
+      "Chessboard",
+      "日常"
      ]
     }
    ],

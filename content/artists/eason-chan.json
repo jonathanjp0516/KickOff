@@ -6,57 +6,56 @@
  "topSongs": [
   {
    "title": "K歌之王",
-   "records": 17
+   "records": 11
   },
   {
    "title": "低等動物",
-   "records": 15
+   "records": 9
   },
   {
    "title": "Shall We Talk",
-   "records": 14
+   "records": 8
   },
   {
    "title": "單車",
-   "records": 11
+   "records": 6
   },
   {
    "title": "明年今日",
-   "records": 11
+   "records": 6
   },
   {
    "title": "十面埋伏",
-   "records": 11
+   "records": 6
+  },
+  {
+   "title": "傷信",
+   "records": 5
+  },
+  {
+   "title": "天下無雙",
+   "records": 5
   },
   {
    "title": "打得火熱",
-   "records": 10
+   "records": 5
   },
   {
    "title": "綿綿",
-   "records": 10
-  },
-  {
-   "title": "孤獨探戈",
-   "records": 10
-  },
-  {
-   "title": "愛是懷疑",
-   "records": 10
+   "records": 5
   }
  ],
  "plans": {
   "fewestRecords": {
    "items": [
     {
-     "rgId": "a60b069d-7618-421f-895f-20f9bd80f2d1",
-     "rgTitle": "我的最好時代",
-     "releaseId": "f1f2ef4d-e222-476a-93e3-a3a34d4fcd74",
-     "date": "2006-02-09",
+     "rgId": "45ab9952-fb9d-4ecf-acd4-6b42028a57b0",
+     "rgTitle": "陳奕迅48首選",
+     "releaseId": "69ab0add-aaab-4be4-af1f-e67e946e1f8e",
+     "date": "2008-12-23",
      "country": "HK",
      "formats": [
-      "CD",
-      "DVD-Video"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
@@ -66,10 +65,10 @@
       "單車",
       "明年今日",
       "十面埋伏",
+      "傷信",
+      "天下無雙",
       "打得火熱",
-      "綿綿",
-      "孤獨探戈",
-      "愛是懷疑"
+      "綿綿"
      ]
     }
    ],
@@ -82,14 +81,13 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "a60b069d-7618-421f-895f-20f9bd80f2d1",
-     "rgTitle": "我的最好時代",
-     "releaseId": "f1f2ef4d-e222-476a-93e3-a3a34d4fcd74",
-     "date": "2006-02-09",
+     "rgId": "45ab9952-fb9d-4ecf-acd4-6b42028a57b0",
+     "rgTitle": "陳奕迅48首選",
+     "releaseId": "69ab0add-aaab-4be4-af1f-e67e946e1f8e",
+     "date": "2008-12-23",
      "country": "HK",
      "formats": [
-      "CD",
-      "DVD-Video"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
@@ -99,10 +97,10 @@
       "單車",
       "明年今日",
       "十面埋伏",
+      "傷信",
+      "天下無雙",
       "打得火熱",
-      "綿綿",
-      "孤獨探戈",
-      "愛是懷疑"
+      "綿綿"
      ]
     }
    ],

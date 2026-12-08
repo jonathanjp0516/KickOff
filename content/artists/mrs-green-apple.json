@@ -5,31 +5,15 @@
  "releaseCount": 129,
  "topSongs": [
   {
-   "title": "StaRt",
-   "records": 4
-  },
-  {
    "title": "Speaking",
-   "records": 4
-  },
-  {
-   "title": "サママ・フェスティバル!",
-   "records": 4
-  },
-  {
-   "title": "藍",
    "records": 3
   },
   {
-   "title": "我逢人",
+   "title": "サママ・フェスティバル!",
    "records": 3
   },
   {
    "title": "In the Morning",
-   "records": 3
-  },
-  {
-   "title": "鯨の唄",
    "records": 3
   },
   {
@@ -43,6 +27,22 @@
   {
    "title": "Love me, Love you",
    "records": 3
+  },
+  {
+   "title": "青と夏",
+   "records": 3
+  },
+  {
+   "title": "僕のこと",
+   "records": 3
+  },
+  {
+   "title": "ロマンチシズム",
+   "records": 3
+  },
+  {
+   "title": "Soranji",
+   "records": 3
   }
  ],
  "plans": {
@@ -51,31 +51,43 @@
     {
      "rgId": "d4ff700a-2ce6-44a9-b628-2d48d6b6d2e9",
      "rgTitle": "5",
-     "releaseId": "f26f5dcf-21b6-440e-826a-71d9f39cf14c",
+     "releaseId": "89bf12ab-5215-42b1-9278-70c2b370498a",
      "date": "2020-07-08",
      "country": "JP",
      "formats": [
       "CD",
-      "DVD-Video",
-      "Blu-ray"
+      "DVD-Video"
      ],
      "trackCount": 30,
      "songs": [
-      "StaRt",
       "Speaking",
       "サママ・フェスティバル!",
-      "藍",
-      "我逢人",
       "In the Morning",
-      "鯨の唄",
       "どこかで日は昇る",
       "WanteD! WanteD!",
-      "Love me, Love you"
+      "Love me, Love you",
+      "青と夏",
+      "僕のこと",
+      "ロマンチシズム"
+     ]
+    },
+    {
+     "rgId": "ce88fb16-cd3a-469c-a0eb-fdf42bda6cb2",
+     "rgTitle": "ANTENNA",
+     "releaseId": "27c08d6d-d087-46b0-97aa-12add3dcf1aa",
+     "date": "2023-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Soranji"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -85,31 +97,43 @@
     {
      "rgId": "d4ff700a-2ce6-44a9-b628-2d48d6b6d2e9",
      "rgTitle": "5",
-     "releaseId": "f26f5dcf-21b6-440e-826a-71d9f39cf14c",
+     "releaseId": "89bf12ab-5215-42b1-9278-70c2b370498a",
      "date": "2020-07-08",
      "country": "JP",
      "formats": [
       "CD",
-      "DVD-Video",
-      "Blu-ray"
+      "DVD-Video"
      ],
      "trackCount": 30,
      "songs": [
-      "StaRt",
       "Speaking",
       "サママ・フェスティバル!",
-      "藍",
-      "我逢人",
       "In the Morning",
-      "鯨の唄",
       "どこかで日は昇る",
       "WanteD! WanteD!",
-      "Love me, Love you"
+      "Love me, Love you",
+      "青と夏",
+      "僕のこと",
+      "ロマンチシズム"
+     ]
+    },
+    {
+     "rgId": "ce88fb16-cd3a-469c-a0eb-fdf42bda6cb2",
+     "rgTitle": "ANTENNA",
+     "releaseId": "27c08d6d-d087-46b0-97aa-12add3dcf1aa",
+     "date": "2023-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Soranji"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

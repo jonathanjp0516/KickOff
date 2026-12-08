@@ -5,19 +5,11 @@
  "releaseCount": 223,
  "topSongs": [
   {
-   "title": "簡單愛",
-   "records": 5
-  },
-  {
    "title": "雙截棍",
-   "records": 5
-  },
-  {
-   "title": "安靜",
    "records": 4
   },
   {
-   "title": "愛在西元前",
+   "title": "簡單愛",
    "records": 4
   },
   {
@@ -29,19 +21,27 @@
    "records": 4
   },
   {
-   "title": "星晴",
+   "title": "安靜",
    "records": 3
   },
   {
-   "title": "黑色幽默",
+   "title": "愛在西元前",
    "records": 3
   },
   {
-   "title": "龍捲風",
+   "title": "以父之名",
    "records": 3
   },
   {
-   "title": "你比從前快樂",
+   "title": "東風破",
+   "records": 3
+  },
+  {
+   "title": "雙刀",
+   "records": 3
+  },
+  {
+   "title": "一路向北",
    "records": 3
   }
  ],
@@ -49,24 +49,23 @@
   "fewestRecords": {
    "items": [
     {
-     "rgId": "55ffa130-144b-4893-bfb0-616e8af6decd",
-     "rgTitle": "三十而立",
-     "releaseId": "31d2952a-9412-4e57-b049-f13a3ad101bd",
-     "date": "2009-06-02",
-     "country": null,
+     "rgId": "87235d7d-7398-3fa5-aaf2-d1baca826257",
+     "rgTitle": "Initial J: Jay Chou Greatest Hits + Original Theme Songs from “INITIAL D THE MOVIE”",
+     "releaseId": "d6d895bc-8075-4de2-ad6b-12619e488e02",
+     "date": "2005-08-31",
+     "country": "JP",
      "formats": [
-      "CD"
+      "CD",
+      "DVD"
      ],
      "trackCount": 30,
      "songs": [
-      "簡單愛",
       "雙截棍",
-      "安靜",
-      "愛在西元前",
-      "星晴",
-      "黑色幽默",
-      "龍捲風",
-      "你比從前快樂"
+      "七里香",
+      "以父之名",
+      "東風破",
+      "雙刀",
+      "一路向北"
      ]
     },
     {
@@ -80,14 +79,12 @@
      ],
      "trackCount": 30,
      "songs": [
-      "簡單愛",
       "雙截棍",
-      "安靜",
-      "愛在西元前",
+      "簡單愛",
       "晴天",
       "七里香",
-      "星晴",
-      "龍捲風"
+      "安靜",
+      "愛在西元前"
      ]
     }
    ],
@@ -100,24 +97,23 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "55ffa130-144b-4893-bfb0-616e8af6decd",
-     "rgTitle": "三十而立",
-     "releaseId": "31d2952a-9412-4e57-b049-f13a3ad101bd",
-     "date": "2009-06-02",
-     "country": null,
+     "rgId": "87235d7d-7398-3fa5-aaf2-d1baca826257",
+     "rgTitle": "Initial J: Jay Chou Greatest Hits + Original Theme Songs from “INITIAL D THE MOVIE”",
+     "releaseId": "d6d895bc-8075-4de2-ad6b-12619e488e02",
+     "date": "2005-08-31",
+     "country": "JP",
      "formats": [
-      "CD"
+      "CD",
+      "DVD"
      ],
      "trackCount": 30,
      "songs": [
-      "簡單愛",
       "雙截棍",
-      "安靜",
-      "愛在西元前",
-      "星晴",
-      "黑色幽默",
-      "龍捲風",
-      "你比從前快樂"
+      "七里香",
+      "以父之名",
+      "東風破",
+      "雙刀",
+      "一路向北"
      ]
     },
     {
@@ -131,14 +127,12 @@
      ],
      "trackCount": 30,
      "songs": [
-      "簡單愛",
       "雙截棍",
-      "安靜",
-      "愛在西元前",
+      "簡單愛",
       "晴天",
       "七里香",
-      "星晴",
-      "龍捲風"
+      "安靜",
+      "愛在西元前"
      ]
     }
    ],

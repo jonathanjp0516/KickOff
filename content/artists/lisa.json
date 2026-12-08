@@ -5,19 +5,11 @@
  "releaseCount": 334,
  "topSongs": [
   {
-   "title": "紅蓮華",
-   "records": 6
-  },
-  {
-   "title": "crossing field",
-   "records": 5
-  },
-  {
-   "title": "Rising Hope",
-   "records": 5
-  },
-  {
    "title": "Catch the Moment",
+   "records": 5
+  },
+  {
+   "title": "紅蓮華",
    "records": 5
   },
   {
@@ -25,24 +17,32 @@
    "records": 5
   },
   {
-   "title": "明け星",
-   "records": 5
+   "title": "crossing field",
+   "records": 4
+  },
+  {
+   "title": "Rising Hope",
+   "records": 4
+  },
+  {
+   "title": "unlasting",
+   "records": 4
+  },
+  {
+   "title": "oath sign",
+   "records": 3
   },
   {
    "title": "best day, best way",
-   "records": 4
+   "records": 3
   },
   {
-   "title": "Mr.Launcher",
-   "records": 4
+   "title": "träumerei",
+   "records": 3
   },
   {
-   "title": "ADAMAS",
-   "records": 4
-  },
-  {
-   "title": "赤い罠(who loves it?)",
-   "records": 4
+   "title": "BRiGHT FLiGHT",
+   "records": 3
   }
  ],
  "plans": {
@@ -60,31 +60,28 @@
      ],
      "trackCount": 30,
      "songs": [
-      "紅蓮華",
-      "Rising Hope",
       "Catch the Moment",
+      "紅蓮華",
       "炎",
-      "ADAMAS",
-      "赤い罠(who loves it?)"
+      "Rising Hope",
+      "unlasting"
      ]
     },
     {
-     "rgId": "4299cf83-f012-4ff8-b5ec-219a2d9703e2",
-     "rgTitle": "LiSA 15th Anniversary: Anime Songs",
-     "releaseId": "0e5f980b-e887-4038-8730-36134edd3346",
-     "date": "2026-08-28",
-     "country": "CA",
+     "rgId": "79d44e03-e3a3-4342-b366-175e561ae6d7",
+     "rgTitle": "LiSA BEST -Day-",
+     "releaseId": "4bef5d56-b74a-4764-aa7b-2a3769ee126c",
+     "date": "2018-05-09",
+     "country": "JP",
      "formats": [
-      "12\" Vinyl"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "紅蓮華",
       "crossing field",
-      "Catch the Moment",
-      "炎",
-      "明け星",
-      "ADAMAS"
+      "Rising Hope",
+      "träumerei",
+      "BRiGHT FLiGHT"
      ]
     },
     {
@@ -99,8 +96,8 @@
      "trackCount": 30,
      "songs": [
       "Catch the Moment",
-      "best day, best way",
-      "Mr.Launcher"
+      "oath sign",
+      "best day, best way"
      ]
     }
    ],
@@ -124,31 +121,28 @@
      ],
      "trackCount": 30,
      "songs": [
-      "紅蓮華",
-      "Rising Hope",
       "Catch the Moment",
+      "紅蓮華",
       "炎",
-      "ADAMAS",
-      "赤い罠(who loves it?)"
+      "Rising Hope",
+      "unlasting"
      ]
     },
     {
-     "rgId": "4299cf83-f012-4ff8-b5ec-219a2d9703e2",
-     "rgTitle": "LiSA 15th Anniversary: Anime Songs",
-     "releaseId": "0e5f980b-e887-4038-8730-36134edd3346",
-     "date": "2026-08-28",
-     "country": "CA",
+     "rgId": "79d44e03-e3a3-4342-b366-175e561ae6d7",
+     "rgTitle": "LiSA BEST -Day-",
+     "releaseId": "4bef5d56-b74a-4764-aa7b-2a3769ee126c",
+     "date": "2018-05-09",
+     "country": "JP",
      "formats": [
-      "12\" Vinyl"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "紅蓮華",
       "crossing field",
-      "Catch the Moment",
-      "炎",
-      "明け星",
-      "ADAMAS"
+      "Rising Hope",
+      "träumerei",
+      "BRiGHT FLiGHT"
      ]
     },
     {
@@ -163,8 +157,8 @@
      "trackCount": 30,
      "songs": [
       "Catch the Moment",
-      "best day, best way",
-      "Mr.Launcher"
+      "oath sign",
+      "best day, best way"
      ]
     }
    ],

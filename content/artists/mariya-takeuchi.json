@@ -6,42 +6,42 @@
  "topSongs": [
   {
    "title": "SEPTEMBER",
-   "records": 7
+   "records": 6
+  },
+  {
+   "title": "Sweetest Music",
+   "records": 4
   },
   {
    "title": "涙のワンサイデッド・ラブ",
-   "records": 7
+   "records": 6
   },
   {
    "title": "リンダ",
-   "records": 7
-  },
-  {
-   "title": "不思議なピーチパイ",
    "records": 6
   },
   {
-   "title": "Morning Glory",
-   "records": 6
+   "title": "マンハッタン・キス",
+   "records": 3
   },
   {
-   "title": "Natalie",
-   "records": 6
-  },
-  {
-   "title": "元気を出して",
-   "records": 6
-  },
-  {
-   "title": "すてきなヒットソング",
-   "records": 5
+   "title": "家に帰ろう (マイ・スイート・ホーム)",
+   "records": 3
   },
   {
    "title": "夏の恋人",
    "records": 5
   },
   {
-   "title": "象牙海岸",
+   "title": "不思議なピーチパイ",
+   "records": 5
+  },
+  {
+   "title": "Morning Glory",
+   "records": 5
+  },
+  {
+   "title": "Natalie",
    "records": 5
   }
  ],
@@ -62,12 +62,10 @@
       "SEPTEMBER",
       "涙のワンサイデッド・ラブ",
       "リンダ",
+      "夏の恋人",
       "不思議なピーチパイ",
       "Morning Glory",
-      "Natalie",
-      "すてきなヒットソング",
-      "夏の恋人",
-      "象牙海岸"
+      "Natalie"
      ]
     },
     {
@@ -84,15 +82,34 @@
       "SEPTEMBER",
       "涙のワンサイデッド・ラブ",
       "リンダ",
+      "マンハッタン・キス",
+      "家に帰ろう (マイ・スイート・ホーム)",
+      "不思議なピーチパイ",
+      "Morning Glory"
+     ]
+    },
+    {
+     "rgId": "48862a57-1530-4f49-8098-b9060f942b7b",
+     "rgTitle": "VIVA MARIYA!!",
+     "releaseId": "cb1a3523-ad90-445d-93cf-e0c25002f705",
+     "date": "1997-06-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "SEPTEMBER",
+      "Sweetest Music",
+      "涙のワンサイデッド・ラブ",
       "不思議なピーチパイ",
       "Morning Glory",
-      "元気を出して",
-      "象牙海岸"
+      "Natalie"
      ]
     }
    ],
-   "totalTracks": 60,
-   "extraTracks": 50,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -113,12 +130,10 @@
       "SEPTEMBER",
       "涙のワンサイデッド・ラブ",
       "リンダ",
+      "夏の恋人",
       "不思議なピーチパイ",
       "Morning Glory",
-      "Natalie",
-      "すてきなヒットソング",
-      "夏の恋人",
-      "象牙海岸"
+      "Natalie"
      ]
     },
     {
@@ -135,15 +150,34 @@
       "SEPTEMBER",
       "涙のワンサイデッド・ラブ",
       "リンダ",
+      "マンハッタン・キス",
+      "家に帰ろう (マイ・スイート・ホーム)",
+      "不思議なピーチパイ",
+      "Morning Glory"
+     ]
+    },
+    {
+     "rgId": "48862a57-1530-4f49-8098-b9060f942b7b",
+     "rgTitle": "VIVA MARIYA!!",
+     "releaseId": "cb1a3523-ad90-445d-93cf-e0c25002f705",
+     "date": "1997-06-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "SEPTEMBER",
+      "Sweetest Music",
+      "涙のワンサイデッド・ラブ",
       "不思議なピーチパイ",
       "Morning Glory",
-      "元気を出して",
-      "象牙海岸"
+      "Natalie"
      ]
     }
    ],
-   "totalTracks": 60,
-   "extraTracks": 50,
+   "totalTracks": 90,
+   "extraTracks": 80,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

@@ -13,6 +13,10 @@
    "records": 5
   },
   {
+   "title": "流行主教",
+   "records": 2
+  },
+  {
    "title": "就是我",
    "records": 4
   },
@@ -39,10 +43,6 @@
   {
    "title": "簡簡單單",
    "records": 4
-  },
-  {
-   "title": "編號89757",
-   "records": 4
   }
  ],
  "plans": {
@@ -67,13 +67,26 @@
       "第二天堂",
       "豆漿油條",
       "木乃伊",
-      "簡簡單單",
-      "編號89757"
+      "簡簡單單"
+     ]
+    },
+    {
+     "rgId": "04a2af45-084a-3553-9e02-f0744a73872d",
+     "rgTitle": "曹操",
+     "releaseId": "d5c78970-1658-4952-b03a-103e66a02a33",
+     "date": "2006-02-17",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "流行主教"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true
@@ -99,13 +112,26 @@
       "第二天堂",
       "豆漿油條",
       "木乃伊",
-      "簡簡單單",
-      "編號89757"
+      "簡簡單單"
+     ]
+    },
+    {
+     "rgId": "04a2af45-084a-3553-9e02-f0744a73872d",
+     "rgTitle": "曹操",
+     "releaseId": "d5c78970-1658-4952-b03a-103e66a02a33",
+     "date": "2006-02-17",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "流行主教"
      ]
     }
    ],
-   "totalTracks": 30,
-   "extraTracks": 20,
+   "totalTracks": 60,
+   "extraTracks": 50,
    "covered": 10,
    "uncoverable": [],
    "optimal": true

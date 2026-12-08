@@ -116,7 +116,7 @@ export const en = {
   "guide.cta": "Open these songs in the tool",
   "guide.ctaNote": "Then add or remove songs to match your own taste.",
   "guide.topHeading": "Most-released songs",
-  "guide.topNote": "Songs that appear on the most of {artist}'s own records, counting studio versions only (not live, remix or karaoke). A rough sign of the best-known songs, not of sales or streams.",
+  "guide.topNote": "Songs found on the most of {artist}'s own physical records, with extra weight for songs released as singles. Studio versions only (not live, remix or karaoke); box sets aren't counted. A rough sign of the best-known songs, not of sales or streams.",
   "guide.topCount": "on {n} record|on {n} records",
   "guide.planHeading": "Records that cover these songs",
   "guide.planIntro": "Physical albums and EPs only, worked out the same way as the tool's buying plan.",

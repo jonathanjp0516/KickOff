@@ -5,19 +5,11 @@
  "releaseCount": 170,
  "topSongs": [
   {
-   "title": "すべりだい",
-   "records": 4
-  },
-  {
    "title": "歌舞伎町の女王",
    "records": 4
   },
   {
    "title": "ここでキスして。",
-   "records": 4
-  },
-  {
-   "title": "シドと白昼夢",
    "records": 4
   },
   {
@@ -33,15 +25,23 @@
    "records": 4
   },
   {
-   "title": "迷彩",
-   "records": 4
-  },
-  {
    "title": "幸福論",
    "records": 3
   },
   {
-   "title": "アンコンディショナル・ラブ",
+   "title": "真夜中は純潔",
+   "records": 3
+  },
+  {
+   "title": "茎 (STEM) 〜大名遊ビ編〜",
+   "records": 3
+  },
+  {
+   "title": "りんごのうた",
+   "records": 3
+  },
+  {
+   "title": "この世の限り",
    "records": 3
   }
  ],
@@ -49,26 +49,26 @@
   "fewestRecords": {
    "items": [
     {
-     "rgId": "ad982b50-e8a6-484a-82c4-a8b39d5ad0c5",
-     "rgTitle": "モーラ",
-     "releaseId": "ba9bebc0-51d8-46be-a308-9878d047458d",
-     "date": "2008-11-25",
+     "rgId": "0d638665-12dc-41ff-91e3-f35657b64754",
+     "rgTitle": "ニュートンの林檎 〜初めてのベスト盤〜",
+     "releaseId": "629be5ae-422f-4667-b4d2-17c17b8e8350",
+     "date": "2019-11-13",
      "country": "JP",
      "formats": [
-      "DVD-Audio"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "すべりだい",
       "歌舞伎町の女王",
       "ここでキスして。",
-      "シドと白昼夢",
       "本能",
       "ギブス",
       "罪と罰",
-      "迷彩",
       "幸福論",
-      "アンコンディショナル・ラブ"
+      "真夜中は純潔",
+      "茎 (STEM) 〜大名遊ビ編〜",
+      "りんごのうた",
+      "この世の限り"
      ]
     }
    ],
@@ -81,26 +81,26 @@
   "fewestExtra": {
    "items": [
     {
-     "rgId": "ad982b50-e8a6-484a-82c4-a8b39d5ad0c5",
-     "rgTitle": "モーラ",
-     "releaseId": "ba9bebc0-51d8-46be-a308-9878d047458d",
-     "date": "2008-11-25",
+     "rgId": "0d638665-12dc-41ff-91e3-f35657b64754",
+     "rgTitle": "ニュートンの林檎 〜初めてのベスト盤〜",
+     "releaseId": "629be5ae-422f-4667-b4d2-17c17b8e8350",
+     "date": "2019-11-13",
      "country": "JP",
      "formats": [
-      "DVD-Audio"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "すべりだい",
       "歌舞伎町の女王",
       "ここでキスして。",
-      "シドと白昼夢",
       "本能",
       "ギブス",
       "罪と罰",
-      "迷彩",
       "幸福論",
-      "アンコンディショナル・ラブ"
+      "真夜中は純潔",
+      "茎 (STEM) 〜大名遊ビ編〜",
+      "りんごのうた",
+      "この世の限り"
      ]
     }
    ],

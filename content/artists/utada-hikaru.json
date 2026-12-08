@@ -17,15 +17,7 @@
    "records": 4
   },
   {
-   "title": "Fly Me To The Moon (In Other Words) -2007 MIX-",
-   "records": 4
-  },
-  {
    "title": "Can You Keep A Secret?",
-   "records": 4
-  },
-  {
-   "title": "Letters",
    "records": 4
   },
   {
@@ -43,6 +35,14 @@
   {
    "title": "Prisoner Of Love",
    "records": 4
+  },
+  {
+   "title": "time will tell",
+   "records": 3
+  },
+  {
+   "title": "Movin’ on without you",
+   "records": 3
   }
  ],
  "plans": {
@@ -63,7 +63,6 @@
       "First Love",
       "Automatic",
       "Can You Keep A Secret?",
-      "Letters",
       "SAKURAドロップス",
       "COLORS",
       "Flavor Of Life",
@@ -71,20 +70,23 @@
      ]
     },
     {
-     "rgId": "b9823f5a-c4ae-3883-b895-58501146607f",
-     "rgTitle": "HEART STATION",
-     "releaseId": "5f7b8934-11fa-4d56-b9d0-fcada3d4915a",
-     "date": "2022-04-27",
+     "rgId": "9a769e67-7a05-3b09-a55a-b5f0b21512f8",
+     "rgTitle": "Utada Hikaru SINGLE COLLECTION VOL.1",
+     "releaseId": "f7ab804d-e392-499b-95af-e6202568425a",
+     "date": "2004-03-31",
      "country": "JP",
      "formats": [
-      "12\" Vinyl"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "Beautiful World",
-      "Fly Me To The Moon (In Other Words) -2007 MIX-",
-      "Flavor Of Life",
-      "Prisoner Of Love"
+      "First Love",
+      "Automatic",
+      "Can You Keep A Secret?",
+      "SAKURAドロップス",
+      "COLORS",
+      "time will tell",
+      "Movin’ on without you"
      ]
     }
    ],
@@ -111,7 +113,6 @@
       "First Love",
       "Automatic",
       "Can You Keep A Secret?",
-      "Letters",
       "SAKURAドロップス",
       "COLORS",
       "Flavor Of Life",
@@ -119,20 +120,23 @@
      ]
     },
     {
-     "rgId": "b9823f5a-c4ae-3883-b895-58501146607f",
-     "rgTitle": "HEART STATION",
-     "releaseId": "5f7b8934-11fa-4d56-b9d0-fcada3d4915a",
-     "date": "2022-04-27",
+     "rgId": "9a769e67-7a05-3b09-a55a-b5f0b21512f8",
+     "rgTitle": "Utada Hikaru SINGLE COLLECTION VOL.1",
+     "releaseId": "f7ab804d-e392-499b-95af-e6202568425a",
+     "date": "2004-03-31",
      "country": "JP",
      "formats": [
-      "12\" Vinyl"
+      "CD"
      ],
      "trackCount": 30,
      "songs": [
-      "Beautiful World",
-      "Fly Me To The Moon (In Other Words) -2007 MIX-",
-      "Flavor Of Life",
-      "Prisoner Of Love"
+      "First Love",
+      "Automatic",
+      "Can You Keep A Secret?",
+      "SAKURAドロップス",
+      "COLORS",
+      "time will tell",
+      "Movin’ on without you"
      ]
     }
    ],
