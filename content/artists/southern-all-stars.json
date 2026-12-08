@@ -1,0 +1,446 @@
+{
+ "slug": "southern-all-stars",
+ "mbid": "24d9e513-c215-4901-87ee-b66aa769ab9d",
+ "retrieved": "2026-12-08",
+ "releaseCount": 237,
+ "topSongs": [
+  {
+   "title": "いとしのエリー",
+   "records": 6
+  },
+  {
+   "title": "勝手にシンドバッド",
+   "records": 5
+  },
+  {
+   "title": "C調言葉に御用心",
+   "records": 5
+  },
+  {
+   "title": "栞のテーマ",
+   "records": 5
+  },
+  {
+   "title": "匂艶 THE NIGHT CLUB",
+   "records": 5
+  },
+  {
+   "title": "EMANON",
+   "records": 5
+  },
+  {
+   "title": "ミス・ブランニュー・デイ（MISS BRAND-NEW DAY）",
+   "records": 5
+  },
+  {
+   "title": "海",
+   "records": 5
+  },
+  {
+   "title": "Bye Bye My Love（U are the one）",
+   "records": 5
+  },
+  {
+   "title": "鎌倉物語",
+   "records": 5
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "63321972-9af7-4cd5-9cf4-c3846fc2bcf1",
+     "rgTitle": "Suika",
+     "releaseId": "cdaa0140-30ec-468f-9ccb-618d9ee02c61",
+     "date": "1989-07-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "いとしのエリー",
+      "勝手にシンドバッド",
+      "C調言葉に御用心",
+      "栞のテーマ",
+      "匂艶 THE NIGHT CLUB",
+      "EMANON",
+      "ミス・ブランニュー・デイ（MISS BRAND-NEW DAY）",
+      "海",
+      "Bye Bye My Love（U are the one）",
+      "鎌倉物語"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "63321972-9af7-4cd5-9cf4-c3846fc2bcf1",
+     "rgTitle": "Suika",
+     "releaseId": "cdaa0140-30ec-468f-9ccb-618d9ee02c61",
+     "date": "1989-07-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "いとしのエリー",
+      "勝手にシンドバッド",
+      "C調言葉に御用心",
+      "栞のテーマ",
+      "匂艶 THE NIGHT CLUB",
+      "EMANON",
+      "ミス・ブランニュー・デイ（MISS BRAND-NEW DAY）",
+      "海",
+      "Bye Bye My Love（U are the one）",
+      "鎌倉物語"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "6f1b2b04-25b3-33e9-a249-da8f598d4f6f",
+   "title": "タイニイ・バブルス",
+   "year": "1980",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "a7ba6d8e-d401-4366-a6d4-157a41ec6491",
+     "date": "1980-03-21",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "d8d01597-0e02-37ac-af47-04f8b94c4b6d",
+   "title": "ステレオ太陽族",
+   "year": "1981",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "11813e7a-8a61-4042-a48d-086e67c1bb3e",
+     "date": "1981-07-21",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "dcfefbd1-db38-372b-8f9d-bc58bc38e0e8",
+   "title": "NUDE MAN",
+   "year": "1982",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "83e7efa6-3a61-4a94-832e-353eed802070",
+     "date": "1982-07-21",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "cf33a4af-e340-3867-8fc0-f48a2f77844f",
+   "title": "綺麗",
+   "year": "1983",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "95bf5700-e48c-42ce-a6a2-03fd422d0e74",
+     "date": "1983-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "6a3d9c83-f4ec-35c7-84af-2468c4b97ef2",
+   "title": "人気者で行こう",
+   "year": "1984",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "e06ae8d5-17ba-45d2-8347-de223fa93331",
+     "date": "1984-07-07",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "7cfd25d8-c7fe-3847-af56-62e5677605b4",
+   "title": "熱い胸さわぎ",
+   "year": "1984",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "43c8f394-f685-447c-878b-307c34b63bc9",
+     "date": "1984-06-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "d8d52310-b4f3-3b75-a0b5-7c853d6fc19a",
+   "title": "KAMAKURA",
+   "year": "1985",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "221a2736-3fee-4bb6-a6bd-94c988946c50",
+     "date": "1985-09-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "1604b46d-0adc-32ea-b4fe-64ac50c0dae8",
+   "title": "10ナンバーズ・からっと",
+   "year": "1989",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "ccc19ddd-5afc-4190-b6a2-1e13a2fd6a21",
+     "date": "1989-06-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "11aa7f63-8ad7-3fec-94d4-372c89573076",
+   "title": "SOUTHERN ALL STARS",
+   "year": "1990",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "57166cf6-dd5f-4d36-87c6-cc844447ba9b",
+     "date": "1990-01-13",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "7083dcaa-9934-33fe-9f1a-c1557ff934c3",
+   "title": "世に万葉の花が咲くなり",
+   "year": "1992",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "8871e235-51b3-4dac-9760-acdec0e9c8a2",
+     "date": "1992-09-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "c15b12cf-f38c-31aa-8dae-761d57c6f226",
+   "title": "Young Love",
+   "year": "1996",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "dd4c6cef-10ae-432b-873e-ca7db94fb3af",
+     "date": "1996-07-20",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "83cbb9e3-9a4d-3a53-8fe4-3e5a4d26e672",
+   "title": "さくら",
+   "year": "1998",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "43ddd77c-9567-4e76-a1f9-fb7e0cb6431b",
+     "date": "1998-10-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "276609ca-2958-33fd-9247-2fa17b33faf8",
+   "title": "キラーストリート",
+   "year": "2005",
+   "standardTracks": 30,
+   "editions": [
+    {
+     "id": "44289b10-e7be-45b6-a154-f7c384c99afd",
+     "date": "2005-10-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "disambiguation": "Limited edition with DVD",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "27f694f8-0eea-49df-a26a-8836faf24c9d",
+   "title": "葡萄",
+   "year": "2015",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "d13f79af-a8ad-42ee-96b5-71903b15aec4",
+     "date": "2015-03-31",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "02f9d88b-c797-4046-ac6b-107d70e905d3",
+   "title": "THANK YOU SO MUCH",
+   "year": "2025",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "5fefbcdc-6a1e-4a73-b948-a4d400ce133f",
+     "date": "2025-03-19",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

@@ -1,0 +1,348 @@
+{
+ "slug": "daft-punk",
+ "mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56",
+ "retrieved": "2026-12-08",
+ "releaseCount": 311,
+ "topSongs": [
+  {
+   "title": "One More Time",
+   "records": 8
+  },
+  {
+   "title": "Digital Love",
+   "records": 7
+  },
+  {
+   "title": "Harder, Better, Faster, Stronger",
+   "records": 7
+  },
+  {
+   "title": "Something About Us",
+   "records": 7
+  },
+  {
+   "title": "Veridis Quo",
+   "records": 7
+  },
+  {
+   "title": "Around the World",
+   "records": 6
+  },
+  {
+   "title": "Aerodynamic",
+   "records": 6
+  },
+  {
+   "title": "Voyager",
+   "records": 6
+  },
+  {
+   "title": "Alive",
+   "records": 5
+  },
+  {
+   "title": "Da Funk",
+   "records": 5
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "1ed45c8c-9abd-4ec3-9ff6-43d264f0e6b7",
+     "rgTitle": "Homework / Discovery",
+     "releaseId": "0bf152ba-ac90-45d6-9e08-59d712eb2cb5",
+     "date": "2001-10-15",
+     "country": "FR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "One More Time",
+      "Digital Love",
+      "Harder, Better, Faster, Stronger",
+      "Something About Us",
+      "Veridis Quo",
+      "Around the World",
+      "Aerodynamic",
+      "Voyager",
+      "Alive",
+      "Da Funk"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "1ed45c8c-9abd-4ec3-9ff6-43d264f0e6b7",
+     "rgTitle": "Homework / Discovery",
+     "releaseId": "0bf152ba-ac90-45d6-9e08-59d712eb2cb5",
+     "date": "2001-10-15",
+     "country": "FR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "One More Time",
+      "Digital Love",
+      "Harder, Better, Faster, Stronger",
+      "Something About Us",
+      "Veridis Quo",
+      "Around the World",
+      "Aerodynamic",
+      "Voyager",
+      "Alive",
+      "Da Funk"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "00054665-89fa-33d5-a8f0-1728ea8c32c3",
+   "title": "Homework",
+   "year": "1997",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "7c6f8d63-edf7-4d99-b17e-2ab54e37bd56",
+     "date": "1997",
+     "country": "AU",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "d36255ce-cd6e-4220-b283-93633c4d409c",
+     "date": "1997",
+     "country": "MX",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [
+      "Alive / Funk Ad"
+     ],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 13
+  },
+  {
+   "rgId": "48117b90-a16e-34ca-a514-19c702df1158",
+   "title": "Discovery",
+   "year": "2001",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "30e45d86-707d-4042-9df5-93724557aadb",
+     "date": "2001",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 20
+  },
+  {
+   "rgId": "012d096d-1797-45d1-ae48-e9f2442acb99",
+   "title": "Daft Club Net Songs",
+   "year": "2003",
+   "standardTracks": 7,
+   "editions": [
+    {
+     "id": "2abba289-482e-4839-8816-d738b8a258e2",
+     "date": "2003",
+     "country": "MX",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "f9e8042a-674e-3f01-80ec-7f0ab1c537df",
+   "title": "Human After All",
+   "year": "2005",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "2b2d70aa-8327-43d0-9683-a1216c295611",
+     "date": "2005",
+     "country": "AR",
+     "formats": [
+      "Enhanced CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "“Industria Argentina” is printed on the back cover.",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 17
+  },
+  {
+   "rgId": "aa997ea0-2936-40bd-884d-3af8a0e064dc",
+   "title": "Random Access Memories",
+   "year": "2013",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "158f94bf-d77f-4055-afa4-8fc7e0b2a004",
+     "date": "2013-05",
+     "country": "BR",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "79215cdf-4764-4dee-b0b9-fec1643df7c5",
+     "date": "2013-05-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "Horizon"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "fc1eb6d6-1c46-429a-8332-4f881c541ae7",
+     "date": "2014-01-09",
+     "country": "US",
+     "formats": [
+      "12\" Vinyl",
+      "10\" Vinyl"
+     ],
+     "trackCount": 34,
+     "disambiguation": "limited box set edition",
+     "extra": [
+      "The R.A.M. Interview, Part 1",
+      "The R.A.M. Interview, Part 2",
+      "Horizon",
+      "Get Lucky (club mix)",
+      "Daft Punk Logo TV Spot",
+      "RAM Logo TV Spot",
+      "Get Lucky Teaser (Coachella version)",
+      "Lose Yourself to Dance (Full video)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "4375c18f-f160-44d0-ae2b-795f1dd5870f",
+     "date": "2023-05-12",
+     "country": "US",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 22,
+     "disambiguation": "10th anniversary edition",
+     "extra": [
+      "Horizon Ouverture",
+      "Horizon (Japan CD)",
+      "GLBTM (studio outtakes)",
+      "Infinity Repeating (2013 demo)",
+      "GL (early take)",
+      "Prime (2012 unfinished)",
+      "LYTD (vocoder tests)",
+      "The Writing of Fragments of Time",
+      "Touch (2021 epilogue)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "8ecfafd1-89a8-423a-968f-3fff47f0b0f9",
+     "date": "2023-05-12",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "10th anniversary edition",
+     "extra": [
+      "Horizon Ouverture",
+      "Horizon (Japan CD)",
+      "GLBTM (studio outtakes)",
+      "Infinity Repeating (2013 demo)",
+      "GL (early take)",
+      "Prime (2012 unfinished)",
+      "LYTD (vocoder tests)",
+      "The Writing of Fragments of Time",
+      "Touch (2021 epilogue)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "6940fcdf-6e70-4764-8782-18e2c1e600de",
+     "date": "2023-05-12",
+     "country": "XE",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "10th anniversary edition",
+     "extra": [
+      "Horizon Ouverture",
+      "Horizon (Japan CD)",
+      "GLBTM (studio outtakes)",
+      "Infinity Repeating (2013 demo)",
+      "GL (early take)",
+      "Prime (2012 unfinished)",
+      "LYTD (vocoder tests)",
+      "The Writing of Fragments of Time",
+      "Touch (2021 epilogue)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 7
+  }
+ ]
+}

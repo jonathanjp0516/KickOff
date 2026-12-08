@@ -1,0 +1,388 @@
+{
+ "slug": "sheena-ringo",
+ "mbid": "9e414497-23b7-4ab7-9ec6-8ea9864c9e87",
+ "retrieved": "2026-12-08",
+ "releaseCount": 170,
+ "topSongs": [
+  {
+   "title": "すべりだい",
+   "records": 4
+  },
+  {
+   "title": "歌舞伎町の女王",
+   "records": 4
+  },
+  {
+   "title": "ここでキスして。",
+   "records": 4
+  },
+  {
+   "title": "シドと白昼夢",
+   "records": 4
+  },
+  {
+   "title": "本能",
+   "records": 4
+  },
+  {
+   "title": "ギブス",
+   "records": 4
+  },
+  {
+   "title": "罪と罰",
+   "records": 4
+  },
+  {
+   "title": "迷彩",
+   "records": 4
+  },
+  {
+   "title": "幸福論",
+   "records": 3
+  },
+  {
+   "title": "アンコンディショナル・ラブ",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "ad982b50-e8a6-484a-82c4-a8b39d5ad0c5",
+     "rgTitle": "モーラ",
+     "releaseId": "ba9bebc0-51d8-46be-a308-9878d047458d",
+     "date": "2008-11-25",
+     "country": "JP",
+     "formats": [
+      "DVD-Audio"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "すべりだい",
+      "歌舞伎町の女王",
+      "ここでキスして。",
+      "シドと白昼夢",
+      "本能",
+      "ギブス",
+      "罪と罰",
+      "迷彩",
+      "幸福論",
+      "アンコンディショナル・ラブ"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "ad982b50-e8a6-484a-82c4-a8b39d5ad0c5",
+     "rgTitle": "モーラ",
+     "releaseId": "ba9bebc0-51d8-46be-a308-9878d047458d",
+     "date": "2008-11-25",
+     "country": "JP",
+     "formats": [
+      "DVD-Audio"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "すべりだい",
+      "歌舞伎町の女王",
+      "ここでキスして。",
+      "シドと白昼夢",
+      "本能",
+      "ギブス",
+      "罪と罰",
+      "迷彩",
+      "幸福論",
+      "アンコンディショナル・ラブ"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "923db16c-6620-3e44-ba00-a20745c6a957",
+   "title": "無罪モラトリアム",
+   "year": "1999",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "5588dfca-c011-4f66-9899-dcaa5f4efed5",
+     "date": "1999-02-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "29ab8602-82ee-392e-b75f-5f36a7d35625",
+   "title": "勝訴ストリップ",
+   "year": "2000",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "b4a116b6-7609-321b-b0c7-c007ae229fe4",
+     "date": "2000",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "fb5964c9-f11d-45aa-9a23-286d545ae778",
+   "title": "唄ひ手冥利 〜其の壱〜",
+   "year": "2002",
+   "standardTracks": 18,
+   "editions": [
+    {
+     "id": "79dabf9e-97ad-44f0-bbd2-b693a3b8cdde",
+     "date": "2002-05-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "e1dd240c-7bf2-3216-82c2-5f2d5d7707a5",
+   "title": "加爾基 精液 栗ノ花",
+   "year": "2003",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "5383db3b-792a-48ba-8241-91cd0f7bc9bd",
+     "date": "2003-02-23",
+     "country": "JP",
+     "formats": [
+      "Copy Control CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "464e4c0e-f02d-4486-b454-7fcd5c6df5b5",
+     "date": "2003-05-27",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "映日紅の花"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "d7d11434-561f-49ff-8739-aaa19b22b368",
+   "title": "サタデーナイト・ゴシップ",
+   "year": "2009",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "dc2fb304-0a48-4cb5-b738-f3cbc3355e7d",
+     "date": "2009-08-26",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "ea4cb6f2-7aaa-4150-9476-89d3f60f4cc5",
+   "title": "三文ゴシップ",
+   "year": "2009",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "c816642b-0a17-4e42-ba54-54739a374d32",
+     "date": "2009-06-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "4096222a-5f64-4b0f-b279-ed434434fd63",
+   "title": "日出処",
+   "year": "2014",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "4762c848-342a-45a3-9dbe-67a1f8d72349",
+     "date": "2014-11-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "11641010-1b2b-4149-ac16-a245a4b0c5ee",
+   "title": "逆輸入 〜港湾局〜",
+   "year": "2014",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "7b7305f3-dddc-488c-9148-249dcc8c7307",
+     "date": "2014-05-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "初回限定生産盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "f43e2517-3dd7-4977-9ab1-f50a12742589",
+   "title": "逆輸入〜航空局〜",
+   "year": "2017",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "68b2edfa-b157-48a4-9b8f-a77d3ff7b985",
+     "date": "2017-12-06",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "397121b6-85c7-4b9a-970c-be7fdc40eb58",
+   "title": "三毒史",
+   "year": "2019",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "4fdf1514-5876-4e62-bf1e-afd7cc873392",
+     "date": "2019-05-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "初回限定生産盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "9ac73687-cf2f-456c-92da-877831a20433",
+   "title": "放生会",
+   "year": "2024",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "2fec9743-c08c-4279-8f6b-568d16f6d4b2",
+     "date": "2024-05-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c97c2455-8ae5-4654-8fd8-e4ca0a18e49d",
+     "date": "2024-10-02",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "さらば純情"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

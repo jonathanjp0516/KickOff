@@ -1,0 +1,441 @@
+{
+ "slug": "back-number",
+ "mbid": "f35bfbe2-d30e-402c-9ac1-fa5f90b72ec2",
+ "retrieved": "2026-12-08",
+ "releaseCount": 61,
+ "topSongs": [
+  {
+   "title": "花束",
+   "records": 4
+  },
+  {
+   "title": "ヒロイン",
+   "records": 4
+  },
+  {
+   "title": "クリスマスソング",
+   "records": 4
+  },
+  {
+   "title": "はなびら",
+   "records": 3
+  },
+  {
+   "title": "幸せ",
+   "records": 3
+  },
+  {
+   "title": "半透明人間",
+   "records": 3
+  },
+  {
+   "title": "思い出せなくなるその日まで",
+   "records": 3
+  },
+  {
+   "title": "恋",
+   "records": 3
+  },
+  {
+   "title": "わたがし",
+   "records": 3
+  },
+  {
+   "title": "助演女優症",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "1f1b1677-76cd-4738-b8c3-b03ff3767356",
+     "rgTitle": "アンコール",
+     "releaseId": "33d8bf8a-626f-4d51-80a9-1bdfa9de818d",
+     "date": "2016-12-28",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "花束",
+      "ヒロイン",
+      "クリスマスソング",
+      "はなびら",
+      "幸せ",
+      "半透明人間",
+      "思い出せなくなるその日まで",
+      "恋",
+      "わたがし",
+      "助演女優症"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "1f1b1677-76cd-4738-b8c3-b03ff3767356",
+     "rgTitle": "アンコール",
+     "releaseId": "33d8bf8a-626f-4d51-80a9-1bdfa9de818d",
+     "date": "2016-12-28",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "花束",
+      "ヒロイン",
+      "クリスマスソング",
+      "はなびら",
+      "幸せ",
+      "半透明人間",
+      "思い出せなくなるその日まで",
+      "恋",
+      "わたがし",
+      "助演女優症"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "8c4d118d-236a-4a29-ad78-9938fee96e2a",
+   "title": "逃した魚",
+   "year": "2009",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "48a1bf06-3db4-47bc-8118-adea5b3a59a6",
+     "date": "2009-02-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "79700a12-50e3-4544-ac12-ff58acc95c6e",
+   "title": "あとのまつり",
+   "year": "2010",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "0e5535fc-714d-41a4-bc56-8e7856fd2748",
+     "date": "2010-06-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "c2bd7424-141a-41a3-81c2-dc3211409db7",
+   "title": "スーパースター",
+   "year": "2011",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "e6b3002f-89c9-4d4e-a2f1-252fa67737bf",
+     "date": "2011-10-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "55a00853-180a-420b-9bb1-18392c7b5487",
+   "title": "blues",
+   "year": "2012",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "19b904a8-880d-4051-94ea-b667365a815f",
+     "date": "2012-11-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "7fbac86c-a868-4361-9eba-6dcfeeb80cd3",
+   "title": "ラブストーリー",
+   "year": "2014",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "67eb6e2c-412b-48ce-b49f-7a464f11edd6",
+     "date": "2014-03-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "d6d74e83-ed91-4ba4-8dfd-1e0661d88b1c",
+   "title": "シャンデリア",
+   "year": "2015",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "27f0bdaf-138c-4933-b9bf-a21d7b2d8421",
+     "date": "2015-12-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "945804b9-69bb-4535-a62a-464cc82a4e22",
+     "date": "2015-12-09",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 35,
+     "disambiguation": "初回限定盤A",
+     "extra": [
+      "MOTTO",
+      "bird's sorrow",
+      "青い春",
+      "そのドレスちょっと待った",
+      "チェックのワンピース",
+      "春を歌にして",
+      "エンディング",
+      "重なり",
+      "アーバンライフ",
+      "003",
+      "電車の窓から",
+      "世田谷ラブストーリー",
+      "stay with me",
+      "あとのうた",
+      "海岸通り",
+      "スーパースターになったら",
+      "花束",
+      "高嶺の花子さん",
+      "making of urban live tour 2015@幕張メッセイベントホール"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "f23d8866-07d2-4cfa-b79c-e21d85e2e0eb",
+     "date": "2015-12-09",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 20,
+     "disambiguation": "初回限定盤B",
+     "extra": [
+      "世田谷ラブストーリー (short film)",
+      "出発×泡と羊 (short film)",
+      "それでもなおできることのすべてを君に (short film)",
+      "ヒロイン (music video)",
+      "SISTER (music video)",
+      "手紙 (music video)",
+      "クリスマスソング (music video)",
+      "サイレン (music video)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "ea2bbd7b-d853-48b3-9124-b5fe1cd2feac",
+   "title": "MAGIC",
+   "year": "2019",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "aede3e9b-5a35-4acf-855b-dc1ffdc4af3c",
+     "date": "2019-03-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "0818e3e1-e191-47cf-8516-93d91ec03e3c",
+   "title": "ユーモア",
+   "year": "2023",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "01ae1ebf-2cdc-4bc1-b2ca-4765819a0a68",
+     "date": "2023-01-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 26,
+     "disambiguation": "初回限定盤B",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "572d1f0f-811a-47f1-a798-8ed024f150f4",
+     "date": "2023-01-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 36,
+     "disambiguation": "初回限定盤A",
+     "extra": [
+      "怪盗",
+      "泡と羊",
+      "アップルパイ",
+      "オールドファッション",
+      "エメラルド",
+      "MOTTO",
+      "赤い花火",
+      "HAPPY BIRTHDAY",
+      "風の強い日",
+      "サマーワンダーランド",
+      "恋",
+      "黄色",
+      "勝手にオリンピック",
+      "003",
+      "半透明人間",
+      "sympathy",
+      "瞬き",
+      "水平線",
+      "高嶺の花子さん",
+      "スーパースターになったら",
+      "僕の名前を -encore-",
+      "日曜日 -encore-",
+      "そのドレスちょっと待った -encore-",
+      "Documentary of back number \"SCENT OF HUMOR TOUR 2022\""
+     ],
+     "missing": 8,
+     "standard": false
+    },
+    {
+     "id": "e436b089-435e-4768-b242-30229f4fba4d",
+     "date": "2023-01-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 36,
+     "disambiguation": "初回限定盤A",
+     "extra": [
+      "怪盗 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "泡と羊 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "アップルパイ (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "オールドファッション (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "エメラルド (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "MOTTO (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "赤い花火 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "HAPPY BIRTHDAY (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "風の強い日 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "サマーワンダーランド (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "恋 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "黄色 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "勝手にオリンピック (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "003 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "半透明人間 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "sympathy (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "瞬き (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "水平線 (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "高嶺の花子さん (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "スーパースターになったら (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "僕の名前を -encore- (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "日曜日 -encore- (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "そのドレスちょっと待った -encore- (back number \"SCENT OF HUMOR TOUR 2022\" at 幕張メッセ国際展示場9・10・11ホール 2022.09.08)",
+      "Documentary of back number \"SCENT OF HUMOR TOUR 2022\""
+     ],
+     "missing": 8,
+     "standard": false
+    },
+    {
+     "id": "0d11033a-32ec-46bb-ba88-b940414c29f2",
+     "date": "2023-01-17",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通常盤初回プレス",
+     "extra": [],
+     "missing": 8,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

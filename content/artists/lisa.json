@@ -1,0 +1,640 @@
+{
+ "slug": "lisa",
+ "mbid": "85d76093-9865-4605-97fa-8c910929d366",
+ "retrieved": "2026-12-08",
+ "releaseCount": 334,
+ "topSongs": [
+  {
+   "title": "紅蓮華",
+   "records": 6
+  },
+  {
+   "title": "crossing field",
+   "records": 5
+  },
+  {
+   "title": "Rising Hope",
+   "records": 5
+  },
+  {
+   "title": "Catch the Moment",
+   "records": 5
+  },
+  {
+   "title": "炎",
+   "records": 5
+  },
+  {
+   "title": "明け星",
+   "records": 5
+  },
+  {
+   "title": "best day, best way",
+   "records": 4
+  },
+  {
+   "title": "Mr.Launcher",
+   "records": 4
+  },
+  {
+   "title": "ADAMAS",
+   "records": 4
+  },
+  {
+   "title": "赤い罠(who loves it?)",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "d086b871-789c-463f-a416-ecd5ec03d41f",
+     "rgTitle": "LADYBUG",
+     "releaseId": "19d6e047-4429-47fe-8c86-84231d24f1c2",
+     "date": "2021-05-19",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "紅蓮華",
+      "Rising Hope",
+      "Catch the Moment",
+      "炎",
+      "ADAMAS",
+      "赤い罠(who loves it?)"
+     ]
+    },
+    {
+     "rgId": "4299cf83-f012-4ff8-b5ec-219a2d9703e2",
+     "rgTitle": "LiSA 15th Anniversary: Anime Songs",
+     "releaseId": "0e5f980b-e887-4038-8730-36134edd3346",
+     "date": "2026-08-28",
+     "country": "CA",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "紅蓮華",
+      "crossing field",
+      "Catch the Moment",
+      "炎",
+      "明け星",
+      "ADAMAS"
+     ]
+    },
+    {
+     "rgId": "d669e80c-2bed-455a-b82d-8ccf9ebf48ea",
+     "rgTitle": "LiSA BEST -Way-",
+     "releaseId": "76a3c2bf-77bd-4225-8103-98daf0a80397",
+     "date": "2018-05-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Catch the Moment",
+      "best day, best way",
+      "Mr.Launcher"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 80,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "d086b871-789c-463f-a416-ecd5ec03d41f",
+     "rgTitle": "LADYBUG",
+     "releaseId": "19d6e047-4429-47fe-8c86-84231d24f1c2",
+     "date": "2021-05-19",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "紅蓮華",
+      "Rising Hope",
+      "Catch the Moment",
+      "炎",
+      "ADAMAS",
+      "赤い罠(who loves it?)"
+     ]
+    },
+    {
+     "rgId": "4299cf83-f012-4ff8-b5ec-219a2d9703e2",
+     "rgTitle": "LiSA 15th Anniversary: Anime Songs",
+     "releaseId": "0e5f980b-e887-4038-8730-36134edd3346",
+     "date": "2026-08-28",
+     "country": "CA",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "紅蓮華",
+      "crossing field",
+      "Catch the Moment",
+      "炎",
+      "明け星",
+      "ADAMAS"
+     ]
+    },
+    {
+     "rgId": "d669e80c-2bed-455a-b82d-8ccf9ebf48ea",
+     "rgTitle": "LiSA BEST -Way-",
+     "releaseId": "76a3c2bf-77bd-4225-8103-98daf0a80397",
+     "date": "2018-05-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Catch the Moment",
+      "best day, best way",
+      "Mr.Launcher"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 80,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "857026de-8913-41d2-ae12-adac6b09f9b3",
+   "title": "Letters to U",
+   "year": "2011",
+   "standardTracks": 7,
+   "editions": [
+    {
+     "id": "ad2b6370-4d20-4a3d-88e5-2ef6547461ce",
+     "date": "2011-04-20",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "3db6c427-2926-4ea2-8f1b-98d91b2dcd7a",
+   "title": "LOVER“S”MiLE",
+   "year": "2012",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "1a54611b-a6e9-4fd4-920d-695bf7275f66",
+     "date": "2012-02-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c12788ef-7296-4038-bb60-595e2486c556",
+     "date": "2012-02-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 20,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "Believe in myself (Music Clip)",
+      "ミライカゼ (2011.5.27 LiVE@O‐EAST)",
+      "永遠 (2011.5.27 LiVE@O‐EAST)",
+      "エスケープゲーム (2011.5.27 LiVE@O‐EAST)",
+      "覚醒屋 (2011.5.27 LiVE@O‐EAST)",
+      "妄想コントローラー (Music Clip)",
+      "無色透明 (2011.5.27 LiVE@O‐EAST)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "e1d7f418-cce7-44e6-9679-71124bf345ef",
+     "date": "2012-02-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 20,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "Believe in myself (Music Clip)",
+      "ミライカゼ (2011.5.27 LiVE@O-EAST)",
+      "永遠 (2011.5.27 LiVE@O-EAST)",
+      "エスケープゲーム (2011.5.27 LiVE@O-EAST)",
+      "覚醒屋 (2011.5.27 LiVE@O-EAST)",
+      "妄想コントローラー (Music Clip)",
+      "無色透明 (2011.5.27 LiVE@O-EAST)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "47eca8de-f468-4fa8-9a51-f3bc33bca9b3",
+   "title": "LANDSPACE",
+   "year": "2013",
+   "standardTracks": 26,
+   "editions": [
+    {
+     "id": "b5fe1a0e-a06c-4c81-afaa-ae6f93cc992c",
+     "date": "2013-10-30",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray",
+      "DVD-Video"
+     ],
+     "trackCount": 40,
+     "disambiguation": "初回生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "870fbd63-b173-474b-b351-975e595b5ade",
+     "date": "2013-10-30",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 14,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "76f414ea-b45c-404d-8382-d6dbb2a91a97",
+   "title": "Launcher",
+   "year": "2015",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "65986e74-ee69-4a51-9bbe-c98e909cdf6e",
+     "date": "2015-03-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "785bdaa8-fa15-47c0-ab85-822811dd5376",
+     "date": "2015-03-04",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 33,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "crossing field",
+      "コズミックジェットコースター",
+      "ミライカゼ",
+      "say my nameの片想い",
+      "覚醒屋",
+      "僕の言葉で",
+      "träumerei",
+      "DOCTOR",
+      "シロイトイキ",
+      "いつかの手紙",
+      "アシアトコンパス",
+      "EGOiSTiC SHOOTER",
+      "ROCK-mode",
+      "WiLD CANDY",
+      "逆光オーケストラ",
+      "best day, best way",
+      "No More Time Machine -MUSIC CLIP-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "709be143-663e-48f7-b36a-7390ca110b02",
+   "title": "LUCKY Hi FiVE!",
+   "year": "2016",
+   "standardTracks": 7,
+   "editions": [
+    {
+     "id": "17883278-710e-42b8-bcac-afdfccb86a91",
+     "date": "2016-04-20",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3c532d64-b99d-4b5c-af14-e9025ad7c5d4",
+     "date": "2016-04-20",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray",
+      "DVD-Video"
+     ],
+     "trackCount": 11,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "Hi FiVE! (ミュージッククリップ)",
+      "Believe in myself, Believe in the dream"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "3e3c3945-61b7-4e4c-afab-2f98ffe1e826",
+     "date": "2016-04-22",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 9,
+     "disambiguation": "CD+DVD寫真初回盤",
+     "extra": [
+      "Hi FiVE! -Music Clip-",
+      "Believe in myself, Believe in the dream"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "2fd9ae8b-9a02-4964-85dd-5d7587b3ff98",
+   "title": "LiTTLE DEViL PARADE",
+   "year": "2017",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "27cf0ef3-ba89-4d3d-9e06-516dad7c84ba",
+     "date": "2017-05-24",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 17,
+     "disambiguation": "初回生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "213001ae-1db6-467b-b15b-f97eb5dd3351",
+     "date": "2017-05-24",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 18,
+     "disambiguation": "完全生産限定盤",
+     "extra": [
+      "TODAY in L.A. the movie"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "d530ea2b-7191-4fad-8707-83c9ec851d6f",
+     "date": "2017-05-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "e978be62-541a-4922-af1b-64d8ff64c9ec",
+     "date": "2017-05-26",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 18,
+     "disambiguation": "CD+DVD+手環豪華限量盤",
+     "extra": [
+      "TODAY in L.A. the movie"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "8cacc1ab-799a-484c-af26-c1c1bf3af7c7",
+   "title": "LEO-NiNE",
+   "year": "2020",
+   "standardTracks": 24,
+   "editions": [
+    {
+     "id": "36cd838d-1853-41a3-8bb3-53c3bd80c6d5",
+     "date": "2020-10-14",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 24,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "dbfe67c1-69ae-4f52-acd6-beddebaf5d81",
+     "date": "2020-10-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 11,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "d086b871-789c-463f-a416-ecd5ec03d41f",
+   "title": "LADYBUG",
+   "year": "2021",
+   "standardTracks": 22,
+   "editions": [
+    {
+     "id": "19d6e047-4429-47fe-8c86-84231d24f1c2",
+     "date": "2021-05-19",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 22,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c6c4ca82-4e58-4912-8f89-34524137f249",
+     "date": "2021-05-19",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 15,
+     "standard": false
+    },
+    {
+     "id": "244674b8-a8f9-4ed4-b3b4-db0c37cfbc2e",
+     "date": "2022-03-23",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 15,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "3c1aa9ef-67ff-4171-bd84-40bbd19f960b",
+   "title": "LANDER",
+   "year": "2022",
+   "standardTracks": 24,
+   "editions": [
+    {
+     "id": "06abea9e-22d4-495b-b336-542c0498572e",
+     "date": "2022-11-16",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 24,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "6a1a61b6-bb37-4f4c-af9d-8f21a2cd5de5",
+     "date": "2022-11-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 10,
+     "standard": false
+    },
+    {
+     "id": "db2cbb99-69ff-479d-9bad-81aeb3a93bec",
+     "date": "2022-11-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "完全数量生産限定盤",
+     "extra": [],
+     "missing": 10,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "bf272f28-e139-4724-b1f9-479c3286ef0a",
+   "title": "LACE UP",
+   "year": "2026",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "009836aa-1c2a-4bbd-b269-2c46f3eea8fd",
+     "date": "2026-04-15",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

@@ -1,0 +1,445 @@
+{
+ "slug": "stefanie-sun",
+ "mbid": "ff0ecbbe-34b0-49c7-a36d-81a47700ac13",
+ "retrieved": "2026-12-08",
+ "releaseCount": 54,
+ "topSongs": [
+  {
+   "title": "天黑黑",
+   "records": 4
+  },
+  {
+   "title": "害怕",
+   "records": 4
+  },
+  {
+   "title": "我要的幸福",
+   "records": 4
+  },
+  {
+   "title": "任性",
+   "records": 4
+  },
+  {
+   "title": "很好",
+   "records": 3
+  },
+  {
+   "title": "超快感",
+   "records": 3
+  },
+  {
+   "title": "逃亡",
+   "records": 3
+  },
+  {
+   "title": "風箏",
+   "records": 3
+  },
+  {
+   "title": "Someone",
+   "records": 3
+  },
+  {
+   "title": "橄欖樹",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "32c8b6b5-7551-30ee-b8dc-e1e84e3b86bf",
+     "rgTitle": "The Moment",
+     "releaseId": "b6cce093-53b8-378d-b7fc-e7f60314a674",
+     "date": "2003-08-22",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "天黑黑",
+      "害怕",
+      "我要的幸福",
+      "任性",
+      "很好",
+      "超快感",
+      "逃亡",
+      "風箏",
+      "Someone",
+      "橄欖樹"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "32c8b6b5-7551-30ee-b8dc-e1e84e3b86bf",
+     "rgTitle": "The Moment",
+     "releaseId": "b6cce093-53b8-378d-b7fc-e7f60314a674",
+     "date": "2003-08-22",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "天黑黑",
+      "害怕",
+      "我要的幸福",
+      "任性",
+      "很好",
+      "超快感",
+      "逃亡",
+      "風箏",
+      "Someone",
+      "橄欖樹"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "ef64b46f-ab2c-3805-b3ce-ff591705efb7",
+   "title": "孫燕姿",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "8d87ecf4-bd62-441e-a700-883bdf4b34cf",
+     "date": "2000",
+     "country": "SG",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "15c7b543-68e6-3e03-a07d-b5e94752327e",
+   "title": "我要的幸福",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "832c1e06-740e-47b7-a40b-8fbefa014173",
+     "date": "2000-12-09",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "868cfe6a-1456-4f4b-8c5b-9ce6ae77ad56",
+     "date": "2000-12-09",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "on the road (demo1)",
+      "on the road (demo2)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9e7f7a58-7fdd-3dc6-8bab-e418e3fc8580",
+   "title": "風箏",
+   "year": "2001",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "632130d1-3010-4f6c-bb50-b26873849a1e",
+     "date": "2001",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "89b798aa-c5c6-34bc-b8dc-be463b01435f",
+   "title": "Leave",
+   "year": "2002",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "563dd66b-6256-4a40-81ad-d11f7042149f",
+     "date": "2002-05-21",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "96960f59-f652-47f1-84a5-006777315c3b",
+     "date": "2002-05-21",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "作战",
+      "我不爱",
+      "直来直往",
+      "一样的夏天",
+      "爱从零开始",
+      "一起走到"
+     ],
+     "missing": 6,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "9a2e2fe9-02b6-372b-a8d8-97d2d52ac12b",
+   "title": "Start",
+   "year": "2002",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "ed8739fe-2407-4c33-ba5d-ea1c595e7563",
+     "date": "2002-01-05",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "b551c92d-2aaf-3fd0-9f07-58d97d2c0e81",
+   "title": "未完成",
+   "year": "2003",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "3d2a81b1-d746-4c76-9406-302a865f934a",
+     "date": "2003-01-10",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "7b8fe220-756f-39e7-affd-527acae860a6",
+   "title": "Stefanie",
+   "year": "2004",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "6b83108d-dce7-4b07-9777-2d7147c4b67b",
+     "date": "2004-10-29",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9b2adff1-c06f-3250-9f99-7fd2598c1d32",
+   "title": "完美的一天",
+   "year": "2005",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "6a30c7cb-0ede-47bf-aae1-c65d0d2b32ca",
+     "date": "2005-10-07",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "28d64a92-67cd-3c9f-8338-695f50f04a07",
+   "title": "逆光",
+   "year": "2007",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "4aa3eec6-ee1e-4c21-bb88-1c29682f5c0d",
+     "date": "2007",
+     "country": "CN",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 27,
+     "disambiguation": "CNA260733400 · 影音限定版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c0e94015-ae60-3847-8dd1-74ebcd9db940",
+     "date": "2007-03-22",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 8,
+     "standard": false
+    },
+    {
+     "id": "68399fc9-c09a-496a-9a12-35b8fbfaa883",
+     "date": "2007-03-23",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "CNA260730800",
+     "extra": [],
+     "missing": 8,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "463b967b-eff9-4ccb-b443-b51eed2659b8",
+   "title": "是時候",
+   "year": "2011",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "86e48f42-ae34-4b95-9aba-ece2bbb15fa0",
+     "date": "2011-03-08",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "6058fccb-7940-44f0-a99f-b300b62b1405",
+   "title": "克卜勒",
+   "year": "2014",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "091670f2-4873-467c-aa49-c345be2d275a",
+     "date": "2014-02-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "dde77d6f-62f4-479a-932f-b840a94ddc30",
+   "title": "No.13 作品：跳舞的梵谷",
+   "year": "2017",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "7b9af3a4-1976-4320-bde9-72d12abf104a",
+     "date": "2017-11-09",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "預購版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

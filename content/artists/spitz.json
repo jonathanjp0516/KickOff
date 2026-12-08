@@ -1,0 +1,589 @@
+{
+ "slug": "spitz",
+ "mbid": "0550993e-ddec-468e-b05f-da81bf6f7694",
+ "retrieved": "2026-12-08",
+ "releaseCount": 147,
+ "topSongs": [
+  {
+   "title": "ヒバリのこころ",
+   "records": 7
+  },
+  {
+   "title": "運命の人",
+   "records": 7
+  },
+  {
+   "title": "君が思い出になる前に",
+   "records": 6
+  },
+  {
+   "title": "空も飛べるはず",
+   "records": 6
+  },
+  {
+   "title": "青い車",
+   "records": 6
+  },
+  {
+   "title": "スパイダー",
+   "records": 6
+  },
+  {
+   "title": "ロビンソン",
+   "records": 6
+  },
+  {
+   "title": "涙がキラリ☆",
+   "records": 6
+  },
+  {
+   "title": "チェリー",
+   "records": 6
+  },
+  {
+   "title": "渚",
+   "records": 6
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "efdbae02-3133-4aba-a041-a3907c6fb6f7",
+     "rgTitle": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th Anniversary BOX-",
+     "releaseId": "2b38d51e-f08f-46b5-8827-50b6276e4d27",
+     "date": "2017-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ヒバリのこころ",
+      "運命の人",
+      "君が思い出になる前に",
+      "空も飛べるはず",
+      "青い車",
+      "スパイダー",
+      "ロビンソン",
+      "涙がキラリ☆",
+      "チェリー",
+      "渚"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "efdbae02-3133-4aba-a041-a3907c6fb6f7",
+     "rgTitle": "CYCLE HIT 1991-2017 Spitz Complete Single Collection -30th Anniversary BOX-",
+     "releaseId": "2b38d51e-f08f-46b5-8827-50b6276e4d27",
+     "date": "2017-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ヒバリのこころ",
+      "運命の人",
+      "君が思い出になる前に",
+      "空も飛べるはず",
+      "青い車",
+      "スパイダー",
+      "ロビンソン",
+      "涙がキラリ☆",
+      "チェリー",
+      "渚"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "1f279d26-c684-3722-9a89-6619f35db683",
+   "title": "ヒバリのこころ",
+   "year": "1990",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "f7bdcfed-ba75-4a1f-a4e5-6c5654d0d616",
+     "date": "1990-03-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "799ac2f4-4a86-301d-b744-e3ec0b92448f",
+   "title": "スピッツ",
+   "year": "1991",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "a173938a-c636-4401-997e-2e06c6ca26a5",
+     "date": "1991-03-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "b4141886-b5f5-3a86-a56d-1d5b64211db9",
+   "title": "名前をつけてやる",
+   "year": "1991",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "bdd7294d-f4b0-4f4e-9dcc-e869ef3dccc4",
+     "date": "1991-11-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "59493ef5-4464-35c9-ada7-f00d06972be6",
+   "title": "惑星のかけら",
+   "year": "1992",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "232f1c80-b2da-4a38-8355-342c7d9f9b63",
+     "date": "1992-09-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "4f094730-af98-3a12-8546-386ae34d5f96",
+   "title": "Crispy!",
+   "year": "1993",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "b4f36d4f-7f06-46a9-b862-8bb3ec13f5b8",
+     "date": "1993-09-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "870641af-5987-3896-ad75-d928b4d7b027",
+   "title": "空の飛び方",
+   "year": "1994",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "06fa88b4-7e54-4dc8-9d7f-3c928ab05e50",
+     "date": "1994-09-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "f713b796-1ba2-315a-85bc-7de3d8bf9777",
+   "title": "ハチミツ",
+   "year": "1995",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "103ae005-8d92-482d-8d7f-631348ec2e65",
+     "date": "1995-09-20",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "6182cca1-d06b-3a42-acdb-b596e3d3433b",
+   "title": "インディゴ地平線",
+   "year": "1996",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "4e511817-9775-4f35-96d2-9c9c43cfe003",
+     "date": "1996-10-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "96a57fe4-a700-3c1f-84e0-0c2af0baa118",
+   "title": "フェイクファー",
+   "year": "1998",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "b96bd73f-de14-4f33-91b2-3e1084dfa161",
+     "date": "1998",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "b8dc38c6-9e98-3b50-a396-a8ce8afd2b01",
+   "title": "ハヤブサ",
+   "year": "2000",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "9aa35f1f-e107-4d53-8e79-9f274d612142",
+     "date": "2000-07-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "d1a2040d-cde8-32a4-9815-0afde20a44fb",
+   "title": "三日月ロック",
+   "year": "2002",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "f5c8ddea-c36f-450c-86af-5e106380e295",
+     "date": "2002",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "Hong Kong version",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "988b9c0d-cfe5-3a25-9794-88031170e8a8",
+   "title": "スーベニア",
+   "year": "2005",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "fb41ad0c-8e5b-4775-afb5-a067104c247b",
+     "date": "2005-01-12",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "bd3fbfce-f138-3e2d-bb36-a5b12f28da4f",
+   "title": "さざなみCD",
+   "year": "2007",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "d490751f-b70c-4b44-8a72-cbedf1ffbdea",
+     "date": "2007-10-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "122a964a-27f6-4bc4-91b6-aa6c2c385988",
+   "title": "とげまる",
+   "year": "2010",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "b1f8cf3e-5096-4d8f-88e2-b6b1eb35928a",
+     "date": "2010-10-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "d04c0c59-13bd-44a3-9634-5ad7ce2226e4",
+   "title": "小さな生き物",
+   "year": "2013",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "1efc4462-5cca-44e9-8594-2b4d8f00b3eb",
+     "date": "2013-09-11",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD-Video"
+     ],
+     "trackCount": 24,
+     "disambiguation": "デラックスエディッション盤/2DVD付",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "220dc193-d242-46ad-96b2-a4544b28cb4d",
+     "date": "2013-09-11",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "e54da52b-595a-4f40-a7f4-e824e6070054",
+     "date": "2013-09-11",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "Blu-ray"
+     ],
+     "trackCount": 17,
+     "disambiguation": "期間限定盤/Blu-ray付",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "e792c37b-6007-46b9-b50e-7bb695e6d1e8",
+     "date": "2013-09-11",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD-Video"
+     ],
+     "trackCount": 17,
+     "disambiguation": "期間限定盤/DVD付",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "080662b7-0d4d-4ad0-a150-908c706af0fc",
+   "title": "醒めない",
+   "year": "2016",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "1281e2fa-666f-4edc-bdd3-74b5590dc504",
+     "date": "2016-07-27",
+     "country": "JP",
+     "formats": [
+      "SHM-CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "初回限定盤/DVD付",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "7319ed5a-2988-44f2-8af7-4edc54576b68",
+   "title": "見っけ",
+   "year": "2019",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "4ec9c5d7-5740-495b-961a-7f05ca21742b",
+     "date": "2019-10-09",
+     "country": "JP",
+     "formats": [
+      "SHM-CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8be8ea99-6d0a-465b-a958-278691a782ca",
+     "date": "2019-10-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "スピッツ (Spitz) - 見っけ Japanese version.",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "7316d6f2-f014-46f0-9df1-84911237366f",
+   "title": "ひみつスタジオ",
+   "year": "2023",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "e0429b39-aee9-48da-b2ec-223f6e764cc5",
+     "date": "2023-05-17",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "5b71ba66-bc07-46bd-92af-f9cace2e1268",
+   "title": "kettle",
+   "year": "2026",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "1ebfba5e-f02a-4481-895c-1c8e2d2d0184",
+     "date": "2026-11-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

@@ -1,0 +1,339 @@
+{
+ "slug": "king-gnu",
+ "mbid": "338f5d97-3133-4bf8-a58e-068ff9b5405d",
+ "retrieved": "2026-12-08",
+ "releaseCount": 67,
+ "topSongs": [
+  {
+   "title": "雨燦々",
+   "records": 4
+  },
+  {
+   "title": "Flash!!!",
+   "records": 3
+  },
+  {
+   "title": "Prayer X",
+   "records": 3
+  },
+  {
+   "title": "一途",
+   "records": 3
+  },
+  {
+   "title": "逆夢",
+   "records": 3
+  },
+  {
+   "title": "SPECIALZ",
+   "records": 3
+  },
+  {
+   "title": "McDonald Romance",
+   "records": 2
+  },
+  {
+   "title": "Vinyl",
+   "records": 2
+  },
+  {
+   "title": "Tokyo Rendez‐Vous",
+   "records": 2
+  },
+  {
+   "title": "あなたは蜃気楼",
+   "records": 2
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
+     "rgTitle": "Tokyo Rendez‐Vous",
+     "releaseId": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
+     "date": "2017-10-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "McDonald Romance",
+      "Vinyl",
+      "Tokyo Rendez‐Vous",
+      "あなたは蜃気楼"
+     ]
+    },
+    {
+     "rgId": "aaf3c49d-87e6-4965-929a-06a8d42d29bd",
+     "rgTitle": "THE GREATEST UNKNOWN",
+     "releaseId": "d3395897-9c4f-4f3e-bfed-4ba4df443ffa",
+     "date": "2023-11-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "雨燦々",
+      "逆夢",
+      "SPECIALZ"
+     ]
+    },
+    {
+     "rgId": "da8b9ff8-580a-4e1e-9f97-6a11d9b3bb16",
+     "rgTitle": "Sympa",
+     "releaseId": "e5ca2a16-8c8c-4b17-95c2-53746af7b7ac",
+     "date": "2019-01-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Flash!!!",
+      "Prayer X"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 81,
+   "covered": 9,
+   "uncoverable": [
+    "一途"
+   ],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
+     "rgTitle": "Tokyo Rendez‐Vous",
+     "releaseId": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
+     "date": "2017-10-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "McDonald Romance",
+      "Vinyl",
+      "Tokyo Rendez‐Vous",
+      "あなたは蜃気楼"
+     ]
+    },
+    {
+     "rgId": "aaf3c49d-87e6-4965-929a-06a8d42d29bd",
+     "rgTitle": "THE GREATEST UNKNOWN",
+     "releaseId": "d3395897-9c4f-4f3e-bfed-4ba4df443ffa",
+     "date": "2023-11-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "雨燦々",
+      "逆夢",
+      "SPECIALZ"
+     ]
+    },
+    {
+     "rgId": "da8b9ff8-580a-4e1e-9f97-6a11d9b3bb16",
+     "rgTitle": "Sympa",
+     "releaseId": "e5ca2a16-8c8c-4b17-95c2-53746af7b7ac",
+     "date": "2019-01-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Flash!!!",
+      "Prayer X"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 81,
+   "covered": 9,
+   "uncoverable": [
+    "一途"
+   ],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "e1b66382-821e-4b81-a900-4d001dc45c92",
+   "title": "Mad Me More Softly",
+   "year": "2015",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "f4f63818-5665-41ea-b142-be29a1c4b740",
+     "date": "2015-09-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "4bb83026-30ed-4526-bab0-672c1e90ed7c",
+   "title": "Tokyo Rendez‐Vous",
+   "year": "2017",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "a1903173-deb7-428d-9793-a9e7f1a62dc2",
+     "date": "2017-10-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "da8b9ff8-580a-4e1e-9f97-6a11d9b3bb16",
+   "title": "Sympa",
+   "year": "2019",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "e5ca2a16-8c8c-4b17-95c2-53746af7b7ac",
+     "date": "2019-01-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "efe0278a-4e4f-4e0c-b390-0f58bb01eb9c",
+     "date": "2019-01-16",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 23,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "Tokyo Rendez-Vous ■King Gnu 1st ONE-MAN LIVE at Shibuya WWW [2018.01.28]",
+      "あなたは蜃気楼 ■King Gnu 1st ONE-MAN LIVE at Shibuya WWW [2018.01.28]",
+      "Vinyl ■King Gnu 1st ONE-MAN LIVE at Shibuya WWW [2018.01.28]",
+      "Tokyo Rendez-Vous ■MUSIC VIDEOS",
+      "McDonald Romance ■MUSIC VIDEOS",
+      "Vinyl ■MUSIC VIDEOS",
+      "あなたは蜃気楼 ■MUSIC VIDEOS",
+      "Flash!!! ■MUSIC VIDEOS",
+      "Prayer X ■MUSIC VIDEOS",
+      "It's a small world ■MUSIC VIDEOS"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "bf26aa76-4ac1-497c-a417-4727325c25ad",
+   "title": "CEREMONY",
+   "year": "2020",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "c0aa98a1-6b3f-4757-8908-50ea3a6d1844",
+     "date": "2020-01-15",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "13e2baa7-65b1-4fe0-add0-8c51ef682258",
+     "date": "2021-12-19",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 32,
+     "disambiguation": "",
+     "extra": [
+      "Sympa I",
+      "Slumberland",
+      "Sorrows",
+      "Vinyl",
+      "McDonald Romance",
+      "ロウラブ",
+      "Bedtown",
+      "NIGHT POOL",
+      "Sympa",
+      "Hitman",
+      "Flash!!!",
+      "Don't Stop the Clocks",
+      "It's a small world",
+      "破裂",
+      "Tokyo Rendez-Vous",
+      "Prayer X",
+      "あなたは蜃気楼",
+      "The hole",
+      "-ENCORE- サマーレイン・ダイバー"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "aaf3c49d-87e6-4965-929a-06a8d42d29bd",
+   "title": "THE GREATEST UNKNOWN",
+   "year": "2023",
+   "standardTracks": 21,
+   "editions": [
+    {
+     "id": "d3395897-9c4f-4f3e-bfed-4ba4df443ffa",
+     "date": "2023-11-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 21,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

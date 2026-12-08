@@ -1,0 +1,784 @@
+{
+ "slug": "aimer",
+ "mbid": "9388cee2-7d57-4598-905f-106019b267d3",
+ "retrieved": "2026-12-08",
+ "releaseCount": 234,
+ "topSongs": [
+  {
+   "title": "花の唄",
+   "records": 5
+  },
+  {
+   "title": "broKen NIGHT",
+   "records": 4
+  },
+  {
+   "title": "Brave Shine",
+   "records": 4
+  },
+  {
+   "title": "ONE",
+   "records": 4
+  },
+  {
+   "title": "Ref:rain",
+   "records": 4
+  },
+  {
+   "title": "I beg you",
+   "records": 4
+  },
+  {
+   "title": "ORION",
+   "records": 3
+  },
+  {
+   "title": "Poker Face",
+   "records": 3
+  },
+  {
+   "title": "六等星の夜",
+   "records": 3
+  },
+  {
+   "title": "Re:pray",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "afc8948e-15a1-448a-8bbd-a9ea3b3144d5",
+     "rgTitle": "Sun Dance & Penny Rain",
+     "releaseId": "5a9a2e7b-9f0f-4f4f-9554-a7b402a648a1",
+     "date": "2019-04-10",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "花の唄",
+      "ONE",
+      "Ref:rain",
+      "I beg you"
+     ]
+    },
+    {
+     "rgId": "0f19804c-c9e8-4195-9d4d-24659e3b5ca9",
+     "rgTitle": "BEST SELECTION “blanc”",
+     "releaseId": "9534cb66-6cf0-46c1-9e81-891463665be5",
+     "date": "2017-05-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "broKen NIGHT",
+      "六等星の夜",
+      "Re:pray"
+     ]
+    },
+    {
+     "rgId": "e7262877-e2cc-46a5-a2d0-266fa67ab28d",
+     "rgTitle": "Bitter & Sweet",
+     "releaseId": "2b99bcde-ecbc-4790-802f-7df8f3955756",
+     "date": "2012-12-12",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ORION",
+      "Poker Face"
+     ]
+    },
+    {
+     "rgId": "1874b89e-7bd9-446d-80aa-6be6738f3d78",
+     "rgTitle": "DAWN",
+     "releaseId": "b0d7b3ae-adb3-476b-9d44-c5fd7a0bba30",
+     "date": "2015-07-29",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "broKen NIGHT",
+      "Brave Shine"
+     ]
+    }
+   ],
+   "totalTracks": 120,
+   "extraTracks": 110,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "afc8948e-15a1-448a-8bbd-a9ea3b3144d5",
+     "rgTitle": "Sun Dance & Penny Rain",
+     "releaseId": "5a9a2e7b-9f0f-4f4f-9554-a7b402a648a1",
+     "date": "2019-04-10",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "花の唄",
+      "ONE",
+      "Ref:rain",
+      "I beg you"
+     ]
+    },
+    {
+     "rgId": "0f19804c-c9e8-4195-9d4d-24659e3b5ca9",
+     "rgTitle": "BEST SELECTION “blanc”",
+     "releaseId": "9534cb66-6cf0-46c1-9e81-891463665be5",
+     "date": "2017-05-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "broKen NIGHT",
+      "六等星の夜",
+      "Re:pray"
+     ]
+    },
+    {
+     "rgId": "e7262877-e2cc-46a5-a2d0-266fa67ab28d",
+     "rgTitle": "Bitter & Sweet",
+     "releaseId": "2b99bcde-ecbc-4790-802f-7df8f3955756",
+     "date": "2012-12-12",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ORION",
+      "Poker Face"
+     ]
+    },
+    {
+     "rgId": "1874b89e-7bd9-446d-80aa-6be6738f3d78",
+     "rgTitle": "DAWN",
+     "releaseId": "b0d7b3ae-adb3-476b-9d44-c5fd7a0bba30",
+     "date": "2015-07-29",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "broKen NIGHT",
+      "Brave Shine"
+     ]
+    }
+   ],
+   "totalTracks": 120,
+   "extraTracks": 110,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "6dce00d0-caac-40ee-bcc8-4e6f76deb2b5",
+   "title": "Sleepless Nights",
+   "year": "2012",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "b351edd3-230a-426a-9786-4bc598ae5f89",
+     "date": "2012-10-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "cf1a5b52-9a11-44bc-8a46-f57d5daa8249",
+     "date": "2012-10-03",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 17,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "六等星の夜 〜NO.6 SPECIAL EDIT〜"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "bb68bc6a-7ccf-4125-8198-2a4b41925968",
+   "title": "After Dark",
+   "year": "2013",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "afe6ecde-b095-426a-bde5-e74af8bdb34a",
+     "date": "2013-11-20",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "2c48fbb9-5745-4921-a0d1-f7df5e0e077f",
+   "title": "Midnight Sun",
+   "year": "2014",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "3986ea70-a7aa-469b-b4dc-28b531fbd63d",
+     "date": "2014-06-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "68b61b37-f19a-481b-a5a2-c903efe902cc",
+     "date": "2014-06-25",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "今日から思い出 (MUSIC VIDEO)",
+      "ポラリス (MUSIC VIDEO)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "32165fd6-b126-4214-96c6-f85e5717d06b",
+   "title": "UnChild",
+   "year": "2014",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "3ae08160-8d98-4570-aa1d-f4a0a71f569a",
+     "date": "2014-06-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "ce7efeb5-54aa-4a7f-af0b-8901a2b3e990",
+   "title": "誰か、海を。 EP",
+   "year": "2014",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "a800faa5-7dec-4283-adae-256a273c0353",
+     "date": "2014-09-03",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 9,
+     "disambiguation": "期間生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "fddc0756-71ab-41bc-94f3-8dfc74a5ae76",
+     "date": "2014-09-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "1874b89e-7bd9-446d-80aa-6be6738f3d78",
+   "title": "DAWN",
+   "year": "2015",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "b0d7b3ae-adb3-476b-9d44-c5fd7a0bba30",
+     "date": "2015-07-29",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "初回生産限定盤B",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "f534de3b-5631-4065-b578-ec92356153a7",
+     "date": "2015-07-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "629c9ba1-34dc-42e2-ae8e-ac74c3738536",
+     "date": "2015-08-07",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "cee67d05-d884-4adf-827c-0b7e36dab147",
+   "title": "daydream",
+   "year": "2016",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "6d97adab-5380-4545-9aa1-6f707630c133",
+     "date": "2016-09-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1717a968-1a36-4eaf-a3f9-a291c1167404",
+     "date": "2016-09-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 19,
+     "disambiguation": "初回生産限定盤B",
+     "extra": [
+      "「甲鉄城のカバネリ」SPECIAL ENDING MOVIE (BONUS TRACK)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "a5ad8b59-1616-4401-aadb-dd7e5f5bfa62",
+     "date": "2016-09-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 34,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [
+      "MOON RIVER (Aimer Live Tour “DAWN”)",
+      "Believe Be:leave (Aimer Live Tour “DAWN”)",
+      "Noir! Noir! (Aimer Live Tour “DAWN”)",
+      "あなたに出会わなければ ～夏雪冬花～ (Aimer Live Tour “DAWN”)",
+      "君を待つ (Aimer Live Tour “DAWN”)",
+      "Re:pray (Aimer Live Tour “DAWN”)",
+      "Re:far (Aimer Live Tour “DAWN”)",
+      "Heartache (Aimer Live Tour “DAWN”)",
+      "誰か、海を。 (Aimer Live Tour “DAWN”)",
+      "AM02:00 – AM04:00 (Aimer Live Tour “DAWN”)",
+      "After Rain (Aimer Live Tour “DAWN”)",
+      "星の消えた夜に (Aimer Live Tour “DAWN”)",
+      "LAST STARDUST (Aimer Live Tour “DAWN”)",
+      "Brave Shine (Aimer Live Tour “DAWN”)",
+      "DAWN (Aimer Live Tour “DAWN”)",
+      "「甲鉄城のカバネリ」SPECIAL ENDING MOVIE"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "64cd0492-9ea2-4c7a-aab2-518781133bbe",
+     "date": "2016-09-23",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "「甲鐵城的卡巴內里」SPECIAL ENDING MOVIE"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "83cc865d-4f06-4c03-b9e0-d091eccc75a6",
+   "title": "Penny Rain",
+   "year": "2019",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "a55b232f-3043-40b2-a55a-3938149f6fd9",
+     "date": "2019-04-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "478a4de6-c8a0-4ff7-a277-5f53cc721cd2",
+   "title": "Sun Dance",
+   "year": "2019",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "857416bc-e778-44e9-b219-9a3cd1202270",
+     "date": "2019-04-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9a1a0031-e552-4386-b67a-c46ebb7f666d",
+   "title": "Walpurgis",
+   "year": "2021",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "89c3a2cd-5680-4e76-8653-08a53ef1eb9d",
+     "date": "2021-04-14",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "完全生産限定",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "27dc3bda-3cf8-4fb4-918a-22731ca741fe",
+     "date": "2021-04-14",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 37,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [
+      "3min",
+      "Black Bird",
+      "Brave Shine",
+      "Daisy",
+      "コイワズライ",
+      "I beg you",
+      "ONE",
+      "twoface",
+      "Sailing",
+      "Blind to you",
+      "ポラリス",
+      "AM02:00 – AM03:00 – AM04:00",
+      "Stand By You",
+      "We Two",
+      "夜行列車 ～nothing to lose～",
+      "SPARK‐AGAIN"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "70cb77dc-6ad2-41ee-af31-cbf653408cf9",
+     "date": "2021-04-14",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 20,
+     "disambiguation": "初回生産限定盤B",
+     "extra": [
+      "SPARK‐AGAIN"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "7d00d170-ba77-43a0-aef9-918e221ae7c6",
+     "date": "2021-04-14",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 61,
+     "disambiguation": "完全生産限定盤",
+     "extra": [
+      "星の消えた夜に",
+      "Sailing",
+      "Blind to you",
+      "ポラリス",
+      "夜行列車 ～nothing to lose～",
+      "AM02:00 – AM03:00 – AM04:00",
+      "Stand By You",
+      "We Two",
+      "Black Bird",
+      "I beg you",
+      "Daisy",
+      "コイワズライ",
+      "3min",
+      "Hz",
+      "ONE",
+      "RE:I AM",
+      "marie（ENCORE）",
+      "カタオモイ（ENCORE）",
+      "六等星の夜（ENCORE）",
+      "Brave Shine",
+      "twoface",
+      "April Showers（ENCORE）",
+      "SPARK‐AGAIN"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "4f2565d1-1010-4df8-be90-7ed699681b1b",
+   "title": "Deep down",
+   "year": "2022",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "08e0056a-1069-43c8-bfa8-c080f49f0ca9",
+     "date": "2022-12-14",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 10,
+     "disambiguation": "初回生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "93b0fbe6-2c50-4bc3-8d0b-a09e4f1345bd",
+     "date": "2022-12-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "dded7c93-c72e-4229-ad62-d4c4aaaa0833",
+     "date": "2022-12-14",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 8,
+     "disambiguation": "期間生産限定盤",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "41569266-3150-4b91-9e6d-9d9310162ac3",
+   "title": "Open α Door",
+   "year": "2023",
+   "standardTracks": 18,
+   "editions": [
+    {
+     "id": "e58cbc8e-a045-4540-83f5-71657f2d16dd",
+     "date": "2023-07-26",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 19,
+     "disambiguation": "初回生産限定盤B",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "ce9d63a1-6d93-410f-9f38-560b529810d1",
+     "date": "2023-07-26",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 39,
+     "disambiguation": "完全生産限定盤",
+     "extra": [
+      "TWINKLE TWINKLE LITTLE STAR -prologue-",
+      "悲しみはオーロラに",
+      "あなたに出会わなければ～夏雪冬花～",
+      "StarRingChild",
+      "Brave Shine",
+      "Stars in the rain",
+      "Hz",
+      "Cycle de 10 ans -Band Instrumental-",
+      "Ref:rain",
+      "Black Bird",
+      "花の唄",
+      "コイワズライ",
+      "Ivy Ivy Ivy",
+      "Run Riot",
+      "ONE",
+      "蝶々結び",
+      "ポラリス",
+      "六等星の夜"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "02ad092b-237d-4c04-a70d-f9690350c9a9",
+     "date": "2023-07-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 6,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "df826291-3ab5-4c43-a22a-8d3484fc594d",
+   "title": "遥か / 800 / End of All / Ref:rain -3 nuits ver.-",
+   "year": "2024",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "042d2a90-2fad-470a-b34c-6a362025c387",
+     "date": "2024-06-05",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 9,
+     "disambiguation": "初回生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

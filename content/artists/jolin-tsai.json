@@ -1,0 +1,517 @@
+{
+ "slug": "jolin-tsai",
+ "mbid": "3033ce2b-2fb2-408e-8c5a-aea48592d7bc",
+ "retrieved": "2026-12-08",
+ "releaseCount": 88,
+ "topSongs": [
+  {
+   "title": "我知道你很難過",
+   "records": 5
+  },
+  {
+   "title": "什麼樣的愛",
+   "records": 5
+  },
+  {
+   "title": "Show Your Love",
+   "records": 5
+  },
+  {
+   "title": "你怎麼連話都說不清楚",
+   "records": 5
+  },
+  {
+   "title": "Because of You",
+   "records": 4
+  },
+  {
+   "title": "Good-bye",
+   "records": 4
+  },
+  {
+   "title": "和世界做鄰居 (我可以)",
+   "records": 4
+  },
+  {
+   "title": "怪我太年輕",
+   "records": 4
+  },
+  {
+   "title": "Don’t Stop",
+   "records": 4
+  },
+  {
+   "title": "You Gotta Know",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "e7e52126-5712-4dde-b748-9368ae654deb",
+     "rgTitle": "純真年代 1999-2001全記錄",
+     "releaseId": "31e34dce-98d3-407e-bbc9-46e810258224",
+     "date": "2003-03-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "我知道你很難過",
+      "什麼樣的愛",
+      "Show Your Love",
+      "你怎麼連話都說不清楚",
+      "Because of You",
+      "Good-bye",
+      "和世界做鄰居 (我可以)",
+      "怪我太年輕",
+      "Don’t Stop",
+      "You Gotta Know"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "e7e52126-5712-4dde-b748-9368ae654deb",
+     "rgTitle": "純真年代 1999-2001全記錄",
+     "releaseId": "31e34dce-98d3-407e-bbc9-46e810258224",
+     "date": "2003-03-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "我知道你很難過",
+      "什麼樣的愛",
+      "Show Your Love",
+      "你怎麼連話都說不清楚",
+      "Because of You",
+      "Good-bye",
+      "和世界做鄰居 (我可以)",
+      "怪我太年輕",
+      "Don’t Stop",
+      "You Gotta Know"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "d4921fa0-d39e-38cd-8880-651dcfb02996",
+   "title": "1019",
+   "year": "1999",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "cf13eec4-4c8c-4186-a8f0-958c9f6aaab3",
+     "date": "1999-09-10",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "雙聲帶複合精裝版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "41eaa48a-4a84-496a-8851-deed2543f605",
+     "date": "1999-10-15",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "慶功版",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "80f9952f-35c3-3f1a-ae60-6db73c763de7",
+   "title": "Don’t Stop",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "d4782bcb-47ed-4654-9429-98697f1293d0",
+     "date": "2000-04-26",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "cc836050-73d2-4694-bc4b-617cac586a0f",
+   "title": "Show Your Love",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "0c3c95f0-e102-4f4b-9710-58f3307ec643",
+     "date": "2000-12-22",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "04a22b7a-a078-3494-8810-85b52c89e9d0",
+   "title": "Lucky Number",
+   "year": "2001",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "a70daff5-04a6-4d5a-906d-abf84ef4ae88",
+     "date": "2001-07-07",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "075d6e0a-d987-35bb-b881-d97741893c9a",
+   "title": "看我72變",
+   "year": "2003",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "2bc1483c-6df7-3901-a501-91b2d61c5234",
+     "date": "2003-03-07",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "65481f7a-54c7-3b37-ac95-775c41046561",
+   "title": "城堡",
+   "year": "2004",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "090b3838-0636-4031-9399-59d0759883b2",
+     "date": "2004-02-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "6946c1c7-c15c-49de-9b3e-b219d88768ea",
+     "date": "2004-04-30",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [
+      "愛情三十六計Remix版"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "ee52d2bb-ca71-3d80-a443-a1d2fb1863df",
+   "title": "J-game",
+   "year": "2005",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "0fa64d47-1c8c-4775-8054-0f1615527fbe",
+     "date": "2005-04-25",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "789c8919-ee95-36a6-a8ca-956dfa777f2a",
+   "title": "舞孃",
+   "year": "2006",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "bcf8fab0-d0e6-4835-860c-45df1fb5b79e",
+     "date": "2006-05-12",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9ccef850-cbc5-3fef-8192-ff12f987c145",
+   "title": "特务J",
+   "year": "2007",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "021a9938-a2d2-48bc-b056-f9f3615c1557",
+     "date": "2007-09-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "02cb7209-3efe-3332-a8a8-86e26af6615f",
+   "title": "爱的练习语",
+   "year": "2008",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "d95e8c99-539f-43fa-8310-729e7adc3be3",
+     "date": "2008-10-30",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "51e3d12a-6c55-4209-bf2a-2424fe55ecee",
+   "title": "花蝴蝶",
+   "year": "2009",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "b47a3236-ecef-440e-bd15-30fa281c68af",
+     "date": "2009-03-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "5f0d124b-b64b-4308-ae53-7ae41de04f93",
+   "title": "Myself",
+   "year": "2010",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "2272c0a2-f5f0-414f-9ee1-89e8e99da61d",
+     "date": "2010-08-13",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "ab05ff91-ef51-409e-ac6d-ff6130793eea",
+     "date": "2010-10-29",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 21,
+     "disambiguation": "",
+     "extra": [
+      "美人計 Dance With Me Remix",
+      "七上八下 Heart Beating Remix",
+      "娘子漢 Cheerleading Remix",
+      "玩愛之徒 I Know You Remix",
+      "派大星 Don't Stop Remix",
+      "MYSELF 5 in 1 Mashup Remix"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "6de43aa5-5bd2-4d86-a60a-229d1b1c8c43",
+   "title": "MUSE",
+   "year": "2012",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "168b33b1-ad39-40cf-909c-becf82f66398",
+     "date": "2012-09-14",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "00defbf0-48f4-4758-aed0-3d69907db523",
+   "title": "呸",
+   "year": "2015",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "fdb01270-2ad9-4b0c-b5b6-d2c42803e382",
+     "date": "2015-02-06",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 19,
+     "disambiguation": "rePLAY DELUXE INTERNATIONAL EDITION",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "bcc79547-77b5-4237-909f-1e330637fe91",
+   "title": "Ugly Beauty",
+   "year": "2018",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "88b7c44a-9f5b-49cb-85aa-6f26be96c760",
+     "date": "2018-12-26",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "c2a47e06-68f1-4124-874e-305e1d69b4d7",
+   "title": "Pleasure",
+   "year": "2025",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "dc86e53d-cd20-4f0d-8794-2c2510c5cd13",
+     "date": "2025-10-30",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "Type B",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

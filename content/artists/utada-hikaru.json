@@ -1,0 +1,742 @@
+{
+ "slug": "utada-hikaru",
+ "mbid": "b539e453-c4fe-47e3-8a07-8517eac74429",
+ "retrieved": "2026-12-08",
+ "releaseCount": 325,
+ "topSongs": [
+  {
+   "title": "Beautiful World",
+   "records": 6
+  },
+  {
+   "title": "First Love",
+   "records": 5
+  },
+  {
+   "title": "Automatic",
+   "records": 4
+  },
+  {
+   "title": "Fly Me To The Moon (In Other Words) -2007 MIX-",
+   "records": 4
+  },
+  {
+   "title": "Can You Keep A Secret?",
+   "records": 4
+  },
+  {
+   "title": "Letters",
+   "records": 4
+  },
+  {
+   "title": "SAKURAドロップス",
+   "records": 4
+  },
+  {
+   "title": "COLORS",
+   "records": 4
+  },
+  {
+   "title": "Flavor Of Life",
+   "records": 4
+  },
+  {
+   "title": "Prisoner Of Love",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "0e4b20ed-e887-4a30-98bd-ae914c7c43b3",
+     "rgTitle": "SCIENCE FICTION",
+     "releaseId": "788c1d1d-01c7-4943-ab7c-8e8f680b84e3",
+     "date": "2024-04-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Beautiful World",
+      "First Love",
+      "Automatic",
+      "Can You Keep A Secret?",
+      "Letters",
+      "SAKURAドロップス",
+      "COLORS",
+      "Flavor Of Life",
+      "Prisoner Of Love"
+     ]
+    },
+    {
+     "rgId": "b9823f5a-c4ae-3883-b895-58501146607f",
+     "rgTitle": "HEART STATION",
+     "releaseId": "5f7b8934-11fa-4d56-b9d0-fcada3d4915a",
+     "date": "2022-04-27",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Beautiful World",
+      "Fly Me To The Moon (In Other Words) -2007 MIX-",
+      "Flavor Of Life",
+      "Prisoner Of Love"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "0e4b20ed-e887-4a30-98bd-ae914c7c43b3",
+     "rgTitle": "SCIENCE FICTION",
+     "releaseId": "788c1d1d-01c7-4943-ab7c-8e8f680b84e3",
+     "date": "2024-04-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Beautiful World",
+      "First Love",
+      "Automatic",
+      "Can You Keep A Secret?",
+      "Letters",
+      "SAKURAドロップス",
+      "COLORS",
+      "Flavor Of Life",
+      "Prisoner Of Love"
+     ]
+    },
+    {
+     "rgId": "b9823f5a-c4ae-3883-b895-58501146607f",
+     "rgTitle": "HEART STATION",
+     "releaseId": "5f7b8934-11fa-4d56-b9d0-fcada3d4915a",
+     "date": "2022-04-27",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Beautiful World",
+      "Fly Me To The Moon (In Other Words) -2007 MIX-",
+      "Flavor Of Life",
+      "Prisoner Of Love"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "a166ef97-5540-3faa-b556-c6ecf812faa4",
+   "title": "Precious",
+   "year": "1998",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "8ac83438-a943-4f95-885a-b9148a5e0349",
+     "date": "1998-01-28",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "c60fcd45-9420-30aa-98e5-2bffb894021a",
+   "title": "First Love",
+   "year": "1999",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "4202c672-402d-3629-8078-e51bdaf1b77a",
+     "date": "1999-03-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "473a3b32-58e4-4fe5-91dd-473ce25f0f49",
+     "date": "1999",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "First Love -John Luongo Remix-"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "8071e901-8e7e-4425-8765-0374aa58d1e9",
+     "date": "2014-03",
+     "country": "TW",
+     "formats": [
+      "SHM-CD",
+      "DVD-Video"
+     ],
+     "trackCount": 21,
+     "disambiguation": "15th anniversary edition",
+     "extra": [
+      "Automatic",
+      "今夜Boogie back feat Scha Dara Parr"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "22dba9a7-63f9-4b1f-b99a-4e854fc89887",
+     "date": "2014-03-10",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD-Video",
+      "CD"
+     ],
+     "trackCount": 46,
+     "disambiguation": "15th anniversary deluxe edition",
+     "extra": [
+      "Automatic",
+      "今夜はブギー・バック",
+      "Automatic [TV Mix]",
+      "Movin' on without you [TV Mix]",
+      "In My Room [TV Mix]",
+      "First Love [TV Mix]",
+      "甘いワナ ～Paint It, Black [TV Mix]",
+      "time will tell [TV Mix]",
+      "Never Let Go [TV Mix]",
+      "B&C [TV Mix]",
+      "Another Chance [TV Mix]",
+      "Give Me A Reason [TV Mix]",
+      "Movin' on without you -Tribal Mix-",
+      "time will tell -Dub Mix-",
+      "First Love -John Luongo Remix-",
+      "In My Room -Alternate Version-",
+      "time will tell -English Version-",
+      "CALLING YOU",
+      "言葉にならない気持ち -Demo Version-",
+      "Movin' on without you -Demo Version-",
+      "B&C -Demo Version-",
+      "Another Chance -Demo Version-",
+      "First Love -Demo Version-",
+      "Give Me A Reason -Demo Version-",
+      "Automatic -Demo Version-",
+      "SUKIYAKI (上を向いて歩こう) -Live Version-"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "f09a2d2c-a269-4ab6-8faa-0e00f1c081e1",
+     "date": "2014-03-10",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD-Video"
+     ],
+     "trackCount": 21,
+     "disambiguation": "15th anniversary edition",
+     "extra": [
+      "Automatic",
+      "今夜はブギー・バック"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "810e6127-8517-409f-b9f0-43f35d490d8b",
+     "date": "2022-03-10",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "First Love -John Luongo Remix-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "0f9f92ed-d6fe-3b52-8cdf-262410f6a77a",
+   "title": "Distance",
+   "year": "2001",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "89beaff7-7502-4991-992a-851d2bc9fd16",
+     "date": "2001-03-28",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3a23498b-8279-441f-a480-cf57308d814c",
+     "date": "2022-03-10",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "はやとちり"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "cf2eaaeb-e472-3b2a-a643-a01efd24c4e5",
+   "title": "DEEP RIVER",
+   "year": "2002",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "5c8f87e8-62e7-440d-b23d-a61090b1e3e5",
+     "date": "2002-06-19",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "89846b6b-48a3-4577-b1dd-9bad5d1186bf",
+     "date": "2022-03-10",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "Simple and Clean"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9543516d-fee1-3638-b247-2a05cb5c8381",
+   "title": "Exodus",
+   "year": "2004",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "4132dcb6-2d33-4bf3-bae7-ed5734d57fc8",
+     "date": "2004-09-08",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "9d9e1b2e-6ae5-4ea7-b563-21db6fa4e136",
+     "date": "2005-09-26",
+     "country": "GB",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "You Make Me Want to Be a Man (Bloodshy and Avant mix)",
+      "You Make Me Want to Be a Man (Junior Jack mix)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "c0637731-4b20-4d7e-85d2-587dc1217a26",
+     "date": "2026-06-24",
+     "country": "JP",
+     "formats": [
+      "SHM-CD"
+     ],
+     "trackCount": 26,
+     "disambiguation": "deluxe edition, remastered",
+     "extra": [
+      "Devil Inside (RJD2 remix)",
+      "Devil Inside (The Scumfrog radio edit)",
+      "Exodus ’04 (Double J radio edit)",
+      "Exodus ’04 (Josh Harris’ Elektrik radio)",
+      "Exodus ’04 (Josh Harris vs. The MPC radio)",
+      "Exodus ’04 (Peter Bailey dub)",
+      "Exodus ’04 (JJ Flores extended remix)",
+      "You Make Me Want to Be a Man (radio edit)",
+      "You Make Me Want to Be a Man (Bloodshy and Avant mix)",
+      "You Make Me Want to Be a Man (Junior Jack mix)",
+      "You Make Me Want to Be a Man (Tom Neville mix)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "ec19fe3d-ae17-31b2-8a74-b3daf6d802c2",
+   "title": "ULTRA BLUE",
+   "year": "2006",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "472ca960-0441-470d-b2c9-b68777ec10e6",
+     "date": "2006-06-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3709c033-4828-423c-8f26-480e77f5a38f",
+     "date": "2022-04-27",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "Sanctuary (Opening)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "b9823f5a-c4ae-3883-b895-58501146607f",
+   "title": "HEART STATION",
+   "year": "2008",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "36379a06-b646-4e83-ac12-7a9464fb20ad",
+     "date": "2008-03-19",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "5f7b8934-11fa-4d56-b9d0-fcada3d4915a",
+     "date": "2022-04-27",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "Fly Me To The Moon (In Other Words) -2007 MIX-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "671e04d6-3903-374b-8e48-621383408b6f",
+   "title": "This Is the One",
+   "year": "2009",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "52713037-37fb-4ff6-b08e-6cb59d9e2216",
+     "date": "2009-03-24",
+     "country": "SG",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "38e773b7-b993-4022-b55a-5fff21d527df",
+     "date": "2009-03-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "Come Back to Me (Seamus Haji & Paul Emanuel radio edit)",
+      "Come Back to Me (Quentin Harris radio edit)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "9a8a540d-1957-4b53-9350-7284931c248d",
+     "date": "2009-05-12",
+     "country": "US",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "Simple and Clean",
+      "Sanctuary (Opening)",
+      "Sanctuary (Ending)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "63b2a618-0491-4555-bb65-bc5f4f3e15cc",
+     "date": "2026-06-24",
+     "country": "JP",
+     "formats": [
+      "SHM-CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "deluxe edition, remastered",
+     "extra": [
+      "Come Back to Me (Seamus Haji & Paul Emanuel radio edit)",
+      "Come Back to Me (Quentin Harris radio edit)",
+      "Come Back to Me (Tony Moran & Warren Rigg radio edit)",
+      "Dirty Desire (Mike Rizzo radio edit)",
+      "Dirty Desire (Digital Dog dub)",
+      "Dirty Desire (Razor N’ Guido radio edit)",
+      "Dirty Desire (Mixshow edit)",
+      "Sanctuary (Opening)",
+      "Sanctuary (Ending)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "8e8aead9-812e-4f95-ac65-186cf1b5d465",
+   "title": "Fantôme",
+   "year": "2016",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "1d686624-863f-42f5-b443-05f93eeae7d4",
+     "date": "2016",
+     "country": "TH",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "21b14dac-052f-451e-9071-aaa8e62e4813",
+   "title": "初恋",
+   "year": "2018",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "a24e9f34-d523-4671-8b1f-002c971b67cc",
+     "date": "2018-06-27",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "e9e72dc3-178f-43bc-b8d1-1b6ddfb5fec3",
+   "title": "One Last Kiss",
+   "year": "2021",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "4040eba2-4f0f-44d6-8845-677068ddee9f",
+     "date": "2021-03-10",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 6,
+     "disambiguation": "完全生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "72dd79b7-e110-4f35-96f4-2a5726074e19",
+     "date": "2021-03-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "通常盤初回仕様(紙ジャケット) (first press paper jacket edition)",
+     "extra": [
+      "One Last Kiss (Instrumental)",
+      "Beautiful World (Da Capo Version) (Instrumental)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "bceb21ce-7383-4cc4-81a4-520d95d2beb4",
+     "date": "2021-03-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "通常盤 (normal edition jewel case)",
+     "extra": [
+      "One Last Kiss (Instrumental)",
+      "Beautiful World (Da Capo Version) (Instrumental)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "a6087003-1e4e-4e03-bf97-220bf587d3f2",
+     "date": "2021-04-01",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "初回包裝版",
+     "extra": [
+      "One Last Kiss (Instrumental)",
+      "Beautiful World (Da Capo Version) (Instrumental)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "68cd3faf-6df2-451f-8e19-395269159076",
+   "title": "BADモード",
+   "year": "2022",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "db9773a0-6bf7-4437-96d8-b2edd5b84795",
+     "date": "2022-02-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c67d329e-1626-41c3-8b16-22f08b76d9ae",
+     "date": "2022-02-23",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray",
+      "DVD-Video"
+     ],
+     "trackCount": 50,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "Hotel Lobby",
+      "About Me",
+      "Behind the Scene “Live Sessions from Air Studios”"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

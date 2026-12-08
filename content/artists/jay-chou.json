@@ -1,0 +1,843 @@
+{
+ "slug": "jay-chou",
+ "mbid": "a223958d-5c56-4b2c-a30a-87e357bc121b",
+ "retrieved": "2026-12-08",
+ "releaseCount": 223,
+ "topSongs": [
+  {
+   "title": "簡單愛",
+   "records": 5
+  },
+  {
+   "title": "雙截棍",
+   "records": 5
+  },
+  {
+   "title": "安靜",
+   "records": 4
+  },
+  {
+   "title": "愛在西元前",
+   "records": 4
+  },
+  {
+   "title": "晴天",
+   "records": 4
+  },
+  {
+   "title": "七里香",
+   "records": 4
+  },
+  {
+   "title": "星晴",
+   "records": 3
+  },
+  {
+   "title": "黑色幽默",
+   "records": 3
+  },
+  {
+   "title": "龍捲風",
+   "records": 3
+  },
+  {
+   "title": "你比從前快樂",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "55ffa130-144b-4893-bfb0-616e8af6decd",
+     "rgTitle": "三十而立",
+     "releaseId": "31d2952a-9412-4e57-b049-f13a3ad101bd",
+     "date": "2009-06-02",
+     "country": null,
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "簡單愛",
+      "雙截棍",
+      "安靜",
+      "愛在西元前",
+      "星晴",
+      "黑色幽默",
+      "龍捲風",
+      "你比從前快樂"
+     ]
+    },
+    {
+     "rgId": "02fd87fa-9cb1-428c-bc2d-4012c1635057",
+     "rgTitle": "Carnival",
+     "releaseId": "9adfbc8d-d3ad-4232-b0d1-fbfd2d6441cd",
+     "date": "2024-04-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "簡單愛",
+      "雙截棍",
+      "安靜",
+      "愛在西元前",
+      "晴天",
+      "七里香",
+      "星晴",
+      "龍捲風"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "55ffa130-144b-4893-bfb0-616e8af6decd",
+     "rgTitle": "三十而立",
+     "releaseId": "31d2952a-9412-4e57-b049-f13a3ad101bd",
+     "date": "2009-06-02",
+     "country": null,
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "簡單愛",
+      "雙截棍",
+      "安靜",
+      "愛在西元前",
+      "星晴",
+      "黑色幽默",
+      "龍捲風",
+      "你比從前快樂"
+     ]
+    },
+    {
+     "rgId": "02fd87fa-9cb1-428c-bc2d-4012c1635057",
+     "rgTitle": "Carnival",
+     "releaseId": "9adfbc8d-d3ad-4232-b0d1-fbfd2d6441cd",
+     "date": "2024-04-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "簡單愛",
+      "雙截棍",
+      "安靜",
+      "愛在西元前",
+      "晴天",
+      "七里香",
+      "星晴",
+      "龍捲風"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "877e9870-1b55-3153-8875-139cfe468679",
+   "title": "Jay",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "50cf1798-c0c5-372a-97d7-12c32b648feb",
+     "date": "2000-11-07",
+     "country": "TW",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 9
+  },
+  {
+   "rgId": "732b78cb-9f7d-383d-86cc-5cf7e43c9658",
+   "title": "范特西",
+   "year": "2001",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "288d4c19-514a-4378-a11c-148949af0e87",
+     "date": "2001",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "7e130c78-be86-4d34-a409-5955d63b00d8",
+     "date": "2001",
+     "country": "MY",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "蝸牛",
+      "你比從前快樂",
+      "世界末日"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "5b18fba0-ea52-370d-9e9f-faed9235aaed",
+     "date": "2006-02-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 23,
+     "disambiguation": "",
+     "extra": [
+      "かたつむり",
+      "自由になれたね",
+      "世界の終わり"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "c9c5db10-db59-44b7-af35-7f3675a129a0",
+     "date": "2026-03-25",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD"
+     ],
+     "trackCount": 23,
+     "disambiguation": "2026 Universal Music Japan SHM-CD + DVD reissue",
+     "extra": [
+      "かたつむり",
+      "自由になれたね",
+      "世界の終わり"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "c4671838-90c4-4e86-935b-a3ba0ca7a0f4",
+     "date": null,
+     "country": "CN",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "蜗牛",
+      "你比从前快乐",
+      "世界末日"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "796a921e-9370-3441-a755-f6d9adb2e8dc",
+   "title": "八度空間",
+   "year": "2002",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "58834222-e36a-49fe-b71e-27436faed9ce",
+     "date": "2002-07-19",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b3a5e6cf-3ce3-4877-90ae-4da323062df2",
+     "date": "2002-07-18",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [
+      "半兽人",
+      "半岛铁盒",
+      "暗号",
+      "龙拳",
+      "火车叨位去",
+      "爷爷泡的茶",
+      "回到过去",
+      "米兰的小铁匠",
+      "最后的战役"
+     ],
+     "missing": 10,
+     "standard": false
+    },
+    {
+     "id": "9dcc516a-9356-4298-8e44-1a4a6f0597cc",
+     "date": "2020-11-06",
+     "country": "TW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "ac2b0f62-9139-351c-8639-c5bac2a31a30",
+   "title": "葉惠美",
+   "year": "2003",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "fef45c86-f6f3-3921-ad0e-888046f33f4b",
+     "date": "2003-07-31",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "158f4995-6e9e-38f4-9c4b-dea0b1e1dfa0",
+     "date": "2008-01-23",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "83cde316-5a9c-45d7-b4dc-598f883e6f88",
+     "date": "2020-11-06",
+     "country": "TW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "軌跡",
+      "斷了的弦"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "db677007-6e92-4465-a405-70689e1ff9e2",
+     "date": "2026-03-25",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "2026 Universal Music Japan SHM-CD + DVD reissue",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "f13d05fa-0e8d-3731-be94-2ca5cfaf5dc0",
+   "title": "七里香",
+   "year": "2004",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "34834c20-28cd-4087-91fb-fa365d87dee0",
+     "date": "2004",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 6
+  },
+  {
+   "rgId": "463ffb62-7116-399e-9721-9b46ae412b88",
+   "title": "11月的蕭邦",
+   "year": "2005",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "032eee52-4ce5-49f6-a60e-44b00c778403",
+     "date": "2005-10-31",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c910faa6-224a-3ac9-b600-24e512c1bb8c",
+     "date": "2006-01-18",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "初回生産限定盤",
+     "extra": [
+      "Nocturne/夜曲",
+      "Snow-like Hair/髪如雪",
+      "No Way Out/四面楚歌",
+      "All The Way North/一路向北",
+      "SPECIAL INTERVIEW & MESSAGE"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "92fb768f-f3e0-4303-b0f9-738dbeb26552",
+     "date": "2020-11-06",
+     "country": "TW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "霍元甲"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "6541b55e-58eb-4df1-8c86-1eb1af4aca9d",
+     "date": "2026-03-25",
+     "country": "JP",
+     "formats": [
+      "SHM-CD",
+      "DVD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "2026 Universal Music Japan SHM-CD + DVD reissue",
+     "extra": [
+      "Nocturne/夜曲",
+      "Snow-like Hair/髪如雪",
+      "No Way Out/四面楚歌",
+      "All The Way North/一路向北",
+      "SPECIAL INTERVIEW & MESSAGE"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "bb41418c-24b7-37c2-bfe9-aaf5e571e97b",
+   "title": "依然范特西",
+   "year": "2006",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "c550c56e-b903-39f7-9952-e2c7b8ece465",
+     "date": "2006-10-11",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "a2d2ad17-8af7-4900-8e42-8a5282897481",
+     "date": "2006",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "eb42fdd9-e4c3-41e3-9ca9-42ee1c04b3d5",
+     "date": "2006-09-05",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "JAY偵探密案幕後花絮"
+     ],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "dbdf9f13-93ad-4615-b5a4-1e2c8ea45912",
+     "date": "2020-11-06",
+     "country": "TW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [
+      "黄金甲"
+     ],
+     "missing": 4,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "48ec5f95-6378-3dc1-bab0-d7275124b935",
+   "title": "我很忙",
+   "year": "2007",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "93772f35-6f32-4c08-99b1-992c78ecf50d",
+     "date": "2007-11-02",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1e1b48ef-61ba-477e-8039-dee9c6818fbd",
+     "date": "2007-11-02",
+     "country": "CN",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "精装版",
+     "extra": [
+      "阳光宅男",
+      "距离",
+      "最长的电影"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "63d97a59-0cea-4e91-a339-f144d7665a66",
+     "date": "2020-11-06",
+     "country": "TW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "不能說的秘密",
+      "周大俠"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "277e7c44-0b3b-3349-b280-1ca1b29491d2",
+   "title": "魔杰座",
+   "year": "2008",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "f6ff3c2f-7a64-3a77-aa78-08c71c49e05d",
+     "date": "2008-10-15",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "紙盒珍藏版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "affe3ada-0a7c-4b47-aaad-d8052aac5dd2",
+   "title": "跨時代",
+   "year": "2010",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "3bf689fb-dd71-390c-bcd4-9ff04f928be2",
+     "date": "2010-05-18",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "珍藏紙盒版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "04b4ab34-1d97-47fb-b4c7-7cc99c92c2b1",
+     "date": "2010-05-18",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "87cf88bb-468c-468e-84d2-ce677354894c",
+   "title": "驚嘆號",
+   "year": "2011",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "1a219a82-0b0e-4375-b652-038e81af3eb5",
+     "date": "2011-11-11",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "精裝版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "01385daa-0a2d-462a-bdbb-fe9a320d0f13",
+   "title": "12新作",
+   "year": "2012",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "17868651-5727-4bfc-b945-6b8040cc6403",
+     "date": "2012-12-28",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "精裝版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "160c65d0-5ca3-41a2-a8c8-9b79f0f76e0f",
+     "date": "2012-12-28",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "四季列车",
+      "手语",
+      "公公偏头痛",
+      "比较大的大提琴",
+      "爱你没差",
+      "红尘客栈",
+      "梦想启动",
+      "大笨钟",
+      "哪里都是你",
+      "乌克丽丽"
+     ],
+     "missing": 10,
+     "standard": false
+    },
+    {
+     "id": "c47e9c51-7b9a-4b8f-9cf9-734d497e280d",
+     "date": "2020-11-06",
+     "country": "TW",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "天台的月光"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "cb2c53b8-946d-47a5-b7d4-fc01bb25b9e0",
+   "title": "哎呦，不錯哦",
+   "year": "2014",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "438f81fd-5104-4b16-ac40-bb541ccd88e1",
+     "date": "2014-12-26",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "38b9e328-99b7-4f56-96b4-7096166187c9",
+   "title": "周杰倫的床邊故事",
+   "year": "2016",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "239c2451-cd1d-4232-bf9e-465a88d4f990",
+     "date": "2016-06-24",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "預購精裝版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "50f6ba31-6a1b-408b-8023-237ac5a84abe",
+     "date": "2016",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [
+      "一点点"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "35a0c2e9-5bdb-4418-87b1-8b059958f593",
+   "title": "太陽之子",
+   "year": "2026",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "7001640b-9e06-4cfe-aa92-e2a8b84615cf",
+     "date": "2026-08-05",
+     "country": "JP",
+     "formats": [
+      "SHM-CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "2026 Universal Music Japan SHM-CD / Deluxe Limited Edition",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

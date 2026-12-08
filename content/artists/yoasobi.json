@@ -1,0 +1,282 @@
+{
+ "slug": "yoasobi",
+ "mbid": "df6c619f-4334-43e2-8b6a-4a32af1e4f85",
+ "retrieved": "2026-12-08",
+ "releaseCount": 145,
+ "topSongs": [
+  {
+   "title": "UNDEAD",
+   "records": 4
+  },
+  {
+   "title": "New me",
+   "records": 4
+  },
+  {
+   "title": "PLAYERS",
+   "records": 4
+  },
+  {
+   "title": "Watch me!",
+   "records": 4
+  },
+  {
+   "title": "BABY",
+   "records": 4
+  },
+  {
+   "title": "たぶん",
+   "records": 3
+  },
+  {
+   "title": "怪物",
+   "records": 3
+  },
+  {
+   "title": "優しい彗星",
+   "records": 3
+  },
+  {
+   "title": "ミスター",
+   "records": 3
+  },
+  {
+   "title": "好きだ",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "532ba863-f58e-495e-97d1-dae0304361e2",
+     "rgTitle": "THE BOOK for,",
+     "releaseId": "5bd1f58a-10d6-40a4-9231-0086dab0ab43",
+     "date": "2026-06-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "UNDEAD",
+      "New me",
+      "PLAYERS",
+      "Watch me!",
+      "BABY"
+     ]
+    },
+    {
+     "rgId": "96f4ba04-a052-4a04-ad39-121be2c896fd",
+     "rgTitle": "THE BOOK 2",
+     "releaseId": "aeeda55c-ef3a-459f-9822-4ae65998f49d",
+     "date": "2021-12-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "怪物",
+      "優しい彗星"
+     ]
+    },
+    {
+     "rgId": "6ce0fa70-7a56-4d55-afc4-a89f45e92961",
+     "rgTitle": "はじめての",
+     "releaseId": "2ade6a5c-15ea-43a2-a95e-aad6db7ca42c",
+     "date": "2023-05-10",
+     "country": "JP",
+     "formats": [
+      "8cm CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ミスター",
+      "好きだ"
+     ]
+    },
+    {
+     "rgId": "6ddc7e3d-6fc7-4859-9e35-b666e49b40f5",
+     "rgTitle": "THE BOOK",
+     "releaseId": "d04e089c-c90a-41b5-ba70-f86b340b05b4",
+     "date": "2021-01-06",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "たぶん"
+     ]
+    }
+   ],
+   "totalTracks": 120,
+   "extraTracks": 110,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "532ba863-f58e-495e-97d1-dae0304361e2",
+     "rgTitle": "THE BOOK for,",
+     "releaseId": "5bd1f58a-10d6-40a4-9231-0086dab0ab43",
+     "date": "2026-06-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "UNDEAD",
+      "New me",
+      "PLAYERS",
+      "Watch me!",
+      "BABY"
+     ]
+    },
+    {
+     "rgId": "96f4ba04-a052-4a04-ad39-121be2c896fd",
+     "rgTitle": "THE BOOK 2",
+     "releaseId": "aeeda55c-ef3a-459f-9822-4ae65998f49d",
+     "date": "2021-12-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "怪物",
+      "優しい彗星"
+     ]
+    },
+    {
+     "rgId": "6ce0fa70-7a56-4d55-afc4-a89f45e92961",
+     "rgTitle": "はじめての",
+     "releaseId": "2ade6a5c-15ea-43a2-a95e-aad6db7ca42c",
+     "date": "2023-05-10",
+     "country": "JP",
+     "formats": [
+      "8cm CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ミスター",
+      "好きだ"
+     ]
+    },
+    {
+     "rgId": "6ddc7e3d-6fc7-4859-9e35-b666e49b40f5",
+     "rgTitle": "THE BOOK",
+     "releaseId": "d04e089c-c90a-41b5-ba70-f86b340b05b4",
+     "date": "2021-01-06",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "たぶん"
+     ]
+    }
+   ],
+   "totalTracks": 120,
+   "extraTracks": 110,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "6ddc7e3d-6fc7-4859-9e35-b666e49b40f5",
+   "title": "THE BOOK",
+   "year": "2021",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "d04e089c-c90a-41b5-ba70-f86b340b05b4",
+     "date": "2021-01-06",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "96f4ba04-a052-4a04-ad39-121be2c896fd",
+   "title": "THE BOOK 2",
+   "year": "2021",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "aeeda55c-ef3a-459f-9822-4ae65998f49d",
+     "date": "2021-12-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "完全生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "763ff344-f4ea-4bf9-9429-930ca03fddb9",
+   "title": "THE BOOK 3",
+   "year": "2023",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "37e42e02-9eb9-41fd-b962-427cd8b30265",
+     "date": "2023-10-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "532ba863-f58e-495e-97d1-dae0304361e2",
+   "title": "THE BOOK for,",
+   "year": "2026",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "5bd1f58a-10d6-40a4-9231-0086dab0ab43",
+     "date": "2026-06-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "完全生産限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 4
+  }
+ ]
+}

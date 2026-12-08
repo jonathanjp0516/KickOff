@@ -1,0 +1,637 @@
+{
+ "slug": "mr-children",
+ "mbid": "27f0af0e-4d1f-4808-a58b-090e400dcc43",
+ "retrieved": "2026-12-08",
+ "releaseCount": 112,
+ "topSongs": [
+  {
+   "title": "君がいた夏",
+   "records": 4
+  },
+  {
+   "title": "抱きしめたい",
+   "records": 4
+  },
+  {
+   "title": "Replay",
+   "records": 4
+  },
+  {
+   "title": "CROSS ROAD",
+   "records": 4
+  },
+  {
+   "title": "innocent world",
+   "records": 4
+  },
+  {
+   "title": "everybody goes -秩序のない現代にドロップキック-",
+   "records": 4
+  },
+  {
+   "title": "【es】 〜Theme of es〜",
+   "records": 4
+  },
+  {
+   "title": "シーソーゲーム 〜勇敢な恋の歌〜",
+   "records": 4
+  },
+  {
+   "title": "名もなき詩",
+   "records": 4
+  },
+  {
+   "title": "花 -Mémento‐Mori-",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "c5ea3f88-6466-3332-9038-bafe92e0d9d2",
+     "rgTitle": "Mr.Children 1992-1995",
+     "releaseId": "c50331f5-a54d-4d89-bcdc-4143596fba7e",
+     "date": "2001-07-11",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "君がいた夏",
+      "抱きしめたい",
+      "Replay",
+      "CROSS ROAD",
+      "innocent world",
+      "everybody goes -秩序のない現代にドロップキック-",
+      "【es】 〜Theme of es〜",
+      "シーソーゲーム 〜勇敢な恋の歌〜"
+     ]
+    },
+    {
+     "rgId": "72d54885-786b-39d4-975e-e77d0bfa4a92",
+     "rgTitle": "深海",
+     "releaseId": "b3227bdf-8ea4-42d8-b52f-efabafa9722c",
+     "date": "1996-06-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "名もなき詩",
+      "花 -Mémento‐Mori-"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "c5ea3f88-6466-3332-9038-bafe92e0d9d2",
+     "rgTitle": "Mr.Children 1992-1995",
+     "releaseId": "c50331f5-a54d-4d89-bcdc-4143596fba7e",
+     "date": "2001-07-11",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "君がいた夏",
+      "抱きしめたい",
+      "Replay",
+      "CROSS ROAD",
+      "innocent world",
+      "everybody goes -秩序のない現代にドロップキック-",
+      "【es】 〜Theme of es〜",
+      "シーソーゲーム 〜勇敢な恋の歌〜"
+     ]
+    },
+    {
+     "rgId": "72d54885-786b-39d4-975e-e77d0bfa4a92",
+     "rgTitle": "深海",
+     "releaseId": "b3227bdf-8ea4-42d8-b52f-efabafa9722c",
+     "date": "1996-06-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "名もなき詩",
+      "花 -Mémento‐Mori-"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "ed1bdfe3-2a7a-32ef-b357-a6a8702781e7",
+   "title": "Everything",
+   "year": "1992",
+   "standardTracks": 7,
+   "editions": [
+    {
+     "id": "d349dcbb-1ee1-429d-8357-fc1806512e31",
+     "date": "1992-05-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "2a1aa633-9471-3f7a-b519-e863d82adcb7",
+   "title": "Kind of Love",
+   "year": "1992",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "e9a35d23-f744-4fc8-a8a3-e533ff5de2a3",
+     "date": "1992-12-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "825f6de1-b82b-3771-addd-a6ff71870999",
+   "title": "Versus",
+   "year": "1993",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "cdf3d0e0-adba-4578-b4c3-25d6bf81fa03",
+     "date": "1993-09-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "52002d2f-3bc2-3f3a-ac41-ef23e2545755",
+   "title": "Atomic Heart",
+   "year": "1994",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "f5d350eb-e387-4383-98cb-12f36ded5539",
+     "date": "1994-09-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "72d54885-786b-39d4-975e-e77d0bfa4a92",
+   "title": "深海",
+   "year": "1996",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "b3227bdf-8ea4-42d8-b52f-efabafa9722c",
+     "date": "1996-06-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "8778eb61-4672-3fac-b9fd-c66f62f8f25c",
+   "title": "BOLERO",
+   "year": "1997",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "ef108176-173f-43a5-ba9c-53ac945a1964",
+     "date": "1997",
+     "country": "HK",
+     "formats": [
+      "HDCD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "fdd0633d-3895-39fa-855b-6242f9e5b188",
+   "title": "DISCOVERY",
+   "year": "1999",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "66b14741-67b6-43ee-b81e-ef231b2f21eb",
+     "date": "1999-02-03",
+     "country": "JP",
+     "formats": [
+      "HDCD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "1501377d-1260-3db3-b9a4-630b6b746add",
+   "title": "Q",
+   "year": "2000",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "41b54e54-9abb-46a0-917a-47cea51d6561",
+     "date": "2000-09-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "f9e6a312-2dbe-36e3-a3c4-7f71be334abb",
+   "title": "It's a wonderful world",
+   "year": "2002",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "c3a082d8-c304-4c69-8d5c-b75f953c8ff0",
+     "date": "2002-05-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "dadadf82-19a3-344b-9fda-af284de93035",
+   "title": "シフクノオト",
+   "year": "2004",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "db0c9119-0589-46de-b847-bf41b2431976",
+     "date": "2004-04-07",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "642ff0d0-c589-3636-a161-e54b799c49f5",
+   "title": "I♥U",
+   "year": "2005",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "96470180-277a-4b0c-a75c-19963f34d4c9",
+     "date": "2005-09-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "dca0c7bd-0005-3c95-a5b9-b9d87b5c9789",
+   "title": "HOME",
+   "year": "2007",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "30ccc8ca-8719-4522-844d-dd049830968f",
+     "date": "2007-03-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "d79b1c03-f76b-3d82-974e-92f517292a34",
+   "title": "SUPERMARKET FANTASY",
+   "year": "2008",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "8ed77868-7a11-4371-8242-6e6fc390de2b",
+     "date": "2008-12-10",
+     "country": "AF",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "7374dcca-4db6-48d4-946c-ff8f7ea1e2d1",
+   "title": "SENSE",
+   "year": "2010",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "b2d89432-6d73-45be-ae3e-18211096ae2f",
+     "date": "2010-12-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "c9001213-ea98-4c00-b29e-7d1872e2187a",
+   "title": "[(an imitation) blood orange]",
+   "year": "2012",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "9fda6eec-9eec-4ade-96b5-c9f293602669",
+     "date": "2012-11-28",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "d4a13892-f5c3-428e-b2d6-4f625a00adbe",
+   "title": "REFLECTION",
+   "year": "2015",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "1de64384-6421-4150-a9d6-ca06becee1ba",
+     "date": "2015-06-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "842dd1c3-7421-4960-8e6c-b76e2c5a0e66",
+     "date": "2015-06-04",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 15,
+     "disambiguation": "初回盤",
+     "extra": [
+      "RECORDING of REFLECTION {Drip} & {Naked}"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "a4dffe2b-cffc-4ef7-8931-a22ca253aa0e",
+     "date": "2015-06-04",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 38,
+     "disambiguation": "完全限定生産盤",
+     "extra": [
+      "I Can Make It",
+      "ROLLIN’ROLLING〜一見は百聞に如かず",
+      "放たれる",
+      "街の風景",
+      "運命",
+      "You make me happy",
+      "Jewelry",
+      "遠くへと",
+      "I wanna be there",
+      "RECORDING of REFLECTION {Drip} & {Naked}"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "0d307cef-2dcf-4dd3-95cd-914ae809e0b2",
+   "title": "重力と呼吸",
+   "year": "2018",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "1c8b450a-6006-43c8-8b29-613faba505d5",
+     "date": "2018-10-03",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "05778e1f-0214-457a-999e-120adea5a020",
+   "title": "SOUNDTRACKS",
+   "year": "2020",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "80a4c90e-69e9-4e04-b0a5-24e952313ec4",
+     "date": "2020-12-02",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 20,
+     "disambiguation": "初回限定盤B",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "30495c58-9443-49cc-9e36-84eea5e88680",
+     "date": "2020-12-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 6,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "2040453e-ba32-4312-bf7e-038141187d0f",
+   "title": "miss you",
+   "year": "2023",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "39d6e110-bddb-4d72-9a4b-dbec2cec0b91",
+     "date": "2023-10-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "完全生産限定盤 (LIMITED BOX仕様)",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "7ff6384c-c559-4514-8258-5c2c773b0c75",
+   "title": "産声",
+   "year": "2026",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "377b4e0d-85e3-4297-9d3a-77d76b841ca2",
+     "date": "2026-03-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

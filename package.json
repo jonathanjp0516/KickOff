@@ -14,7 +14,8 @@
     "cli": "tsx scripts/cli.ts",
     "spike:refresh": "tsx scripts/spike.ts --refresh",
     "check": "npm run typecheck && npm test",
-    "images": "tsx scripts/og/build-images.ts"
+    "images": "tsx scripts/og/build-images.ts",
+    "content": "tsx scripts/content/collect.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261119.1",

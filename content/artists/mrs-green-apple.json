@@ -1,0 +1,371 @@
+{
+ "slug": "mrs-green-apple",
+ "mbid": "9ce674b7-5180-41f7-9ac2-95dc0d8a0ed2",
+ "retrieved": "2026-12-08",
+ "releaseCount": 129,
+ "topSongs": [
+  {
+   "title": "StaRt",
+   "records": 4
+  },
+  {
+   "title": "Speaking",
+   "records": 4
+  },
+  {
+   "title": "サママ・フェスティバル!",
+   "records": 4
+  },
+  {
+   "title": "藍",
+   "records": 3
+  },
+  {
+   "title": "我逢人",
+   "records": 3
+  },
+  {
+   "title": "In the Morning",
+   "records": 3
+  },
+  {
+   "title": "鯨の唄",
+   "records": 3
+  },
+  {
+   "title": "どこかで日は昇る",
+   "records": 3
+  },
+  {
+   "title": "WanteD! WanteD!",
+   "records": 3
+  },
+  {
+   "title": "Love me, Love you",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "d4ff700a-2ce6-44a9-b628-2d48d6b6d2e9",
+     "rgTitle": "5",
+     "releaseId": "f26f5dcf-21b6-440e-826a-71d9f39cf14c",
+     "date": "2020-07-08",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "StaRt",
+      "Speaking",
+      "サママ・フェスティバル!",
+      "藍",
+      "我逢人",
+      "In the Morning",
+      "鯨の唄",
+      "どこかで日は昇る",
+      "WanteD! WanteD!",
+      "Love me, Love you"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "d4ff700a-2ce6-44a9-b628-2d48d6b6d2e9",
+     "rgTitle": "5",
+     "releaseId": "f26f5dcf-21b6-440e-826a-71d9f39cf14c",
+     "date": "2020-07-08",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "StaRt",
+      "Speaking",
+      "サママ・フェスティバル!",
+      "藍",
+      "我逢人",
+      "In the Morning",
+      "鯨の唄",
+      "どこかで日は昇る",
+      "WanteD! WanteD!",
+      "Love me, Love you"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "bc48f928-f359-4a14-95f5-0ab7ff7a6039",
+   "title": "Introduction",
+   "year": "2014",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "317e18f6-b378-4d51-a044-f1c053f34e87",
+     "date": "2014-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "2ff6225c-a885-4435-be5d-599fe767c0a8",
+   "title": "Progressive",
+   "year": "2015",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "38c6bd1a-03d9-442a-b501-aa9c6dc06926",
+     "date": "2015-02-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "ac74abe3-dd8e-41b3-9d48-487a8ecd493b",
+   "title": "Variety",
+   "year": "2015",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "db94c3d8-4256-4b1f-b4cd-52599d2e933b",
+     "date": "2015-07-08",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "fa8b4100-c899-4738-af3c-35f42d1f6f6a",
+   "title": "TWELVE",
+   "year": "2016",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "aee17129-c737-4710-ac7f-bddb9cdd3bb2",
+     "date": "2016-01-13",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "dd36e515-cbb8-4c2e-abe0-29a566a80b37",
+   "title": "Mrs. GREEN APPLE",
+   "year": "2017",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "7f244586-74fe-4814-8c33-0b346526c93a",
+     "date": "2017-01-11",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "23c82f32-b7fe-4a29-8f25-feced8168201",
+   "title": "ENSEMBLE",
+   "year": "2018",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "44e96e86-b347-497b-a679-154b5e08ffac",
+     "date": "2018-04-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "05f49f0e-c2de-47a5-ad5c-b7e75ffed96b",
+   "title": "Attitude",
+   "year": "2019",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "34689ea2-7f2d-431d-92b7-b50347e670be",
+     "date": "2019-10-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "05b6ee03-78f4-426c-84ff-a0c4f47e7fc1",
+   "title": "Unity",
+   "year": "2022",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "a04d10a8-c166-40d7-af6e-760d651181dc",
+     "date": "2022-07-08",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "abada172-f7e0-4069-984b-0c870ec4aafb",
+     "date": "2022-07-08",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 8,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "ニュー・マイ・ノーマル Music Video(Album Edition)",
+      "Documentary -- The Beginning of Phase-2"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "ce88fb16-cd3a-469c-a0eb-fdf42bda6cb2",
+   "title": "ANTENNA",
+   "year": "2023",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "6791542a-932e-478b-92c4-ab2b4b41b7ca",
+     "date": "2023-07-05",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 14,
+     "disambiguation": "初回限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "27c08d6d-d087-46b0-97aa-12add3dcf1aa",
+     "date": "2023-07-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "2ecfc609-f42d-46db-80f6-685201188e57",
+   "title": "POPS",
+   "year": "2026",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "4460c0aa-df3f-4276-b5f9-97e30e6301d8",
+     "date": "2026-09-30",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

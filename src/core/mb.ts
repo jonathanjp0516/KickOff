@@ -140,6 +140,19 @@ export function pruneArtist(a: MbArtist): MbArtist {
   };
 }
 
+/** All official releases credited to an artist, with tracklists (MusicBrainz returns ~25–100 per page). */
+export function releaseBrowseUrl(artistId: string, offset: number): string {
+  if (!isMbid(artistId)) throw new Error("invalid artist id");
+  const p = new URLSearchParams({ artist: artistId, status: "official", inc: "recordings release-groups media", limit: "100", offset: String(offset), fmt: "json" });
+  return `${MB_BASE}/release?${p}`;
+}
+
+export interface MbReleaseBrowse {
+  "release-count": number;
+  "release-offset": number;
+  releases: MbRelease[];
+}
+
 export function releaseLookupUrl(id: string): string {
   if (!isMbid(id)) throw new Error("invalid release id");
   return `${MB_BASE}/release/${id}?inc=recordings+artist-credits+release-groups&fmt=json`;

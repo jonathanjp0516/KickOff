@@ -36,6 +36,18 @@ Pages exist in English (`/`), Traditional Chinese (`/zh-TW/`) and Japanese (`/ja
 - **Donation button**: set `DONATION.url` and `DONATION.platform` in `src/i18n/site.ts`. While `url` is empty, the block is not rendered. It's a compact row above the footer: a joke label (`donate.joke1`–`joke4`, picked at random on each load), the platform name, and a one-line note that it's a tip, not a purchase, which unlocks nothing and never affects results. It's a plain link with no third-party script.
 - **robots.txt**: Cloudflare prepends its own AI "content signals" comments to `robots.txt`; that's expected.
 
+## Artist guide pages
+
+`<lang>/artist/<slug>/` pages (plus the `<lang>/artists/` index and links on the home page) are rendered at build time from `content/artists/<slug>.json`. That data is committed, so builds never call MusicBrainz.
+
+- **Refresh the data** (every month or two): `npm run content`. It browses each artist's official releases at about 1 request every 1.5 s and caches the pages in `.cache/mb-browse/`, so a rerun only fetches what's missing. Delete the cache to force fresh data. A full run for 28 artists takes about 15 minutes.
+- **Add an artist**: run `npx tsx scripts/content/resolve-artists.ts "<name>"` and check the candidates by hand, because the top hit can be the wrong artist (e.g. "LiSA" returns Lisa Stansfield). Add an entry to `src/content/artists.ts` with the MBID, the MusicBrainz name and the name readers search for in each language. Then run `npm run content -- <slug>`.
+- **What a page shows**:
+  - the 10 songs on the most of the artist's own release groups, counting studio versions only;
+  - buying plans for those songs over physical albums and EPs, using the tool's planner;
+  - for each studio album with at least 6 tracks, its physical audio editions compared with the most common tracklist.
+- Pages state that "most-released" is a rough sign of popularity, not sales.
+
 ## Deploy and rollback
 
 ```bash

@@ -7,6 +7,7 @@ Enter songs you like and find the **physical albums** (CDs, vinyl, compilations 
 - In English, 繁體中文 and 日本語 (`/`, `/zh-TW/`, `/ja/`).
 - Input: paste, type, CSV, or Spotify's official "Download your data" ZIP (read in the browser).
 - Share links: the list travels in the link's `#fragment`, never stored on the server.
+- Artist guides (`/artist/<slug>/`): which records hold an artist's best-known songs and how album editions differ.
 - No accounts, cookies, analytics or trackers. Your list is processed in your browser.
 - Real data only: every result links to its MusicBrainz release and release group.
 - Live, remix, karaoke, demo and re-recorded versions are never treated as the studio original. Uncertain matches are marked and explained.
@@ -35,6 +36,8 @@ src/core/      matching engine (pure TS, runs in the browser and Node)
   parse.ts       paste / CSV / manual input; InputProvider for future imports
   mb.ts          MusicBrainz query building + response pruning
 src/worker/    Cloudflare Worker: /api routes, cache, MbGate Durable Object
+src/content/   artist-guide analysis and the list of guide artists
+content/       committed guide data (npm run content)
 src/i18n/      en / zh-TW / ja dictionaries, formatting, site settings (URL, donation link)
 src/client/    browser UI (no framework)
 site/          page template; `npm run build` renders one page per language

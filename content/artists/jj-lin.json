@@ -1,0 +1,645 @@
+{
+ "slug": "jj-lin",
+ "mbid": "e5d8c705-8ea4-4820-b11d-fbf580d85ce4",
+ "retrieved": "2026-12-08",
+ "releaseCount": 139,
+ "topSongs": [
+  {
+   "title": "江南",
+   "records": 5
+  },
+  {
+   "title": "一千年以後",
+   "records": 5
+  },
+  {
+   "title": "就是我",
+   "records": 4
+  },
+  {
+   "title": "翅膀",
+   "records": 4
+  },
+  {
+   "title": "子彈列車",
+   "records": 4
+  },
+  {
+   "title": "第二天堂",
+   "records": 4
+  },
+  {
+   "title": "豆漿油條",
+   "records": 4
+  },
+  {
+   "title": "木乃伊",
+   "records": 4
+  },
+  {
+   "title": "簡簡單單",
+   "records": 4
+  },
+  {
+   "title": "編號89757",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "e4940e49-86a7-41ff-91be-deea543b132e",
+     "rgTitle": "音乐进化全过程",
+     "releaseId": "34f8301b-30b6-49a1-be07-72cd8ed9adfe",
+     "date": "2007-01-24",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "江南",
+      "一千年以後",
+      "就是我",
+      "翅膀",
+      "子彈列車",
+      "第二天堂",
+      "豆漿油條",
+      "木乃伊",
+      "簡簡單單",
+      "編號89757"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "e4940e49-86a7-41ff-91be-deea543b132e",
+     "rgTitle": "音乐进化全过程",
+     "releaseId": "34f8301b-30b6-49a1-be07-72cd8ed9adfe",
+     "date": "2007-01-24",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "江南",
+      "一千年以後",
+      "就是我",
+      "翅膀",
+      "子彈列車",
+      "第二天堂",
+      "豆漿油條",
+      "木乃伊",
+      "簡簡單單",
+      "編號89757"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "2dfbbd0f-b058-375f-b0eb-4324cb97147b",
+   "title": "樂行者",
+   "year": "2003",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "fdc336f0-644a-4571-88f5-2ca94a2e4742",
+     "date": "2003-04-10",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "5d098f9b-9f0c-3ca0-89aa-dfdecf551a4d",
+   "title": "第二天堂",
+   "year": "2004",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "15e3fdd8-b6bc-47a2-9871-3c82adbf57b6",
+     "date": "2004-06-04",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "精裝限量版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "2c46f03f-7b5b-41df-b1d2-ea5676324929",
+     "date": "2004-06-04",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "一开始"
+     ],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "492c0bca-6d72-37cf-86f5-7dafedc54d91",
+   "title": "編號89757",
+   "year": "2005",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "8b42fc28-6e91-4905-af4c-87fc9ebf1572",
+     "date": "2005-04-01",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "04a2af45-084a-3553-9e02-f0744a73872d",
+   "title": "曹操",
+   "year": "2006",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "a079160e-cd62-44d5-a75a-628bf7ed6bc4",
+     "date": "2006-02-17",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1e6897fc-1a2c-4e98-9865-fe1e10bc99c8",
+     "date": "2006-02-17",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "d5c78970-1658-4952-b03a-103e66a02a33",
+     "date": "2006-02-17",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "流行主教"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "51fce6ba-00f3-317b-be7c-4ba6e439e08c",
+   "title": "西界",
+   "year": "2007",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "5f443066-de7c-41af-9283-2661ac773321",
+     "date": "2007-06-29",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "e7d55782-0262-4527-88ad-7525308d5d4d",
+     "date": "2007-06-29",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "無聊",
+      "單挑"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "3b22f81d-f17d-41c3-850a-1e9c1ce765fa",
+     "date": "2007-10-30",
+     "country": "CN",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [
+      "无聊",
+      "江南（粤语版）",
+      "KO",
+      "大男人小女孩",
+      "JJ林俊杰《西界》影音全纪录",
+      "JJ林俊杰《西界》内地行影像全纪录"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "18893f84-cee6-35fa-82be-f908ed81f2e2",
+   "title": "JJ陸",
+   "year": "2008",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "e48601d4-4be8-4fbd-9f28-a7071ce3d182",
+     "date": "2008-10",
+     "country": "SG",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "7b278cdf-3c26-4087-bee9-55d92b53dd56",
+   "title": "100天",
+   "year": "2009",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "b7b08c20-ec63-4b2f-99e9-ff367655b63e",
+     "date": "2009-12-18",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "c4ddcf74-6552-4d81-b19b-d03dbc6a98c1",
+   "title": "她說",
+   "year": "2010",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "d1e06dfb-eda0-4d4b-961c-09ca60895a8e",
+     "date": "2010-12-08",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "516a8f88-46e8-44d3-a382-2bab64a6495f",
+     "date": "2010-12-16",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "真材實料的我"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "568a38ad-f48f-4426-8e7d-26631b11dc59",
+     "date": "2011-01-21",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "私密特典影音珍藏版",
+     "extra": [
+      "她說音樂電影完整版",
+      "她說音樂電影拍攝花絮",
+      "她說音樂電影首映花絮",
+      "她說平面視覺拍攝花絮"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "db16e474-6a4c-4999-b72f-eb87f8c994a8",
+   "title": "学不会",
+   "year": "2011",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "8d455631-4366-45cb-ad10-c414b1ee0d61",
+     "date": "2011-12-30",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "7f1cd3ad-be92-43dc-8879-ad30107263fe",
+     "date": "2012-04-14",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 21,
+     "disambiguation": "one+one 情人節限定版",
+     "extra": [
+      "學不會",
+      "故事細膩",
+      "那些你很冒險的夢",
+      "靈魂的共鳴",
+      "Making of Lost N Found: 謬思之都捷克",
+      "Making of Lost N Found: Bonus Track天堂國度瑞士"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "ba8cde9b-466c-45f2-a3a9-701a08ea4b04",
+   "title": "因你 而在 (Stories Untold)",
+   "year": "2013",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "21dc6e63-97a3-42ea-98bc-155a7b2a228a",
+     "date": "2013-03-13",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "音樂十光寫真版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "2d09954a-c960-415c-9cf6-a259a3bbba31",
+   "title": "Genesis",
+   "year": "2014",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "fff3c1b9-7173-4dcd-9f09-a1b6efa6ff07",
+     "date": "2014-12-27",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "d05ecd2a-9d21-4d2f-9cd3-76b7cd0b2289",
+     "date": "2015-01-30",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "迴",
+      "新地球",
+      "水仙",
+      "浪漫血液",
+      "黑鍵",
+      "手心的薔薇",
+      "可惜沒如果",
+      "愛的鼓勵",
+      "茉莉雨",
+      "生生",
+      "Checkmate 鄭容和with林俊傑",
+      "Lamando (上海大眾汽車 凌渡特別誠獻)"
+     ],
+     "missing": 10,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "76e4c992-f974-4183-8244-34a83b6b70dd",
+   "title": "和自己對話 From M.E. To Myself",
+   "year": "2015",
+   "standardTracks": 19,
+   "editions": [
+    {
+     "id": "1618a8ea-4aaa-450d-b44c-5bcc8ef47627",
+     "date": "2015-12-25",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "707d4446-f7a5-43c7-808c-29691c90c234",
+     "date": "2015-12-25",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "1c040b01-6e4b-41d3-9a0a-b2ae745f0887",
+   "title": "偉大的渺小",
+   "year": "2017",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "19725867-6c7f-412a-aa5f-672d73d982a5",
+     "date": "2017-12-28",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "0fa32f8a-106e-4c48-a32b-346d06bbe866",
+   "title": "幸存者 · 如你",
+   "year": "2020",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "f57f191a-5276-4846-a40f-5347916bc397",
+     "date": "2020-10-20",
+     "country": "XW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "f4cade00-75bd-4ff8-813b-d3751e9e07e9",
+   "title": "重拾_快樂",
+   "year": "2023",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "17bbb77d-ff4f-4588-9bbc-016591e8c8ad",
+     "date": "2023-04-21",
+     "country": null,
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b91065cd-a250-4d58-8b38-9c1045b46f77",
+     "date": "2023-04-21",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "",
+     "extra": [
+      "夢不凌亂",
+      "謝幕",
+      "一時的選擇",
+      "裹着心的光",
+      "无拘",
+      "那些你很冒险的梦 (JJ20版)",
+      "一定会",
+      "过",
+      "Hello",
+      "At Least I Had You",
+      "After the Rain"
+     ],
+     "missing": 3,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

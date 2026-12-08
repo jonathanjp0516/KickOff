@@ -1,0 +1,326 @@
+{
+ "slug": "official-hige-dandism",
+ "mbid": "6dddd7a2-5583-49d0-a8b2-9ee46d04f27e",
+ "retrieved": "2026-12-08",
+ "releaseCount": 86,
+ "topSongs": [
+  {
+   "title": "FIRE GROUND",
+   "records": 5
+  },
+  {
+   "title": "Tell Me Baby",
+   "records": 4
+  },
+  {
+   "title": "ノーダウト",
+   "records": 4
+  },
+  {
+   "title": "Stand By You",
+   "records": 4
+  },
+  {
+   "title": "Pretender",
+   "records": 4
+  },
+  {
+   "title": "宿命",
+   "records": 4
+  },
+  {
+   "title": "I LOVE...",
+   "records": 4
+  },
+  {
+   "title": "パラボラ",
+   "records": 4
+  },
+  {
+   "title": "Laughter",
+   "records": 4
+  },
+  {
+   "title": "HELLO",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
+     "rgTitle": "ミックスナッツ EP",
+     "releaseId": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "FIRE GROUND",
+      "Stand By You",
+      "Pretender",
+      "宿命",
+      "I LOVE...",
+      "HELLO"
+     ]
+    },
+    {
+     "rgId": "b5a43589-11e4-4d10-97c5-7e715a08cae9",
+     "rgTitle": "Stand by You EP",
+     "releaseId": "5835ff9d-3406-4405-a36e-1ea513d762e0",
+     "date": "2018-10-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "FIRE GROUND",
+      "Tell Me Baby",
+      "ノーダウト",
+      "Stand By You"
+     ]
+    },
+    {
+     "rgId": "dc593316-6b5b-4133-940e-f3b0258311e4",
+     "rgTitle": "Editorial",
+     "releaseId": "14198ea2-deb6-49c3-b75a-6f1271e89dd7",
+     "date": "2021-08-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "I LOVE...",
+      "パラボラ",
+      "Laughter",
+      "HELLO"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 80,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
+     "rgTitle": "ミックスナッツ EP",
+     "releaseId": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "FIRE GROUND",
+      "Stand By You",
+      "Pretender",
+      "宿命",
+      "I LOVE...",
+      "HELLO"
+     ]
+    },
+    {
+     "rgId": "b5a43589-11e4-4d10-97c5-7e715a08cae9",
+     "rgTitle": "Stand by You EP",
+     "releaseId": "5835ff9d-3406-4405-a36e-1ea513d762e0",
+     "date": "2018-10-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "FIRE GROUND",
+      "Tell Me Baby",
+      "ノーダウト",
+      "Stand By You"
+     ]
+    },
+    {
+     "rgId": "dc593316-6b5b-4133-940e-f3b0258311e4",
+     "rgTitle": "Editorial",
+     "releaseId": "14198ea2-deb6-49c3-b75a-6f1271e89dd7",
+     "date": "2021-08-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "I LOVE...",
+      "パラボラ",
+      "Laughter",
+      "HELLO"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 80,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "75136026-0adc-49c4-897b-9f3e66df9e26",
+   "title": "What's Going On?",
+   "year": "2016",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "b6cee688-c489-46f3-88f5-e484c3634f7c",
+     "date": "2016-11-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "初回限定「鷹の爪」盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "b8fed567-7c5d-48b4-8611-356492c2848f",
+   "title": "エスカパレード",
+   "year": "2018",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "caf4b014-1133-4548-b13f-e1d4bf86582e",
+     "date": "2018-04-11",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "14f24696-10f4-4584-a426-1f66a2650cf8",
+   "title": "Traveler",
+   "year": "2019",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "5d8559e0-6348-4368-8734-0e051e48d43a",
+     "date": "2019-10-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "dc593316-6b5b-4133-940e-f3b0258311e4",
+   "title": "Editorial",
+   "year": "2021",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "14198ea2-deb6-49c3-b75a-6f1271e89dd7",
+     "date": "2021-08-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "CD only",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "76f3b4f4-6558-4b81-86d5-e73364f54d7b",
+   "title": "ミックスナッツ EP",
+   "year": "2022",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "8cb10ef6-e15f-4842-aba1-f799a27d9b44",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "7e6a0cf0-8099-4f1d-8e9f-60b95a56f051",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 4,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 10,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "8c6c92f6-1ef5-4467-af53-39860af94615",
+   "title": "Rejoice",
+   "year": "2024",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "ba54045f-7772-492f-a6c8-e235665507f5",
+     "date": "2024-07-31",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "CD+Blu-ray",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}

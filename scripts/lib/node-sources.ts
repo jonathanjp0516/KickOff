@@ -23,9 +23,9 @@ export class DirStore implements KvStore {
   }
 }
 
-/** Live MusicBrainz at <=1 request / 1.1 s, cached into `dir`. */
-export function liveCachedSource(dir: string) {
-  const direct = new DirectMbSource({ userAgent: USER_AGENT, pacer: new Pacer(1100) });
+/** Live MusicBrainz at <=1 request / `intervalMs`, cached into `dir`. */
+export function liveCachedSource(dir: string, o: { intervalMs?: number; maxRetries?: number } = {}) {
+  const direct = new DirectMbSource({ userAgent: USER_AGENT, pacer: new Pacer(o.intervalMs ?? 1100), maxRetries: o.maxRetries ?? 3 });
   return new CachingSource(new DirStore(dir), direct);
 }
 

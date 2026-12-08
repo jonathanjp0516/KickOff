@@ -1,0 +1,574 @@
+{
+ "slug": "mayday",
+ "mbid": "e73ed332-bbde-4d69-87a9-250627ae0e29",
+ "retrieved": "2026-12-08",
+ "releaseCount": 71,
+ "topSongs": [
+  {
+   "title": "擁抱",
+   "records": 5
+  },
+  {
+   "title": "生命有一種絕對",
+   "records": 5
+  },
+  {
+   "title": "瘋狂世界",
+   "records": 4
+  },
+  {
+   "title": "愛情萬歲",
+   "records": 4
+  },
+  {
+   "title": "溫柔",
+   "records": 4
+  },
+  {
+   "title": "人生海海",
+   "records": 4
+  },
+  {
+   "title": "溫柔（還你自由版）",
+   "records": 4
+  },
+  {
+   "title": "倔強",
+   "records": 4
+  },
+  {
+   "title": "孫悟空",
+   "records": 4
+  },
+  {
+   "title": "愛情的模樣",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "3b4359c4-4787-3016-ad47-f3137ba2505e",
+     "rgTitle": "知足",
+     "releaseId": "835c2f87-7726-45b3-8b77-b8754e4f5142",
+     "date": "2005",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "擁抱",
+      "生命有一種絕對",
+      "瘋狂世界",
+      "溫柔",
+      "溫柔（還你自由版）",
+      "倔強",
+      "孫悟空",
+      "愛情的模樣"
+     ]
+    },
+    {
+     "rgId": "c9e07efb-6a42-3f05-9316-5a11a70a5897",
+     "rgTitle": "我們是:)五月天",
+     "releaseId": "0f509758-f894-46b4-91e3-4ac5796c761d",
+     "date": "2003-04",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "擁抱",
+      "生命有一種絕對",
+      "瘋狂世界",
+      "愛情萬歲",
+      "溫柔",
+      "人生海海",
+      "愛情的模樣"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "3b4359c4-4787-3016-ad47-f3137ba2505e",
+     "rgTitle": "知足",
+     "releaseId": "835c2f87-7726-45b3-8b77-b8754e4f5142",
+     "date": "2005",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "擁抱",
+      "生命有一種絕對",
+      "瘋狂世界",
+      "溫柔",
+      "溫柔（還你自由版）",
+      "倔強",
+      "孫悟空",
+      "愛情的模樣"
+     ]
+    },
+    {
+     "rgId": "c9e07efb-6a42-3f05-9316-5a11a70a5897",
+     "rgTitle": "我們是:)五月天",
+     "releaseId": "0f509758-f894-46b4-91e3-4ac5796c761d",
+     "date": "2003-04",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "擁抱",
+      "生命有一種絕對",
+      "瘋狂世界",
+      "愛情萬歲",
+      "溫柔",
+      "人生海海",
+      "愛情的模樣"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "bff8334a-b567-35d5-9379-13eb308c45ac",
+   "title": "第一張創作專輯",
+   "year": "1999",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "6a8808d6-9df7-4152-92e6-f6b7099ac892",
+     "date": "1999-07-07",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c6355002-e16b-47af-8cf2-8fc2bb601ea2",
+     "date": "2000",
+     "country": "CN",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "a565632d-0042-4b3b-bea6-6f480ec4336c",
+     "date": "2009-11",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "d67a2413-38d9-380f-87c6-163e4618f750",
+   "title": "愛情萬歲",
+   "year": "2000",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "2bad0ac7-5a23-39f3-ac21-5bd90b2e0098",
+     "date": "2000-07-07",
+     "country": "TW",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "6eb18cf4-0778-3dac-a4b4-ab528eda51dc",
+   "title": "人生海海",
+   "year": "2001",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "3ce7fee4-869e-437e-b6ee-9d32e78cae63",
+     "date": "2001-07-05",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "d00c6b44-535b-3702-bb29-3a2cfc344d68",
+   "title": "時光機",
+   "year": "2003",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "5c5b3b51-99c3-484b-9dbe-0fedf07a7d1d",
+     "date": "2003-11",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "169ec51f-7206-4a20-ac33-3995d572d16d",
+     "date": "2003-11-11",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [
+      "雌雄同體",
+      "別惹我",
+      "我們（時時刻刻）"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "1c313b0d-d538-4f64-96db-82f6c992cef3",
+     "date": "2004-03-05",
+     "country": "TW",
+     "formats": [
+      "DVD-Video",
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "MV + Karaoke",
+     "extra": [
+      "雌雄同體",
+      "別惹我",
+      "我們 (時時刻刻)",
+      "九號球幕後紀實",
+      "聽不到",
+      "聽不到 (kala版)"
+     ],
+     "missing": 4,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "92a07cd4-d62d-3b4d-8697-b4bf541a99fa",
+   "title": "神的孩子都在跳舞",
+   "year": "2004",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "3044191b-a30b-481a-97bc-78bf05cf270d",
+     "date": "2004-11",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "544b38eb-5965-43b8-9749-726c5c039a18",
+     "date": "2004-11",
+     "country": "SG",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "",
+     "extra": [
+      "垃圾車",
+      "錄音偷窺全記錄 (LIFE RECORDING of 2004)",
+      "聽不到MV (新加坡首次發行)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "fbfa68a2-7ea6-4f89-93b0-3e2f0ca70245",
+     "date": "2004-11-05",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [
+      "垃圾車",
+      "錄音偷窺全記錄 (LIFE RECORDING of 2004)",
+      "讓我照顧你enrich your life (國泰世華銀行主題曲)"
+     ],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "86081778-3ba5-3ccf-a7ed-69864ebadb5b",
+   "title": "為愛而生",
+   "year": "2006",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "78647dec-9036-4553-9e0d-1410523a9633",
+     "date": "2006-12-29",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "b7be58ce-dd58-36bb-815a-7de0988dac9a",
+   "title": "後青春期的詩",
+   "year": "2008",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "b7d4861c-3ad4-4155-b197-38132abacb18",
+     "date": "2008-10-23",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "3db537e9-d6b4-42a1-ad3a-064e45b31d5d",
+   "title": "第二人生",
+   "year": "2011",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "d9303e7d-fb6c-49c1-9f94-e8dde920df1f",
+     "date": "2011-12-16",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "明日預購版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c5098497-a872-4cc5-8c6d-45a048c3b280",
+     "date": "2011-12-16",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "末日",
+      "OAOA（丟掉名字性別）"
+     ],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "b508bc61-2d08-429f-adee-2c3da08673bd",
+     "date": "2011-12-20",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "末日版",
+     "extra": [
+      "末日",
+      "OAOA (丟掉名字性別)"
+     ],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "d16c150c-a181-4d22-a9ab-bdd08e302ede",
+     "date": "2012-01-19",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "明日版",
+     "extra": [
+      "有些事现在不做 一辈子都不会做了",
+      "我不愿 让你一个人",
+      "洗衣机",
+      "三个傻瓜",
+      "干杯",
+      "仓颉",
+      "诺亚方舟",
+      "OAOA (现在就是永远)"
+     ],
+     "missing": 10,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "e83d318c-8d0e-4ac0-b2dd-4b2afc3d138c",
+   "title": "Do You Ever Shine?",
+   "year": "2014",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "4edeab3f-82d9-410f-a65f-c8fc3c577c99",
+     "date": "2014-06-04",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "530bf0c2-1a4d-4743-b61b-87f7643f9bcb",
+   "title": "自傳",
+   "year": "2016",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "5322bd2f-7db6-409d-a90b-d7e7599399f2",
+     "date": "2016-07-21",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "6bf550e6-6b25-4a4f-bafe-6674e6478791",
+     "date": "2017-02-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 19,
+     "disambiguation": "",
+     "extra": [
+      "Song for you",
+      "Buzzin'",
+      "YOUR LEGEND 〜燃ゆる命〜 (將軍令 日本語ver.)",
+      "Do You Ever Shine?"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "c7a2ac8b-0dfc-4c9e-b992-8320b72a9358",
+     "date": "2017-02-01",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 29,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "Song for you",
+      "Buzzin'",
+      "YOUR LEGEND 〜燃ゆる命〜 (將軍令 日本語ver.)",
+      "Do You Ever Shine?",
+      "Do You Ever Shine? [Just Rock It @ 日本武道館]",
+      "Dancin’ Dancin’ [Just Rock It @ 日本武道館]",
+      "OAOA [Just Rock It @ 日本武道館]",
+      "YOUR LEGEND 〜燃ゆる命〜 [Just Rock It @ 日本武道館]",
+      "Party Animal / 派對動物 [Just Rock It @ 香港コロシアム]",
+      "頑固 [Just Rock It @ 高雄スタジアム]",
+      "YOUR LEGEND 〜燃ゆる命〜 [Music Video]",
+      "Dancin’ Dancin’ [Music Video]",
+      "あれから僕ら / 後來的我們 [Music Video]",
+      "頑固 [Music Video]"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

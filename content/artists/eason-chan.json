@@ -1,0 +1,1371 @@
+{
+ "slug": "eason-chan",
+ "mbid": "86119d30-d930-4e65-a97a-e31e22388166",
+ "retrieved": "2026-12-08",
+ "releaseCount": 241,
+ "topSongs": [
+  {
+   "title": "K歌之王",
+   "records": 17
+  },
+  {
+   "title": "低等動物",
+   "records": 15
+  },
+  {
+   "title": "Shall We Talk",
+   "records": 14
+  },
+  {
+   "title": "單車",
+   "records": 11
+  },
+  {
+   "title": "明年今日",
+   "records": 11
+  },
+  {
+   "title": "十面埋伏",
+   "records": 11
+  },
+  {
+   "title": "打得火熱",
+   "records": 10
+  },
+  {
+   "title": "綿綿",
+   "records": 10
+  },
+  {
+   "title": "孤獨探戈",
+   "records": 10
+  },
+  {
+   "title": "愛是懷疑",
+   "records": 10
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "a60b069d-7618-421f-895f-20f9bd80f2d1",
+     "rgTitle": "我的最好時代",
+     "releaseId": "f1f2ef4d-e222-476a-93e3-a3a34d4fcd74",
+     "date": "2006-02-09",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "K歌之王",
+      "低等動物",
+      "Shall We Talk",
+      "單車",
+      "明年今日",
+      "十面埋伏",
+      "打得火熱",
+      "綿綿",
+      "孤獨探戈",
+      "愛是懷疑"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "a60b069d-7618-421f-895f-20f9bd80f2d1",
+     "rgTitle": "我的最好時代",
+     "releaseId": "f1f2ef4d-e222-476a-93e3-a3a34d4fcd74",
+     "date": "2006-02-09",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "K歌之王",
+      "低等動物",
+      "Shall We Talk",
+      "單車",
+      "明年今日",
+      "十面埋伏",
+      "打得火熱",
+      "綿綿",
+      "孤獨探戈",
+      "愛是懷疑"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "0d69a75d-8238-4c7d-aafa-d9f41f20a52b",
+   "title": "陳奕迅",
+   "year": "1996",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "1bc028c8-de6c-4bd3-9f86-161af4b6169e",
+     "date": "1996-12-11",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 6
+  },
+  {
+   "rgId": "2ea52ed2-cbf2-484b-9d2a-5ea553eff221",
+   "title": "一滴眼淚",
+   "year": "1997",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "4eed45d0-4413-4219-9b74-b861e189230d",
+     "date": "1997",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "f99ad43d-a0d4-44d8-b8ac-502129019e4a",
+   "title": "與我常在",
+   "year": "1997",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "ce149837-7fca-4868-b327-e25dc209f37c",
+     "date": "1997-04-12",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "97d66923-78dc-4d15-aa27-4c570c544b24",
+   "title": "醞釀",
+   "year": "1997",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "334d1864-8e52-452b-a2d8-f3208762c471",
+     "date": "1997-11-12",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "824c09b2-a340-4731-99c9-e5cb9fa50b4b",
+   "title": "大激想",
+   "year": "1998",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "c78cf88e-06b1-4545-acb9-28ac4ab598ec",
+     "date": "1998-08",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "f93309d1-69fe-3240-b95c-57613621ece5",
+   "title": "我的快樂時代",
+   "year": "1998",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "2661212c-4f2e-478c-bccf-9a7ee42bbcfa",
+     "date": "2011",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "華星40經典金唱片",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1b3eda38-7938-43fa-8929-de732236026c",
+     "date": "1998-05-26",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "Mr. Cab Driver",
+      "時代曲",
+      "尋開心",
+      "不再讓你孤單"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "b333fb6f-e256-4b69-9ed9-b8074fecfa1e",
+     "date": "1998-06-05",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [
+      "多一點"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "af146917-9503-4ce6-9b7d-fdf8ffbb9bf0",
+   "title": "天佑愛人",
+   "year": "1999",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "702fe411-77f1-4953-82f9-b863bcbd1d45",
+     "date": "1999",
+     "country": "MY",
+     "formats": [
+      "HDCD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "8e951f06-a35b-4fda-9d19-51f743e31452",
+   "title": "婚禮的祝福",
+   "year": "1999",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "7cba9592-1d9e-4ac5-b95c-ff957eeb2e3d",
+     "date": "1999",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "dfa2c9b8-d069-3929-a276-19fc679458c8",
+     "date": "1999-09",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "一滴眼淚",
+      "蘊釀"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "ca844c28-9221-4bd7-aa73-558afc612802",
+   "title": "幸福",
+   "year": "1999",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "13f8fab4-1911-40d6-b14c-4e8098cf3010",
+     "date": "1999-11",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "033774b6-d13a-4b72-9aa2-93e08b2ac2be",
+     "date": "2016-07-22",
+     "country": "HK",
+     "formats": [
+      "SACD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "情誡",
+      "春光乍泄"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "ca854b0a-464e-364f-81d6-7064973872a9",
+   "title": "Nothing Really Matters",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "2eb0ecef-5a9d-491f-bdda-ae30e476ea3f",
+     "date": "2000-07-21",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "ba853ec0-bcf3-409a-86b6-4371e76534af",
+   "title": "打得火熱",
+   "year": "2000",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "f5bce332-019a-3987-b8f0-ffa0656a5ba2",
+     "date": "2000-09-22",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "28e0e88e-dd20-3b49-8b87-39cc6597865f",
+   "title": "Shall We Dance? Shall We Talk!",
+   "year": "2001",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "88fb035d-13fa-3126-a93d-060b1d40e9f6",
+     "date": "2001",
+     "country": "SG",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "e9e74543-6725-41b5-bca2-16db95da38e3",
+     "date": "2001",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "遺失的國度"
+     ],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "bcd57558-523c-4364-8b1b-08e0ebd49e09",
+   "title": "The Easy Ride",
+   "year": "2001",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "6b2f4fdb-e538-3e24-a8c7-fdd8d52e849b",
+     "date": "2001-11-08",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "428578e1-711a-3502-a2c7-43d87e0aa390",
+   "title": "反正是我",
+   "year": "2001",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "d19b8da6-ff8f-4791-b8bc-90a7e577ef2d",
+     "date": "2001-07",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "2ee7a281-4fe0-4d5f-aff1-6a25b981a7ce",
+     "date": "2001",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "322ca657-11a6-48ad-bab6-d8666bfa6589",
+   "title": "純音樂世界",
+   "year": "2001",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "f0dc4177-6203-4a2a-b4f2-05c7a42caa48",
+     "date": "2001",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "bdf1de35-e295-43ae-acc5-3bbe54370156",
+   "title": "Special Thanks To…",
+   "year": "2002",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "9e3a3a86-12a2-4c4a-ae0c-96ce8da164b0",
+     "date": "2002",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3eb892a3-cb5f-4c49-b67b-4b688cf84ada",
+     "date": "2002-04",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "8c2492f2-e3e1-358b-99a1-608279ab27b6",
+   "title": "The Line-Up",
+   "year": "2002",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "90339139-35ba-4b62-9184-fbe5b1ab856e",
+     "date": "2002-07-24",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "02ab15ca-c804-3615-a187-07adbbe02e38",
+   "title": "Live for Today",
+   "year": "2003",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "93e4cc1b-ef61-4fce-b365-adaaab5cb199",
+     "date": "2003-07-22",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "e60f1e67-72ee-4d7d-a07d-74b2cdfe9840",
+     "date": "2007",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "1f7f516f-1935-3b7d-a4fa-ec290ce1b43d",
+   "title": "黑白灰",
+   "year": "2003",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "6e072204-2d4b-4241-8f00-ba5e94b9711b",
+     "date": "2003-04-15",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "VCD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "黑版",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "8905581d-9785-39d6-8470-e4888b102f1f",
+   "title": "U87",
+   "year": "2005",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "1d0991b2-0a6d-3f9f-b04b-e9ca2f8a836b",
+     "date": "2005-08",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "17d732fa-debd-4478-9626-e2773e09085b",
+     "date": "2005",
+     "country": "CN",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 23,
+     "disambiguation": "",
+     "extra": [
+      "The Making of…"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "ad5d597a-5ebb-46c1-b007-f09baf0062bf",
+     "date": "2005-06-07",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 23,
+     "disambiguation": "",
+     "extra": [
+      "The Making of…"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "7f277c0e-bc73-467d-981d-0b67c5d7b374",
+     "date": "2010-02-05",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "烂",
+      "夕阳无限好",
+      "浮夸",
+      "葡萄成熟时",
+      "三个人的探戈",
+      "大个女",
+      "新美人主义(国)",
+      "遇见了你(国)"
+     ],
+     "missing": 8,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "e9024bcc-845b-3549-b0bd-0770822e6cf0",
+   "title": "怎麼樣",
+   "year": "2005",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "00dd1112-1ebc-4553-9e8c-2a17cf745e18",
+     "date": "2005-11-23",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "8b6f0baa-026b-3a3d-b180-8d1deb85a50e",
+   "title": "Life Continues…",
+   "year": "2006",
+   "standardTracks": 7,
+   "editions": [
+    {
+     "id": "8b2c93e7-e397-3b2f-baef-592eef1d96f4",
+     "date": "2006-02-17",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "37ef8e29-9479-3e7c-b197-c70623427eda",
+   "title": "What’s Going On…?",
+   "year": "2006",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "2c9d524d-d662-41d3-ac4b-4fb26c3c25d9",
+     "date": "2006-11-24",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "58a88361-180e-4e91-b8c4-f06f8fcf194b",
+     "date": "2011-09-23",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "5週年 24K Gold",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "656e2fab-9387-4a90-893a-2fb9ac068128",
+     "date": "2017-08-09",
+     "country": "HK",
+     "formats": [
+      "Hybrid SACD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "a52bc0a6-105a-355a-ac65-73093155cc68",
+   "title": "Listen to Eason Chan",
+   "year": "2007",
+   "standardTracks": 21,
+   "editions": [
+    {
+     "id": "472eb3e4-3efd-43c5-95dc-f29f286ee2e7",
+     "date": "2007",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 21,
+     "disambiguation": "black shirt",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "4fce1242-7223-46fb-946a-48819e3ae4ef",
+     "date": "2018-08-08",
+     "country": "HK",
+     "formats": [
+      "Hybrid SACD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [
+      "瑪利奧派對 Mario Party",
+      "熱島小夜曲 Tropical Island Serenade",
+      "閃 Flash",
+      "演唱會 Concert Live Gig",
+      "滑鐵盧車站 Waterloo Station",
+      "狂熱革命 Maniacal Revolution",
+      "變色龍 Chameleon",
+      "時代巨輪 Wheel of the Era",
+      "乜嘢啫 What Do You Want",
+      "兄弟 (國) Brothers [電影《兄弟》主題曲]"
+     ],
+     "missing": 20,
+     "standard": false
+    },
+    {
+     "id": "76ffa4b3-3cfe-416b-a86f-8a95fa97a869",
+     "date": "2019-12-23",
+     "country": "HK",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 10,
+     "standard": false
+    }
+   ],
+   "moreStandard": 7
+  },
+  {
+   "rgId": "828d4fcd-99f2-3d42-b7b8-4e97a4e51981",
+   "title": "認了吧",
+   "year": "2007",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "cdd5c551-3c87-4896-82c0-a5723025c164",
+     "date": "2007-04-24",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3c3e5c33-5bd5-4eff-8d8d-c7e8b9dfbb48",
+     "date": "2007-04-24",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [
+      "月球上的人 (粵)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "5fe1710a-c57a-35ba-bf40-fe210c298f35",
+     "date": "2007-06",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 24,
+     "disambiguation": "",
+     "extra": [
+      "月球上的人",
+      "粵語殘片",
+      "不如不見 / 好久不見 (國)",
+      "解藥",
+      "白玫瑰 / 紅玫瑰 (國)",
+      "黑擇明 / 月黑風高 (國)",
+      "天公地道"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "7551a672-414d-3717-aa2f-a0fa5bfd088a",
+     "date": "2007-06",
+     "country": "SG",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 23,
+     "disambiguation": "",
+     "extra": [
+      "粵語殘片",
+      "不如不見 / 好久不見 (國)",
+      "解藥",
+      "月球上的人",
+      "白玫瑰 / 紅玫瑰 (國)",
+      "黑擇明 / 月黑風高 (國)",
+      "天公地道"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "208d3080-1ebf-35a4-8a0c-f04fe589d88e",
+   "title": "不想放手",
+   "year": "2008",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "94d3809d-d594-4742-a15f-2297c46f107f",
+     "date": "2008-06-30",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "27d848cf-f7bc-3284-aead-19c08a76c6e9",
+   "title": "H³M",
+   "year": "2009",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "ec41cf38-2ac0-4232-b2dd-72f4cf2213f7",
+     "date": "2009-03-23",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3a9910d4-fec0-42a7-8dcf-2bb143d1b727",
+     "date": "2009-04-20",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 27,
+     "disambiguation": "",
+     "extra": [
+      "A Closer Look – 心機之作",
+      "A Closer Look – 大碟概念",
+      "A Closer Look – 製作背後",
+      "A Closer Look – 沙龍有感"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "cc207d86-ebe1-4697-b938-bf4c9e53a86e",
+   "title": "上五樓的快活",
+   "year": "2009",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "859e52eb-5c4c-4e82-aa90-dcfe186bf14b",
+     "date": "2009-09-23",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "70dfcd0a-29ed-4a5f-ab72-e2be62eadd85",
+     "date": "2009-10-30",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 15,
+     "disambiguation": "加強版",
+     "extra": [
+      "你為什麼哭了呢 (Sang in Jamaica)",
+      "從何說起 (電視劇 《我的三十年》主題曲) (Old Radio Mix)"
+     ],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "fb610a48-c1ae-4e6c-847b-2e81ef54de0e",
+   "title": "Taste the Atmosphere",
+   "year": "2010",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "a0626e29-8f5d-4a58-a343-836c42209a15",
+     "date": "2010-10-15",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "fca67ca4-b1b2-4b83-bf2a-33d0163097e9",
+   "title": "Time Flies",
+   "year": "2010",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "3badc340-059f-4690-a633-b054c50c029b",
+     "date": "2010-03-12",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "f9a5860a-dd8d-4d9e-9f74-f8a29a2f250f",
+   "title": "?",
+   "year": "2011",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "7726d7c8-e42b-4b16-b8cd-6fd385569354",
+     "date": "2011",
+     "country": "CN",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 18,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "933b199b-6f60-406f-adf5-c4cd76d70495",
+     "date": "2011",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "孤独患者",
+      "吟游诗人",
+      "张氏情歌",
+      "听一千遍後",
+      "内疚",
+      "还要不要走",
+      "积木",
+      "神奇化妆师"
+     ],
+     "missing": 9,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "0b608794-0a63-4f13-987e-4a6878b51b89",
+   "title": "Stranger Under My Skin",
+   "year": "2011",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "b0463f37-c2de-4ea5-8244-152e0a346b9f",
+     "date": "2011-02-22",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "8983dfb8-006b-4155-b8d0-f9d444c0e915",
+   "title": "…3mm",
+   "year": "2012",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "9f42b0f6-16fb-4a71-98d9-f49de9b9882d",
+     "date": "2012-08-10",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "a6d79b50-2bdd-493e-b50f-1e70d9a22d01",
+   "title": "The Key",
+   "year": "2013",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "4a4f7f85-3920-4b42-80e4-f741e1ffcf1e",
+     "date": "2013-07-22",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "03fac712-87f5-4a57-a083-e9c40382964a",
+   "title": "rice & shine",
+   "year": "2014",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "02324b0c-0f17-4d93-bd4a-c8858996f1b3",
+     "date": "2014-05-15",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "fcae667c-725e-4801-9e38-c21f69a80103",
+   "title": "準備中",
+   "year": "2015",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "1f4c843c-6bbd-4ac5-8494-0fbaa9c584fe",
+     "date": "2015-07-10",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "708e75f6-3fea-4cba-ba05-e27695d71e1e",
+     "date": "2015-07",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [
+      "異夢"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "cbb5113b-5685-4e6f-be74-38e350e5d1cb",
+     "date": "2015-07-10",
+     "country": "HK",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "異夢"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "0e5c2584-2206-4358-a835-ed2e0e519ab5",
+   "title": "C’mon in~",
+   "year": "2017",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "56f6f9e9-6270-4bae-a9f4-87070a20ee8a",
+     "date": "2017",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "52f8288e-9934-45d0-9e13-0010b1fd669f",
+   "title": "L.O.V.E.",
+   "year": "2018",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "0ea12a3c-29ee-4b07-9805-8fd88e10f006",
+     "date": "2018-12-21",
+     "country": "HK",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "e610e53f-52ca-483d-9918-5b66f9546622",
+   "title": "Chin Up!",
+   "year": "2023",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "71af7ce3-a054-42a1-93d1-2bd3c0e8fa45",
+     "date": "2023",
+     "country": "CN",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

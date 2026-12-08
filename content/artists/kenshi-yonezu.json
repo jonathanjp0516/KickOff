@@ -1,0 +1,468 @@
+{
+ "slug": "kenshi-yonezu",
+ "mbid": "09d4a85c-4916-4b4e-bc96-c4cfcf371046",
+ "retrieved": "2026-12-08",
+ "releaseCount": 115,
+ "topSongs": [
+  {
+   "title": "ピースサイン",
+   "records": 4
+  },
+  {
+   "title": "LOSER",
+   "records": 3
+  },
+  {
+   "title": "orion",
+   "records": 3
+  },
+  {
+   "title": "海の幽霊",
+   "records": 3
+  },
+  {
+   "title": "ゆめうつつ",
+   "records": 3
+  },
+  {
+   "title": "POP SONG",
+   "records": 3
+  },
+  {
+   "title": "KICK BACK",
+   "records": 3
+  },
+  {
+   "title": "百鬼夜行",
+   "records": 2
+  },
+  {
+   "title": "MAD HEAD LOVE",
+   "records": 2
+  },
+  {
+   "title": "アイネクライネ",
+   "records": 2
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "7bf1777c-48b4-491d-aaea-1405c8dd8845",
+     "rgTitle": "STRAY SHEEP",
+     "releaseId": "3d0f6897-732b-472f-b629-cdc1953665fc",
+     "date": "2020-08-05",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ピースサイン",
+      "LOSER",
+      "orion",
+      "海の幽霊",
+      "アイネクライネ"
+     ]
+    },
+    {
+     "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
+     "rgTitle": "LOST CORNER",
+     "releaseId": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ゆめうつつ",
+      "POP SONG",
+      "KICK BACK"
+     ]
+    },
+    {
+     "rgId": "4a9c1470-d6d8-4c46-a96a-3cf2b6b0bcea",
+     "rgTitle": "YANKEE",
+     "releaseId": "58c117b8-c143-4599-b811-19ace766b12e",
+     "date": "2014-04-23",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "百鬼夜行",
+      "MAD HEAD LOVE",
+      "アイネクライネ"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 80,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "7bf1777c-48b4-491d-aaea-1405c8dd8845",
+     "rgTitle": "STRAY SHEEP",
+     "releaseId": "3d0f6897-732b-472f-b629-cdc1953665fc",
+     "date": "2020-08-05",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ピースサイン",
+      "LOSER",
+      "orion",
+      "海の幽霊",
+      "アイネクライネ"
+     ]
+    },
+    {
+     "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
+     "rgTitle": "LOST CORNER",
+     "releaseId": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ゆめうつつ",
+      "POP SONG",
+      "KICK BACK"
+     ]
+    },
+    {
+     "rgId": "4a9c1470-d6d8-4c46-a96a-3cf2b6b0bcea",
+     "rgTitle": "YANKEE",
+     "releaseId": "58c117b8-c143-4599-b811-19ace766b12e",
+     "date": "2014-04-23",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "百鬼夜行",
+      "MAD HEAD LOVE",
+      "アイネクライネ"
+     ]
+    }
+   ],
+   "totalTracks": 90,
+   "extraTracks": 80,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "407206ec-76f5-4715-bce9-01f68abe47ff",
+   "title": "diorama",
+   "year": "2012",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "2c0f7c17-4ac1-4b36-bb9c-1b951fca4513",
+     "date": "2012-05-16",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "4a9c1470-d6d8-4c46-a96a-3cf2b6b0bcea",
+   "title": "YANKEE",
+   "year": "2014",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "67a22a85-b79f-44d2-809e-5a0bced0dd49",
+     "date": "2014-04-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "初回限定盤A 画集盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "58c117b8-c143-4599-b811-19ace766b12e",
+     "date": "2014-04-23",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "初回限定盤B 映像盤",
+     "extra": [
+      "リビングデッド・ユース (Music Video)",
+      "アイネクライネ (Music Video)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "f46ed688-66e6-4d64-812b-7f68093a1766",
+   "title": "Bremen",
+   "year": "2015",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "71bdd2e5-d3dc-478c-9085-4119fdd443de",
+     "date": "2015-10-07",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "c7ff52d0-1aad-435b-95cd-18988f705e87",
+   "title": "BOOTLEG",
+   "year": "2017",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "02ce8500-8e14-48dc-a216-2e2d807a7ee1",
+     "date": "2017-11-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "7bf1777c-48b4-491d-aaea-1405c8dd8845",
+   "title": "STRAY SHEEP",
+   "year": "2020",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "47b913af-471a-4c7a-8c06-4eb0a2fc9c2e",
+     "date": "2020-08-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "おまもり盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3d0f6897-732b-472f-b629-cdc1953665fc",
+     "date": "2020-08-05",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 42,
+     "disambiguation": "アートブック盤",
+     "extra": [
+      "LOSER",
+      "砂の惑星",
+      "飛燕",
+      "かいじゅうのマーチ",
+      "アイネクライネ",
+      "春雷",
+      "Moonlight",
+      "fogbound",
+      "amen",
+      "Paper Flower",
+      "Undercover",
+      "爱丽丝",
+      "ピースサイン",
+      "Nighthawks",
+      "orion",
+      "ごめんね (EN)",
+      "クランベリーとパンケーキ (EN)",
+      "灰色と青 (EN)",
+      "Lemon (MUSIC VIDEO)",
+      "Flamingo (MUSIC VIDEO)",
+      "TEENAGE RIOT (MUSIC VIDEO)",
+      "海の幽霊 (MUSIC VIDEO)",
+      "パプリカ (MUSIC VIDEO)",
+      "馬と鹿 (MUSIC VIDEO)"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "4a2c0fa1-7d3b-47eb-8fb7-9c8dd9a3f1e4",
+     "date": "2020-08-05",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 42,
+     "disambiguation": "アートブック盤",
+     "extra": [
+      "LOSER",
+      "砂の惑星",
+      "飛燕",
+      "かいじゅうのマーチ",
+      "アイネクライネ",
+      "春雷",
+      "Moonlight",
+      "fogbound",
+      "amen",
+      "Paper Flower",
+      "Undercover",
+      "爱丽丝",
+      "ピースサイン",
+      "Nighthawks",
+      "orion",
+      "ごめんね (EN)",
+      "クランベリーとパンケーキ (EN)",
+      "灰色と青 (EN)",
+      "Lemon (MUSIC VIDEO)",
+      "Flamingo (MUSIC VIDEO)",
+      "TEENAGE RIOT (MUSIC VIDEO)",
+      "海の幽霊 (MUSIC VIDEO)",
+      "パプリカ (MUSIC VIDEO)",
+      "馬と鹿 (MUSIC VIDEO)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "3d764b39-b548-4157-9129-5770d4b5ed40",
+   "title": "LOST CORNER",
+   "year": "2024",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "2a0af682-30d1-4a98-9049-af119b5685be",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 20,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "1de6afb4-11ba-4e6e-8c9d-6cf3854a910f",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD"
+     ],
+     "trackCount": 43,
+     "disambiguation": "映像盤",
+     "extra": [
+      "カムパネルラ",
+      "迷える羊",
+      "感電",
+      "街",
+      "Décolleté",
+      "優しい人",
+      "Lemon",
+      "LOSER",
+      "Nighthawks",
+      "ひまわり",
+      "ゴーゴー幽霊船",
+      "打上花火",
+      "灰色と青",
+      "かいじゅうのマーチ",
+      "馬と鹿",
+      "Flamingo",
+      "春雷"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "7ec46d90-7632-443c-a1eb-5aa04880f635",
+     "date": "2024-08-21",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 43,
+     "disambiguation": "映像盤",
+     "extra": [
+      "カムパネルラ",
+      "迷える羊",
+      "感電",
+      "街",
+      "Décolleté",
+      "優しい人",
+      "Lemon",
+      "LOSER",
+      "Nighthawks",
+      "ひまわり",
+      "ゴーゴー幽霊船",
+      "打上花火",
+      "灰色と青",
+      "かいじゅうのマーチ",
+      "馬と鹿",
+      "Flamingo",
+      "春雷"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  }
+ ]
+}

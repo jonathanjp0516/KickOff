@@ -123,6 +123,17 @@ Spotify's 2026 rules limit Development-mode/Personal apps to non-commercial use 
   - streaming history, both the account and extended formats, turned into "most played" (plays of 30 s or more, top 50).
 - **Verify against a real export when one is available**: the fixtures in `test/fixtures/spotify/` are synthetic.
 
+### Artist guides (SEO)
+
+Search engines send traffic to pages that answer concrete questions ("which 宇多田ヒカル best-of to buy", "Random Access Memories 国内盤 ボーナストラック"). Guides answer them from MusicBrainz data, in all three languages:
+
+- **Data**: `scripts/content/collect.ts` browses each artist's official releases, and `src/content/analyze.ts` (pure, tested on real recorded data) computes three things:
+  - the most-released songs, using the tool's version classification;
+  - buying plans, using the tool's planner;
+  - edition differences for each studio album, compared by recording title because editions may print translated titles. Video-only and very short "albums" are excluded.
+- **Committed data, static pages**: the JSON is committed and pages are rendered at build time with hreflang, canonical, `WebPage` JSON-LD and sitemap entries. No requests are made at build or view time.
+- **Honesty**: every page links its MusicBrainz sources and retrieval date, says popularity is approximate, and makes no availability claims.
+
 ### Share links
 
 The list and rank mode are deflate-compressed into the URL fragment (`#s=1.…`), which browsers never send to the server. Opening a link fills the list and runs it. Decoding is capped at 64 KB.

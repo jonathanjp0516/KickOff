@@ -1,0 +1,297 @@
+{
+ "slug": "aimyon",
+ "mbid": "908d9ac2-5187-4b9e-b281-601c6afb0791",
+ "retrieved": "2026-12-08",
+ "releaseCount": 120,
+ "topSongs": [
+  {
+   "title": "ハッピー",
+   "records": 4
+  },
+  {
+   "title": "愛を伝えたいだとか",
+   "records": 4
+  },
+  {
+   "title": "青春と青春と青春",
+   "records": 4
+  },
+  {
+   "title": "マリーゴールド",
+   "records": 4
+  },
+  {
+   "title": "葵",
+   "records": 4
+  },
+  {
+   "title": "桜が降る夜は",
+   "records": 4
+  },
+  {
+   "title": "愛を知るまでは",
+   "records": 4
+  },
+  {
+   "title": "今日の芸術",
+   "records": 3
+  },
+  {
+   "title": "君がいない夜を越えられやしない",
+   "records": 3
+  },
+  {
+   "title": "生きていたんだよな",
+   "records": 3
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "c2e3f05a-d147-45a9-982b-f0201f50a122",
+     "rgTitle": "AIMYON BEST ALBUM - 唇を追え！ -",
+     "releaseId": "e3077c9e-7592-464f-a7fd-8b65d6e124a7",
+     "date": "2026-09-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ハッピー",
+      "愛を伝えたいだとか",
+      "青春と青春と青春",
+      "マリーゴールド",
+      "葵",
+      "桜が降る夜は",
+      "愛を知るまでは",
+      "今日の芸術",
+      "君がいない夜を越えられやしない",
+      "生きていたんだよな"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "c2e3f05a-d147-45a9-982b-f0201f50a122",
+     "rgTitle": "AIMYON BEST ALBUM - 唇を追え！ -",
+     "releaseId": "e3077c9e-7592-464f-a7fd-8b65d6e124a7",
+     "date": "2026-09-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "ハッピー",
+      "愛を伝えたいだとか",
+      "青春と青春と青春",
+      "マリーゴールド",
+      "葵",
+      "桜が降る夜は",
+      "愛を知るまでは",
+      "今日の芸術",
+      "君がいない夜を越えられやしない",
+      "生きていたんだよな"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "e64bc771-b745-4da8-bf6f-b74b24906898",
+   "title": "tamago",
+   "year": "2015",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "4f1fb9ff-a207-4013-bf09-04ac109e44f1",
+     "date": "2015-05-20",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "dda838e9-2ea4-45b4-81ef-60dce220e3fc",
+   "title": "憎まれっ子世に憚る",
+   "year": "2015",
+   "standardTracks": 7,
+   "editions": [
+    {
+     "id": "37d79c2c-0941-4caa-ba1c-5a8f0ecba978",
+     "date": "2015-12-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "413d3b68-6a32-4d0a-a6c9-0e19e129be96",
+   "title": "青春のエキサイトメント",
+   "year": "2017",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "0cbedbef-d2cc-4586-8755-001d64ee7eeb",
+     "date": "2017-09-13",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "c7711227-3764-4835-aff5-eabd2403f511",
+   "title": "瞬間的シックスセンス",
+   "year": "2019",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "a7ef9a4d-bc77-4d58-9967-b852b7fba943",
+     "date": "2019-02-13",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "40377878-afbf-4da8-8171-f0192691f017",
+   "title": "おいしいパスタがあると聞いて",
+   "year": "2020",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "52068f59-5557-484a-84f4-afc938114d6a",
+     "date": "2020-09-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "初回限定盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "9c11fdbd-f473-4e8f-ab3e-cf5784010871",
+     "date": "2020-09-09",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 8,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "12ac959e-1b9a-4cd9-95d9-53c8f7f0e866",
+   "title": "瞳へ落ちるよレコード",
+   "year": "2022",
+   "standardTracks": 28,
+   "editions": [
+    {
+     "id": "294d19aa-4f29-4e97-98eb-9542008a8e75",
+     "date": "2022-08-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 31,
+     "disambiguation": "初回限定ＤＶＤ盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "5e398eb0-e6fc-4026-a449-6d3cebca421a",
+     "date": "2022-08-17",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 15,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "a3b0d54b-1ea3-4a70-8165-2d919d90be48",
+   "title": "猫にジェラシー",
+   "year": "2024",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "16d92aa6-f95e-41ce-8356-483cd90b8e56",
+     "date": "2024-09-11",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

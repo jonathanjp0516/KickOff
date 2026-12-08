@@ -1,0 +1,1021 @@
+{
+ "slug": "tatsuro-yamashita",
+ "mbid": "ad62391d-ab7e-4ac9-9ce8-3704bc6746bb",
+ "retrieved": "2026-12-08",
+ "releaseCount": 177,
+ "topSongs": [
+  {
+   "title": "YOUR EYES",
+   "records": 10
+  },
+  {
+   "title": "あまく危険な香り",
+   "records": 9
+  },
+  {
+   "title": "LOVELAND, ISLAND",
+   "records": 8
+  },
+  {
+   "title": "RIDE ON TIME",
+   "records": 7
+  },
+  {
+   "title": "SPARKLE",
+   "records": 7
+  },
+  {
+   "title": "WINDY LADY",
+   "records": 6
+  },
+  {
+   "title": "Love Space",
+   "records": 6
+  },
+  {
+   "title": "SOLID SLIDER",
+   "records": 6
+  },
+  {
+   "title": "BOMBER",
+   "records": 6
+  },
+  {
+   "title": "LET'S DANCE BABY",
+   "records": 6
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "153c3adb-45b9-4e75-aaef-1f93377b4693",
+     "rgTitle": "GREATEST HITS! OF TATSURO YAMASHITA",
+     "releaseId": "8594b93d-ed45-4318-ab58-0d51535deffc",
+     "date": "1997-06-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "YOUR EYES",
+      "あまく危険な香り",
+      "LOVELAND, ISLAND",
+      "RIDE ON TIME",
+      "SPARKLE",
+      "WINDY LADY",
+      "Love Space",
+      "SOLID SLIDER",
+      "BOMBER",
+      "LET'S DANCE BABY"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "153c3adb-45b9-4e75-aaef-1f93377b4693",
+     "rgTitle": "GREATEST HITS! OF TATSURO YAMASHITA",
+     "releaseId": "8594b93d-ed45-4318-ab58-0d51535deffc",
+     "date": "1997-06-04",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "YOUR EYES",
+      "あまく危険な香り",
+      "LOVELAND, ISLAND",
+      "RIDE ON TIME",
+      "SPARKLE",
+      "WINDY LADY",
+      "Love Space",
+      "SOLID SLIDER",
+      "BOMBER",
+      "LET'S DANCE BABY"
+     ]
+    }
+   ],
+   "totalTracks": 30,
+   "extraTracks": 20,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "89d8cbb4-374c-47f9-bd5f-63a319221186",
+   "title": "Add Some Music To Your Day",
+   "year": "1972",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "726e79aa-694e-417f-ab40-4f3c8d1669d7",
+     "date": "1972",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "14f0ae76-256a-4c19-adae-245958d47f27",
+   "title": "CIRCUS TOWN",
+   "year": "1976",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "463c077f-85eb-4787-a720-3498eb41ed3d",
+     "date": "1976-10-25",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "ccc33ae2-ee5d-4ed4-8015-d1ced1e5ed4e",
+     "date": "2002-02-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [
+      "CIRCUS TOWN（カラオケ）",
+      "WINDY LADY（カラオケ）"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "ee327dbc-9ca1-4115-892e-d63f1470e602",
+     "date": "2026-04-08",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "言えなかった言葉を -New York Version- (Original Master Ver.)",
+      "CIRCUS TOWN (Original Karaoke)",
+      "WINDY LADY (Original Karaoke)",
+      "MINNIE (Original Karaoke)",
+      "永遠に (Original Karaoke)",
+      "言えなかった言葉を -New York Version- (Original Karaoke)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "f5caf8bc-563f-4f33-8a75-ede58655047f",
+   "title": "NIAGARA TRIANGLE Vol. 1",
+   "year": "1976",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "00bcec89-4c99-4bfd-90f2-d8282625b543",
+     "date": "1976-03-25",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "51961717-ee5e-4958-b866-54a968b0da36",
+     "date": "1995-03-24",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "幸せにさよなら（シングル・バージョン）",
+      "ドリーミング・デイ（シングル・バージョン）",
+      "ナイアガラ音頭（シングル・バージョン）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "60412b41-65af-4aa8-8838-15c6b57c45fc",
+   "title": "SPACY",
+   "year": "1977",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "772636ce-1274-4577-bdf7-a0d229168e24",
+     "date": "1977-06-25",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3c942023-d835-402c-b190-778bc3af241f",
+     "date": "2002-02-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "2002 remaster",
+     "extra": [
+      "LOVE SPACE（カラオケ 未発表）",
+      "アンブレラ（別ヴァージョン 未発表）",
+      "SOLID SLIDER（ショート・ヴァージョン）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "d8973c75-450b-4f47-8300-deec90f4bc6e",
+   "title": "GO AHEAD!",
+   "year": "1978",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "e3c3df36-66bb-426f-9f6a-e2382366ac2c",
+     "date": "1978-12-20",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b1b3f407-e47f-4840-964f-edd8909aa950",
+     "date": "2002-02-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "潮騒（英語ヴァージョン）",
+      "2000トンの雨（カラオケ）",
+      "潮騒（カラオケ）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "6919af6b-49db-4e37-954a-d92ae00e5d24",
+   "title": "PACIFIC",
+   "year": "1978",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "3c3c69b1-2a7c-4bb5-8ca5-dbfe661e1c19",
+     "date": "1978-06-21",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "998bea5d-981c-4293-8740-0e40c879ded6",
+     "date": "1978",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 2,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "30992faa-082d-4e4b-b105-8f18f90c33e8",
+   "title": "MOONGLOW",
+   "year": "1979",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "c7de7d62-29ab-4ff1-b308-df00a3d95db4",
+     "date": "1984-06-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "87466a79-e9ed-4a2d-ba41-e1f5fc042aa1",
+     "date": "1979-10-21",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [
+      "愛を描いて -LET'S KISS THE SUN-"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "084297d7-a24f-401e-b534-2ad76daae10d",
+     "date": "2002-02-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "夜の翼（カラオケ 未発表）",
+      "永遠のFULL MOON （ライヴ・ヴァージョン 未発表）",
+      "FUNKY FLUSHIN' （1982ヴァージョン）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "5703d2cb-7104-4f4e-8238-a84b9237df1e",
+   "title": "ON THE STREET CORNER 1",
+   "year": "1980",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "c125e7bc-4b7e-4ffa-8b54-fdfbd483a962",
+     "date": "1980-12-05",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8cd0a169-4c1a-4f30-9c22-877b3b35dfdd",
+     "date": "2000-01-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "GEE-Bonus Track-",
+      "CLOSE YOUR EYES(ALL TATSURO VERSION)-Bonus Track-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "74d1b9bc-552c-4b20-ac4d-7ecdb68ea9c3",
+   "title": "RIDE ON TIME",
+   "year": "1980",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "8a87b35b-25b3-48ab-8ddf-6bdf025388ee",
+     "date": "1980-09-19",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "13d569d5-a70b-474f-bd0b-83e780321613",
+     "date": "2002-02-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "RIDE ON TIME（シングル・ヴァージョン）",
+      "INTERLUDE I（未発表）",
+      "INTERLUDE II（未発表）",
+      "MY SUGAR BABE（TV用インスト・ヴァージョン 未発表）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "1bc1ba12-6114-3ef9-89e6-3f4c8f5e0bb3",
+   "title": "FOR YOU",
+   "year": "1982",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "a2f8424d-552b-4d0d-ba5a-aa43fac1fbc7",
+     "date": "1982-01-21",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "84c35b1d-b9f1-4e25-9b3e-fcb6419f67c0",
+     "date": "1984",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "706bcae9-9b72-4bde-8b4c-0de778b365c4",
+     "date": "1986-09-15",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "c55896ab-aa08-4f11-b69d-c0277ad884d8",
+     "date": "1990-09-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "1e4a3f0f-c5e3-48a6-bc92-23d11ce136f6",
+     "date": "1997",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 8,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 4,
+     "standard": false
+    },
+    {
+     "id": "6de2423a-d4b2-4382-9bde-4f21b09dbc79",
+     "date": "2002-02-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "あまく危険な香り",
+      "あまく危険な香り［TV用インスト 1］",
+      "あまく危険な香り［TV用インスト 2］",
+      "EVERY NIGHT"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "e8d2f9e5-9bfe-45e9-bb39-69009bd1ac34",
+   "title": "MELODIES",
+   "year": "1983",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "48ee13a1-bbf6-3084-a92a-e4dae7cde9d3",
+     "date": "1983-06-08",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "87793ce6-6798-410f-915a-0bd9ee44c8a8",
+     "date": "2013-08-28",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [
+      "SOUNDS WITH COKE THEME (\"Jody\" Inst. Version)",
+      "高気圧ガール (Long Version)",
+      "BLUE MIDNIGHT (1st Mix)",
+      "クリスマス・イブ (Key In D)",
+      "悲しみのJODY (Reprise)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "0cc37ab2-1a79-40de-8694-a5e639a05741",
+   "title": "ON THE STREET CORNER 2",
+   "year": "1986",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "c7e63abe-c6c5-35dc-9219-40966573678b",
+     "date": "1986-12-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "cbd39090-84c0-4a1f-8ea3-e001397e5948",
+     "date": "2000-01-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [
+      "Heavy Makes You Happy",
+      "Will You Love Me Tomorrow"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "0ebb8c9d-ae7f-49da-8f8f-98e758bbec1d",
+   "title": "POCKET MUSIC",
+   "year": "1986",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "ab56e3de-9025-4a2a-a7a5-972bf97d997a",
+     "date": "1986-04-23",
+     "country": "XW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "f01c1e64-eed9-41cb-aacd-e66a0063fa01",
+     "date": "1986-04-23",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [
+      "土曜日の恋人"
+     ],
+     "missing": 2,
+     "standard": false
+    },
+    {
+     "id": "23f72972-1509-40a7-a0c2-2b14084b9adb",
+     "date": "1986-05-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "4f34350c-72ba-4af7-98e6-cb24e83bfaa3",
+     "date": "1991-11-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "'91 REMIX",
+     "extra": [
+      "MY BABY QUEEN"
+     ],
+     "missing": 1,
+     "standard": false
+    },
+    {
+     "id": "c01d4431-c090-4ce3-bede-d613a35a317d",
+     "date": "2020-11-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "2020 release with bonus tracks",
+     "extra": [
+      "土曜日の恋人 (1995 \"Treasures\" Mix)",
+      "ポケット・ミュジック",
+      "メロディー、君のために",
+      "風の回廊（コリドー）",
+      "土曜日の恋人 (1985 Original Single Mix)",
+      "Mermaid (1985 Original Single Mix)",
+      "My Baby Queen",
+      "土曜日の恋人 (1986 Album Mix)",
+      "Lady Blue (Live Version)",
+      "土曜日の恋人 (Original Karaoke)"
+     ],
+     "missing": 5,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "47f99156-d423-36a0-a6ea-3b0bf6e6d767",
+   "title": "僕の中の少年",
+   "year": "1988",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "ca692abe-5175-468e-a89f-542da838283b",
+     "date": "1988-10-19",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b6f7e9f6-e9f1-4672-89d3-3a20ce3d43f5",
+     "date": "2020-11-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "2020 Remaster",
+     "extra": [
+      "ゲット・バック・イン・ラブ (Single Version)",
+      "First Luck ～初めての幸運～",
+      "踊ろよ、フィッシュ (Original Single Version)",
+      "踊ろよ、フィッシュ (Treasures Version)",
+      "The Girl In White (Early Version)",
+      "新・東京ラプソディー (Original Karaoke)",
+      "マーマレイド・グッドバイ (Original Karaoke)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "574bfc9e-9efe-30f4-a1db-c74731ddba2f",
+   "title": "ARTISAN",
+   "year": "1991",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "f08e1899-1981-328f-8111-3d16546bb656",
+     "date": "1991-06-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "fcc0867b-ec93-4271-a91b-fc8405bc1504",
+     "date": "2021-08-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "30th Anniversary Edition",
+     "extra": [
+      "モーニング・シャイン",
+      "アトムの子 (remix version)",
+      "さよなら夏の日 (alternate vocal version)",
+      "ターナーの汽罐車 (single version)",
+      "さよなら夏の日 (original karaoke)",
+      "Endless Game (original karaoke)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "562ab04d-7160-34b3-a026-7a330412fe54",
+   "title": "Season's Greetings",
+   "year": "1993",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "f66aeced-fafd-4222-84cb-aecb9db6abde",
+     "date": "1993-11-18",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "bfb18754-4a37-4377-a08a-49880aadf2c8",
+     "date": "2013-08-28",
+     "country": null,
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [
+      "White Christmas (Happy Xmas Show! Version)",
+      "We Wish You A Merry Christmas",
+      "Jingle Bell Rock (Live Version)",
+      "O Little One Sweet",
+      "Jingle Bell Rock (Happy Xmas Show! Version)",
+      "It's All In The Game (Live Version)",
+      "Joy To The World"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "d9830dbe-9af6-399b-9c06-a6ed50d4a8b5",
+   "title": "COZY",
+   "year": "1998",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "99a56100-68b0-438d-b301-31cd813b35f0",
+     "date": "1998-08-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "4c890317-4b72-4995-bcac-79513f762e38",
+   "title": "ON THE STREET CORNER 3",
+   "year": "1999",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "05e1fa51-2861-4bf7-9729-930a50cb564f",
+     "date": "1999-11-25",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "a8444fed-5285-4427-813c-f8d922228b6d",
+   "title": "SONORITE",
+   "year": "2005",
+   "standardTracks": 13,
+   "editions": [
+    {
+     "id": "35dd0a4e-56ee-42db-9ca1-2079ca489771",
+     "date": "2005-09-14",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "1e541ebc-8e20-4581-a6b1-38584f754a9e",
+   "title": "Ray Of Hope",
+   "year": "2011",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "6d7b32f6-077d-4d2a-a723-a0810731eb2a",
+     "date": "2011-08-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8dfa4d15-4475-4f8d-85bc-839990e18fe9",
+     "date": "2011-08-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 21,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "素敵な午後は （’85 Live Version）",
+      "THE THEME FROM BIG WAVE （’85 Live Version）",
+      "ONLY WITH YOU （’86 Live Version）",
+      "二人の夏 （’94 Live Version）",
+      "こぬか雨 （’94 Live Version）",
+      "砂の女 （’94 Live Version）",
+      "アトムの子 （’92 Live Version）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "f4b44675-0f6c-471a-a671-ce1c2d03a7e7",
+   "title": "Softly",
+   "year": "2022",
+   "standardTracks": 22,
+   "editions": [
+    {
+     "id": "97e41d3c-e11d-433a-bd85-9765a8063793",
+     "date": "2022-06-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 22,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9c89fc2e-f88b-46df-be5e-fdf02c8d4b4c",
+   "title": "オノマトペISLAND / MOVE ON",
+   "year": "2025",
+   "standardTracks": 6,
+   "editions": [
+    {
+     "id": "192bbbd4-f827-43fe-a182-5d7cb3e9e19b",
+     "date": "2025-11-05",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 6,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

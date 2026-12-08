@@ -1,0 +1,707 @@
+{
+ "slug": "perfume",
+ "mbid": "486067ad-56d6-48b5-957b-d6cfe3e1af73",
+ "retrieved": "2026-12-08",
+ "releaseCount": 213,
+ "topSongs": [
+  {
+   "title": "Perfume View",
+   "records": 7
+  },
+  {
+   "title": "エレクトロ・ワールド",
+   "records": 5
+  },
+  {
+   "title": "チョコレイト・ディスコ",
+   "records": 5
+  },
+  {
+   "title": "ポリリズム",
+   "records": 5
+  },
+  {
+   "title": "Baby cruising Love",
+   "records": 5
+  },
+  {
+   "title": "edge",
+   "records": 5
+  },
+  {
+   "title": "love the world",
+   "records": 5
+  },
+  {
+   "title": "Dream Fighter",
+   "records": 5
+  },
+  {
+   "title": "レーザービーム",
+   "records": 5
+  },
+  {
+   "title": "スウィートドーナッツ",
+   "records": 4
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "43e15e9b-328c-45c0-af21-9a2ae51684df",
+     "rgTitle": "Perfume Complete“LP”BOX",
+     "releaseId": "0888b696-7682-4fb8-bb8b-b45773a98d9f",
+     "date": "2016-02-17",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "エレクトロ・ワールド",
+      "チョコレイト・ディスコ",
+      "ポリリズム",
+      "Baby cruising Love",
+      "edge",
+      "love the world",
+      "Dream Fighter",
+      "レーザービーム",
+      "スウィートドーナッツ"
+     ]
+    },
+    {
+     "rgId": "ac3d9cb0-3c28-4d7c-8d76-09877b7019d7",
+     "rgTitle": "PLASMA",
+     "releaseId": "d0802d07-6214-4ef3-86c6-3e6557d41cb6",
+     "date": "2022-07-27",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Perfume View"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "43e15e9b-328c-45c0-af21-9a2ae51684df",
+     "rgTitle": "Perfume Complete“LP”BOX",
+     "releaseId": "0888b696-7682-4fb8-bb8b-b45773a98d9f",
+     "date": "2016-02-17",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "エレクトロ・ワールド",
+      "チョコレイト・ディスコ",
+      "ポリリズム",
+      "Baby cruising Love",
+      "edge",
+      "love the world",
+      "Dream Fighter",
+      "レーザービーム",
+      "スウィートドーナッツ"
+     ]
+    },
+    {
+     "rgId": "ac3d9cb0-3c28-4d7c-8d76-09877b7019d7",
+     "rgTitle": "PLASMA",
+     "releaseId": "d0802d07-6214-4ef3-86c6-3e6557d41cb6",
+     "date": "2022-07-27",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "Perfume View"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "f7c02dc1-24e2-3790-b454-d71335820c25",
+   "title": "GAME",
+   "year": "2008",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "6731434a-6638-3029-bfe6-cde8fa92b04f",
+     "date": "2008-04-16",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "39d2115d-4f42-4bb7-af84-1c953a57da59",
+     "date": "2008-04-16",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 19,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "ポリリズム -LIVE at LIQUIDROOM Nov.8 '07-",
+      "SEVENTH HEAVEN -LIVE at LIQUIDROOM Nov.8 '07-",
+      "マカロニ -Original Version-",
+      "セラミックガール -Drama Another Version-",
+      "マカロニ -A-CHAN Version-",
+      "マカロニ -KASHIYUKA Version-",
+      "マカロニ -NOCCHI Version-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "f5ff8dba-06da-4c81-9fab-2a08934d7ec0",
+   "title": "⊿",
+   "year": "2009",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "a2e6ad4e-66b0-4828-b2aa-5b2ce4168cf3",
+     "date": "2009-07-08",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通序盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "68e77530-562a-34de-9da5-5d78cc74da92",
+     "date": "2009-07-08",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 18,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "I still love U ＜Special Video Clip＞",
+      "NIGHT FLIGHT ＜LIVE@代々木第一体育館 May 10,'09＞",
+      "edge ＜LIVE@代々木第一体育館 May 10,'09⊿-version＞",
+      "love the world ＜TV-SPOT＞",
+      "Dream Fighter ＜TV-SPOT＞",
+      "ワンルーム・ディスコ ＜TV-SPOT＞"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "7a1eb266-3038-49ce-b8b2-7f3d58ca9573",
+   "title": "JPN",
+   "year": "2011",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "2a12d57a-2832-426b-b52c-c27d4bef5617",
+     "date": "2011-11-30",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b91f5046-770f-44fb-b0a1-9bbb09c01d2d",
+     "date": "2011-11-30",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 24,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "｢スパイス｣ -Video Clip-",
+      "｢ナチュラルに恋して｣ -Video Clip-",
+      "｢レーザービーム｣ -Video Clip FULL Ver.-",
+      "｢微かなカオリ｣ -Video Clip TV Ver.-",
+      "｢微かなカオリ｣ -Video Clip-",
+      "｢不自然なガール/ナチュラルに恋して｣ -TV SPOT-",
+      "｢VOICE｣ -TV SPOT-",
+      "｢ねぇ｣ -TV SPOT-",
+      "｢レーザービーム/微かなカオリ｣ -TV SPOT-",
+      "｢スパイス｣ -TV SPOT-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "7e2a48d4-35d1-43b3-bd27-5cff0d633630",
+   "title": "LEVEL3",
+   "year": "2013",
+   "standardTracks": 17,
+   "editions": [
+    {
+     "id": "ffe4e5bf-acbc-43b0-92a4-f33efa6bdcf3",
+     "date": "2013",
+     "country": "TH",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 17,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "92d793f1-316a-4d66-ab1e-b9660d2682f7",
+     "date": "2013-10-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "3f153a9a-9dee-4335-98f5-d0cb84c79f21",
+     "date": "2013-10-04",
+     "country": "TW",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "7ad4a2b1-c5f8-4035-8554-8b2d181881f9",
+     "date": "2014-05-14",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "イエロー",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "e685c2f4-8363-4081-9d03-4f453a751651",
+     "date": "2014-05-14",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "クリアー",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "f75c006a-b409-4167-bac2-874c5cdd5d6f",
+     "date": "2014-05-14",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 14,
+     "disambiguation": "ピンク",
+     "extra": [],
+     "missing": 3,
+     "standard": false
+    },
+    {
+     "id": "e78c9e3e-39e7-4d2f-b1cb-59c9f886cbf8",
+     "date": "2014-10-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "Spending all my time (Radio Mix)",
+      "Spending all my time (DV&LM remix)"
+     ],
+     "missing": 3,
+     "standard": false
+    }
+   ],
+   "moreStandard": 5
+  },
+  {
+   "rgId": "e5faa3e8-1762-4551-8ea8-3b52de41670c",
+   "title": "COSMIC EXPLORER",
+   "year": "2016",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "da8594e2-3e6a-4d76-9ef2-a27ad8251fc7",
+     "date": "2016-04",
+     "country": "GB",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "9761e6bc-8ba1-4988-abac-83ad52637016",
+     "date": "2016-04-06",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 21,
+     "disambiguation": "初回限定盤B",
+     "extra": [
+      "FLASH",
+      "FLASH -Original Instrumental-",
+      "Perfumeのただただラジオが好きだからレイディオ! 2",
+      "FLASH -Video Clip-",
+      "Hold Your Hand -Lyric Video-",
+      "2014年7月14日 Perfume \"Cling Cling\" World ＠原宿アストロホール 「Cling Cling」",
+      "2015年12月31日 第66回NHK紅白歌合戦「Pick Me Up」歌唱・舞台裏ドキュメント"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "c27c60d9-ea51-437b-a56d-1ee0ee8a6a8d",
+     "date": "2016-04-06",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 21,
+     "disambiguation": "初回限定盤A",
+     "extra": [
+      "FLASH",
+      "FLASH -Original Instrumental-",
+      "Perfumeのただただラジオが好きだからレイディオ! 2",
+      "FLASH -Video Clip-",
+      "Hold Your Hand -Lyric Video-",
+      "Cling Cling (2014年7月14日 Perfume \"Cling Cling\" World @原宿アストロホール)",
+      "2015年12月31日 第66回NHK紅白歌合戦「Pick Me Up」歌唱・舞台裏ドキュメント"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "67b393ef-174d-4058-b450-31d774c4b236",
+     "date": "2016-04-08",
+     "country": "TW",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 21,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "FLASH",
+      "FLASH -Original Instrumental-",
+      "FLASH -Video Clip-",
+      "Hold Your Hand -Lyric Video-",
+      "2014年7月14日 Perfume \"Cling Cling\" World ＠原宿アストロホール 「Cling Cling」",
+      "2015年12月31日 第66回NHK紅白歌合戦「Pick Me Up」歌唱・舞台裏ドキュメント",
+      "Perfumeのただただラジオが好きだからレイディオ! 2"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "d7a7c4ba-f783-4c17-9e5f-3cdf50f52ebf",
+   "title": "Future Pop",
+   "year": "2018",
+   "standardTracks": 18,
+   "editions": [
+    {
+     "id": "07421fe9-2756-4414-ab1f-a0726694d7a8",
+     "date": "2018-08-15",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 18,
+     "disambiguation": "通常盤 CD＋DVD",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8367bbb8-a3dd-470f-880c-f941d946f1a3",
+     "date": "2018-08-15",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 23,
+     "disambiguation": "完全生産限定盤 CD＋Blu-ray＋ステッカー",
+     "extra": [
+      "Let Me Know -メイキング映像-",
+      "TOKYO GIRL -発売記念 Special Live-",
+      "If you wanna -発売記念 Special Live-",
+      "TOKYO GIRL -2017/12/31 第68回NHK紅白歌合戦-",
+      "FUSION -Perfume×TECHNOLOGY presents “Reframe”-"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "af6113e4-c5af-4ba8-a7e0-069997afbf85",
+     "date": "2018-08-15",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 23,
+     "disambiguation": "完全生産限定盤 CD＋DVD＋ステッカー",
+     "extra": [
+      "Let Me Know -メイキング映像-",
+      "TOKYO GIRL -発売記念 Special Live-",
+      "If you wanna -発売記念 Special Live-",
+      "TOKYO GIRL -2017/12/31 第68回NHK紅白歌合戦-",
+      "FUSION -Perfume×TECHNOLOGY presents “Reframe”-"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "0b0f3a32-df72-4213-b56e-1166210bf70f",
+   "title": "ポリゴンウェイヴEP",
+   "year": "2021",
+   "standardTracks": 8,
+   "editions": [
+    {
+     "id": "46de8eea-c011-4606-ab78-d381fd15826b",
+     "date": "2021-09-22",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 8,
+     "disambiguation": "初回限定盤B",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8707027c-358b-4574-87f8-fc5cdabdf9dd",
+     "date": "2021-09-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 7,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "ac3d9cb0-3c28-4d7c-8d76-09877b7019d7",
+   "title": "PLASMA",
+   "year": "2022",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "c6883d3a-a3e8-44ab-9185-d059d3c0ea94",
+     "date": "2022-07-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "d0802d07-6214-4ef3-86c6-3e6557d41cb6",
+     "date": "2022-07-27",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 22,
+     "disambiguation": "初回生産限定盤A",
+     "extra": [
+      "PLASMA -Teaser-",
+      "Flow -Dance Video-",
+      "再生 -Video Clip-",
+      "Time Warp -Video Clip-",
+      "ポリゴンウェイヴ -Video Clip-",
+      "Flow -Video Clip-",
+      "Spinning World -Video Clip-",
+      "Perfume View",
+      "アンドロイド& -Perfume LIVE 2022 [polygon wave]-",
+      "Perfumeのただただラジオが好きだからレイディオ！5"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "34a1df15-bd83-43d5-8401-cba5b30de322",
+   "title": "ネビュラロマンス 前篇",
+   "year": "2024",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "1e25475b-dbf6-4313-9cf3-438eeacc9544",
+     "date": "2024-10-30",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 10,
+     "disambiguation": "初回限定盤 CD + Blu-ray",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "91b0142f-91ac-46c2-bb9f-b6dc161c8c1f",
+     "date": "2024-10-30",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 11,
+     "disambiguation": "\"P.T.A.\"会員限定盤 CD + Blu-ray",
+     "extra": [
+      "P.T.A.15th&10th Anniversary “Perfumeとあなた”ホールトゥワー2023"
+     ],
+     "missing": 0,
+     "standard": false
+    },
+    {
+     "id": "fdc10e16-7475-4b3b-afdf-7deea5d2256d",
+     "date": "2024-10-30",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 11,
+     "disambiguation": "\"P.T.A.\"会員限定盤 CD + DVD",
+     "extra": [
+      "P.T.A.15th&10th Anniversary “Perfumeとあなた”ホールトゥワー2023"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "75ad2906-07e4-45d3-bf49-412e6640349a",
+   "title": "ネビュラロマンス 後篇",
+   "year": "2025",
+   "standardTracks": 20,
+   "editions": [
+    {
+     "id": "521ce851-9937-4e06-b634-423e0ba11580",
+     "date": "2025-09-17",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "Blu-ray"
+     ],
+     "trackCount": 20,
+     "disambiguation": "初回限定盤(Blu-ray付)",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "6d3bd49f-4624-4caa-a52e-1fac005676b8",
+     "date": "2025-09-17",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 10,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  }
+ ]
+}

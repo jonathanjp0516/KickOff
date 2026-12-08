@@ -1,0 +1,676 @@
+{
+ "slug": "mariya-takeuchi",
+ "mbid": "02bdc7ec-d102-4698-85e2-789a42d40b9c",
+ "retrieved": "2026-12-08",
+ "releaseCount": 121,
+ "topSongs": [
+  {
+   "title": "SEPTEMBER",
+   "records": 7
+  },
+  {
+   "title": "涙のワンサイデッド・ラブ",
+   "records": 7
+  },
+  {
+   "title": "リンダ",
+   "records": 7
+  },
+  {
+   "title": "不思議なピーチパイ",
+   "records": 6
+  },
+  {
+   "title": "Morning Glory",
+   "records": 6
+  },
+  {
+   "title": "Natalie",
+   "records": 6
+  },
+  {
+   "title": "元気を出して",
+   "records": 6
+  },
+  {
+   "title": "すてきなヒットソング",
+   "records": 5
+  },
+  {
+   "title": "夏の恋人",
+   "records": 5
+  },
+  {
+   "title": "象牙海岸",
+   "records": 5
+  }
+ ],
+ "plans": {
+  "fewestRecords": {
+   "items": [
+    {
+     "rgId": "0ee1bf1b-6717-4977-beb8-cc968f28fa71",
+     "rgTitle": "BEST PACK",
+     "releaseId": "d824304e-b46b-427c-b34e-3455eb4d79e2",
+     "date": "1990-09-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "SEPTEMBER",
+      "涙のワンサイデッド・ラブ",
+      "リンダ",
+      "不思議なピーチパイ",
+      "Morning Glory",
+      "Natalie",
+      "すてきなヒットソング",
+      "夏の恋人",
+      "象牙海岸"
+     ]
+    },
+    {
+     "rgId": "7aece591-a551-48fd-9650-e077d1c9d69a",
+     "rgTitle": "Expressions",
+     "releaseId": "8589a6b0-259c-49f3-9b46-a7fa816b2035",
+     "date": "2008-10-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "SEPTEMBER",
+      "涙のワンサイデッド・ラブ",
+      "リンダ",
+      "不思議なピーチパイ",
+      "Morning Glory",
+      "元気を出して",
+      "象牙海岸"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  },
+  "fewestExtra": {
+   "items": [
+    {
+     "rgId": "0ee1bf1b-6717-4977-beb8-cc968f28fa71",
+     "rgTitle": "BEST PACK",
+     "releaseId": "d824304e-b46b-427c-b34e-3455eb4d79e2",
+     "date": "1990-09-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "SEPTEMBER",
+      "涙のワンサイデッド・ラブ",
+      "リンダ",
+      "不思議なピーチパイ",
+      "Morning Glory",
+      "Natalie",
+      "すてきなヒットソング",
+      "夏の恋人",
+      "象牙海岸"
+     ]
+    },
+    {
+     "rgId": "7aece591-a551-48fd-9650-e077d1c9d69a",
+     "rgTitle": "Expressions",
+     "releaseId": "8589a6b0-259c-49f3-9b46-a7fa816b2035",
+     "date": "2008-10-01",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 30,
+     "songs": [
+      "SEPTEMBER",
+      "涙のワンサイデッド・ラブ",
+      "リンダ",
+      "不思議なピーチパイ",
+      "Morning Glory",
+      "元気を出して",
+      "象牙海岸"
+     ]
+    }
+   ],
+   "totalTracks": 60,
+   "extraTracks": 50,
+   "covered": 10,
+   "uncoverable": [],
+   "optimal": true
+  }
+ },
+ "albums": [
+  {
+   "rgId": "910a4817-fb47-4fb8-b98b-84d0c44c89c1",
+   "title": "BEGINNING",
+   "year": "1978",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "fd92aa36-48ac-40b5-8b8e-48f0fa1d6dc9",
+     "date": "1978-11-25",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8f49181c-6eac-495f-ad79-dafebd0d4bf2",
+     "date": "2018-11-21",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "40th Anniversary Edition",
+     "extra": [
+      "夏の恋人 (LIVE Ver.)",
+      "グッドバイ・サマーブリーズ (LIVE Ver.)",
+      "すてきなヒットソング (LIVE Ver.)",
+      "戻っておいで・私の時間 (オーケストラVer.)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "0421b19d-c434-438c-8c54-5d3f576291b0",
+   "title": "University Street",
+   "year": "1979",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "067f0763-e6cf-44e7-92cb-55874b62f918",
+     "date": "1979-05-21",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "88595a70-f9c6-4f44-bd65-eadccf194c1b",
+     "date": "2018-12-26",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [
+      "J-Boy（LIVE Ver.）",
+      "想い出のサマーデイズ（LIVE Ver.）",
+      "ブルー・ホライズン（LIVE Ver.）",
+      "ドリーム・オブ・ユー～レモンライムの青い風～（シングルVer.）"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "46348267-129f-4fa7-ac81-c2433de26e1c",
+   "title": "Love Songs",
+   "year": "1980",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "b199ef05-d5aa-4079-8b1d-3851c91802a1",
+     "date": "1980-03-05",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "014000a5-659f-4f98-8e0e-c6681fd2c013",
+     "date": "2019-01-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "",
+     "extra": [
+      "September (Live Ver.)",
+      "象牙海岸 (Live Ver.)",
+      "恋の終わりに (Live Ver.)",
+      "待っているわ (Live Ver.)",
+      "五線紙 (Live Ver.)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "2dcd5b90-0ee6-448f-ba8f-29422a7b028f",
+   "title": "Miss M",
+   "year": "1980",
+   "standardTracks": 9,
+   "editions": [
+    {
+     "id": "4f09e0fb-2a3b-48e5-a73f-effcae957fb1",
+     "date": "1980-12-05",
+     "country": "JP",
+     "formats": [
+      "Vinyl"
+     ],
+     "trackCount": 9,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "40994891-360f-43a1-90fa-3f0f1cd0d7de",
+     "date": "2019-02-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 13,
+     "disambiguation": "",
+     "extra": [
+      "二人のバカンス (Live Ver.)",
+      "Secret Love (Live Ver.)",
+      "Sweetest Music (Live Ver.)",
+      "Farewell Call (Live Ver.)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 2
+  },
+  {
+   "rgId": "67df252e-91a4-4302-bab4-edba83fa7130",
+   "title": "Portrait",
+   "year": "1981",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "7c1790c9-0c80-467f-be9f-ff001b76704d",
+     "date": "1981-10-21",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "eccb09b2-363e-4719-9145-5297d1031703",
+     "date": "2019-03-27",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "40th Anniversary Edition",
+     "extra": [
+      "ウエイトレス (Live Ver.)",
+      "Natalie (Live Ver.)",
+      "Special Delivery 〜特別航空便〜 (LIVE Ver.)",
+      "Crying All Night Long With/伊藤銀次 (Live Ver.)",
+      "ラスト・トレイン (Live Ver.)",
+      "リンダ (Live Ver.)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 3
+  },
+  {
+   "rgId": "956911dd-1831-457d-a57d-f5feb507baad",
+   "title": "Variety",
+   "year": "1984",
+   "standardTracks": 11,
+   "editions": [
+    {
+     "id": "df752633-16b6-461f-9756-45cad7b22bdb",
+     "date": "1984",
+     "country": "JP",
+     "formats": [
+      "Cassette"
+     ],
+     "trackCount": 11,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "b09a26e1-33f8-421f-9a72-d3d5feb0d3ce",
+     "date": "2014-11-19",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "30th anniversary edition",
+     "extra": [
+      "赤のエナメル",
+      "プラスティック・ラブ [12″ Extended Club Mix]",
+      "プラスティック・ラブ [12″ Original Length Remix]",
+      "プラスティック・ラブ [Karaoke]",
+      "本気でオンリーユー (Let’s Get Married) [Karaoke]",
+      "アンフィシアターの夜 [Karaoke]",
+      "マージービートで唄わせて [Karaoke]"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 6
+  },
+  {
+   "rgId": "0ceca951-9ff0-3997-9439-45ab32447655",
+   "title": "REQUEST",
+   "year": "1987",
+   "standardTracks": 10,
+   "editions": [
+    {
+     "id": "6a4c1299-f547-4a47-9c90-713114eac482",
+     "date": "1987-08-12",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 10,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "c61dc148-070e-4cff-9902-146fe2ff37f4",
+     "date": "2017-11-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 16,
+     "disambiguation": "30th ANNIVERSARY EDITION",
+     "extra": [
+      "TEKO'S THEME [Single Version]",
+      "夢の続き ['89 CD Single Mix]",
+      "Good bye",
+      "恋の嵐 [Karaoke]",
+      "元気を出して [Karaoke]",
+      "駅 [Karaoke]"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 4
+  },
+  {
+   "rgId": "5e6620e5-af49-4173-9a5b-40fc4e05be97",
+   "title": "Quiet Life",
+   "year": "1992",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "15d9857a-72f7-446e-a67f-2d0d97e7430e",
+     "date": "1992-10-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "3069ff62-d422-4e90-b206-31c042184555",
+     "date": "2022-08-31",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 17,
+     "disambiguation": "30th Anniversary Edition; 2022 Remaster",
+     "extra": [
+      "家に帰ろう (マイ・スイート・ホーム) [Karaoke]",
+      "告白 [Karaoke]",
+      "シングル・アゲイン[Karaoke]",
+      "Hey! Baby [Karaoke]",
+      "ミラクル・ラブ [Karaoke]"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "e950a66e-d8fd-4738-b69d-3a7871381a55",
+   "title": "Bon Appétit!",
+   "year": "2001",
+   "standardTracks": 16,
+   "editions": [
+    {
+     "id": "67128108-124d-4ea7-85a8-3b918dbdffbb",
+     "date": "2026-11-25",
+     "country": "JP",
+     "formats": [
+      "12\" Vinyl"
+     ],
+     "trackCount": 16,
+     "disambiguation": "2026 edition",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "39c0beef-c044-4d40-ba81-a725e17feb31",
+     "date": "2001-08-22",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 1,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "d9dc866c-f58a-3955-88c3-ff7ca6297e69",
+   "title": "Long Time Favorites",
+   "year": "2003",
+   "standardTracks": 14,
+   "editions": [
+    {
+     "id": "44ba3405-aea6-4894-b9cb-7ce2d71abe1f",
+     "date": "2003-10-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 14,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "62edf7e9-7114-46b8-92cc-d1981ae77b90",
+     "date": "2003-10-29",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 21,
+     "disambiguation": "",
+     "extra": [
+      "ボーイ・ハント (英語)",
+      "悲しきあしおと (日本語) [ON THE STREET VERSION]",
+      "悲しき片思い (カラオケ)",
+      "ボーイ・ハント (カラオケ)",
+      "ジョニー・エンジェル (カラオケ)",
+      "砂に消えた涙 (カラオケ)",
+      "恋のひとこと (カラオケ)"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  },
+  {
+   "rgId": "461895ca-eabd-3b36-a9c3-9dadb5e6434a",
+   "title": "Denim",
+   "year": "2007",
+   "standardTracks": 12,
+   "editions": [
+    {
+     "id": "71980748-13fb-4ee0-a35b-96cdd4687759",
+     "date": "2007-05-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 12,
+     "disambiguation": "",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "7bd3cc87-d7ab-4a1c-8ebf-54512e31ba14",
+     "date": "2007-05-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "初回限定盤",
+     "extra": [
+      "Hey! Baby",
+      "夜景",
+      "約束",
+      "ミラクル・ラブ",
+      "真冬のデイト",
+      "トライアングル"
+     ],
+     "missing": 0,
+     "standard": false
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "7dff3fe0-2372-4a52-935d-0335672eeda0",
+   "title": "TRAD",
+   "year": "2014",
+   "standardTracks": 15,
+   "editions": [
+    {
+     "id": "b641d3e5-694e-4f11-a487-3d44b91f4f17",
+     "date": "2014-09-10",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 15,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    }
+   ],
+   "moreStandard": 0
+  },
+  {
+   "rgId": "9cb14aba-afa8-430f-afc4-f25c27aa640f",
+   "title": "Precious Days",
+   "year": "2024",
+   "standardTracks": 34,
+   "editions": [
+    {
+     "id": "783fd4a4-ccb0-498b-abeb-a8ce4cb17bcc",
+     "date": "2024-10-16",
+     "country": "JP",
+     "formats": [
+      "CD",
+      "DVD-Video"
+     ],
+     "trackCount": 35,
+     "disambiguation": "デラックス盤(CD + DVD)",
+     "extra": [],
+     "missing": 0,
+     "standard": true
+    },
+    {
+     "id": "8eb2687e-9a0f-4571-8899-525b910e1b5e",
+     "date": "2024-10-23",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 18,
+     "disambiguation": "通常盤",
+     "extra": [],
+     "missing": 16,
+     "standard": false
+    },
+    {
+     "id": "1abb01d1-888f-4e08-be02-25b6632a9e95",
+     "date": "2025-04-02",
+     "country": "JP",
+     "formats": [
+      "CD"
+     ],
+     "trackCount": 33,
+     "disambiguation": "souvenir edition (2CD+ブックレット) 初回生産限定盤",
+     "extra": [
+      "家に帰ろう (マイ・スイート・ホーム)"
+     ],
+     "missing": 3,
+     "standard": false
+    }
+   ],
+   "moreStandard": 1
+  }
+ ]
+}
